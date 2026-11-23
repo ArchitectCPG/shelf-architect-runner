@@ -268,3 +268,7 @@ Full selector-level recipes for Kroger platform, Albertsons platform, Meijer, Ta
 - Limit: fallback price is the default store Walmart assigns, not the pinned zip. Pull file carries price_basis (store or online_default_store). No UPC on fallback rows (item_id instead).
 - Open: registry still grades Walmart thin until the next client run lands real blocks. Mapper not yet checked against a fallback file on a client block.
 - Later same day (SOP v89 landed on main, pull_process doc v99, runner_lane rule 21, conventions.walmart_fallback_price_basis; runbook page republished): fallback keeps Walmart-sold rows only when there are 10 or more (marketplace sellers list cases and multipacks at off-shelf prices). tools/gate.py lands fallback rows for Walmart only; tools/mapper.py tags price_basis online_default_store, route runner-unlocker, and the row note. Mapper checked on a Vosges bars block in scratch: 40 rows tagged, sizes parsed. Go forward only (Steve): past clients are not re-pulled unless he asks for an update on that client.
+
+## Amazon: star-rating breakdown (added 2026-11-23, Steve "yes add")
+- Bright Data added reviews_breakdown (1 to 5 star split) to the Amazon products scraper (gd_l7q7dkf244hwjntr0), both discover by keyword and collect by URL.
+- At the next Amazon run: pass reviews_breakdown through in src/pull.mjs (Amazon lane), carry it in tools/amazon_comps.py, and add a flag in the Amazon section for competitors with a weak review mix (share of 1 and 2 star), beside the average rating. Section and SOP change waits on Steve's OK.
