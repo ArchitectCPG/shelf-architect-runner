@@ -230,6 +230,22 @@ if (block.api) {
   process.exit(o.error ? 1 : 0);
 }
 
+if (block.image_grab) { // Pack image capture for the shelf test: open each public image URL in the Scraping Browser, downscale on a canvas, echo a small JPEG data URL as IMGROW.
+  const g = block.image_grab; const bu = process.env.BRD_BROWSER_USER, bp = process.env.BRD_BROWSER_PASSWORD;
+  if (!bu || !bp) { console.error("missing BRD_BROWSER_USER / BRD_BROWSER_PASSWORD"); process.exit(2); }
+  const br = await chromium.connectOverCDP(`wss://${bu}-country-${g.country || "au"}:${bp}@brd.superproxy.io:9222`, { timeout: 120000 });
+  const pg = await br.newPage(); let ok = 0;
+  for (const it of g.items) {
+    try {
+      await pg.goto(it.url, { waitUntil: "load", timeout: 90000 });
+      const data = await pg.evaluate(([w, q]) => { const im = document.images[0]; if (!im || !im.naturalWidth) return null; const sc = Math.min(1, w / im.naturalWidth); const c = document.createElement("canvas"); c.width = Math.round(im.naturalWidth * sc); c.height = Math.round(im.naturalHeight * sc); const x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height); x.drawImage(im, 0, 0, c.width, c.height); return c.toDataURL("image/jpeg", q); }, [g.width || 320, g.quality || 0.72]);
+      if (data) { ok++; console.log("IMGROW\t" + JSON.stringify({ key: it.key, data })); } else console.log("IMGFAIL\t" + JSON.stringify({ key: it.key, why: "no image on page" }));
+    } catch (e) { console.log("IMGFAIL\t" + JSON.stringify({ key: it.key, why: String(e).slice(0, 200) })); }
+  }
+  console.log("IMGDONE\t" + JSON.stringify({ ok, of: g.items.length }));
+  await br.close(); process.exit(0);
+}
+
 if (block.woolworths_au_stores) { // Woolworths AU store-pinned read: Scraping Browser session (country au), set a pickup store, then in-page search JSON. Rows echoed as WSROW.
   const w = block.woolworths_au_stores; const bu = process.env.BRD_BROWSER_USER, bp = process.env.BRD_BROWSER_PASSWORD;
   if (!bu || !bp) { console.error("missing BRD_BROWSER_USER / BRD_BROWSER_PASSWORD"); process.exit(2); }
