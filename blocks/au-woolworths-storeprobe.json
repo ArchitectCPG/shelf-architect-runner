@@ -1,0 +1,3 @@
+{"block_id":"au-woolworths-storeprobe","retailer":"woolworths-au","woolworths_au_stores":{
+ "probe":[["GET","/apis/ui/Fulfilment",null],["GET","/api/v3/ui/fulfilment",null],["GET","/apis/ui/PersonalisedContent/fulfilment",null],["GET","/apis/ui/Fulfilment/pickup/stores?postcode=6000",null],["GET","/apis/ui/address/pickup-stores?postcode=6000",null],["POST","/apis/ui/Fulfilment",{"fulfilmentMethod":"Pickup","storeId":4301,"addressId":null,"areaId":null}],["GET","/apis/ui/Fulfilment",null],["POST","/api/v3/ui/fulfilment/stores/4301",{}],["GET","/apis/ui/Fulfilment",null]],
+ "stores":[{"store":"4301","state":"WA","name":"St Georges Terrace","postcode":"6000"}],"pin":[],"terms":["goraw"],"brands":["goraw"]}}

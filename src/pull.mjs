@@ -230,6 +230,27 @@ if (block.api) {
   process.exit(o.error ? 1 : 0);
 }
 
+if (block.woolworths_au_stores) { // Woolworths AU store-pinned read: Scraping Browser session (country au), set a pickup store, then in-page search JSON. Rows echoed as WSROW.
+  const w = block.woolworths_au_stores; const bu = process.env.BRD_BROWSER_USER, bp = process.env.BRD_BROWSER_PASSWORD;
+  if (!bu || !bp) { console.error("missing BRD_BROWSER_USER / BRD_BROWSER_PASSWORD"); process.exit(2); }
+  const br = await chromium.connectOverCDP(`wss://${bu}-country-au:${bp}@brd.superproxy.io:9222`, { timeout: 120000 });
+  const pg = await br.newPage();
+  await pg.goto("https://www.woolworths.com.au/shop/search/products?searchTerm=mousse", { waitUntil: "domcontentloaded", timeout: 120000 }); await pg.waitForTimeout(6000);
+  const call = (method, url, body) => pg.evaluate(async ([m, u, b]) => { try { const r = await fetch(u, { method: m, credentials: "include", headers: { "content-type": "application/json", accept: "application/json" }, body: b ? JSON.stringify(b) : undefined }); return { status: r.status, text: await r.text() }; } catch (e) { return { status: -1, text: String(e) }; } }, [method, url, body]);
+  if (w.probe) for (const [m, u, b] of w.probe) { const r = await call(m, u, b); console.log("WSPROBE\t" + JSON.stringify({ m, u, b, status: r.status, text: r.text.slice(0, 700) })); }
+  for (const st of (w.stores || [])) {
+    let pin = null;
+    for (const [m, u, b] of (w.pin || [])) { const bb = JSON.parse(JSON.stringify(b).replaceAll('"{{store}}"', String(Number(st.store))).replaceAll("{{store}}", String(st.store)).replaceAll("{{postcode}}", String(st.postcode || ""))); const r = await call(m, u.replaceAll("{{store}}", st.store).replaceAll("{{postcode}}", st.postcode || ""), bb); pin = { u, status: r.status, text: r.text.slice(0, 300) }; console.log("WSPIN\t" + JSON.stringify({ store: st.store, ...pin })); }
+    for (const term of w.terms) {
+      const r = await call("GET", `/apis/ui/Search/products?searchTerm=${encodeURIComponent(term)}&pageSize=36&pageNumber=1&sortType=TraderRelevance`);
+      let j = null; try { j = JSON.parse(r.text); } catch (e) { console.log("WSFAIL\t" + JSON.stringify({ store: st.store, term, status: r.status, text: r.text.slice(0, 200) })); continue; }
+      let n = 0; for (const g of (j.Products || [])) for (const p of (g.Products || [])) { if (p.IsMarketProduct) continue; if (w.brands && !w.brands.some(b => (p.Brand || p.DisplayName || "").toLowerCase().includes(b) || (p.DisplayName || "").toLowerCase().includes(b))) continue; n++;
+        console.log("WSROW\t" + JSON.stringify({ store: st.store, state: st.state, store_name: st.name, term, fulfil_store: p.FulfilmentStoreId, stockcode: p.Stockcode, brand: p.Brand, name: p.DisplayName, size: p.PackageSize, price: p.Price, was_price: p.WasPrice, instore_price: p.InstorePrice, half_price: p.IsHalfPrice, on_special: p.IsOnSpecial, ranged: p.IsRanged, in_stock: p.IsInStock, available: p.IsAvailable, purchasable: p.IsPurchasable, sponsored: p.IsSponsoredAd })); }
+      console.log("WSDONE\t" + JSON.stringify({ store: st.store, term, total: j.SearchResultsCount, kept: n }));
+    }
+  }
+  await br.close(); process.exit(0);
+}
 const baseUser = process.env.BRD_BROWSER_USER;
 const pass = process.env.BRD_BROWSER_PASSWORD;
 if (!baseUser || !pass) { console.error("missing BRD_BROWSER_USER / BRD_BROWSER_PASSWORD"); process.exit(2); }
