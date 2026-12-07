@@ -45,6 +45,24 @@ if (block.kroger_api) { // Kroger Developer API: client_credentials -> locations
   fs.writeFileSync(path.join(outDir, `${day}.json`), JSON.stringify(o, null, 1));
   console.log(`\nRESULT block=${o.block_id} store=${o.store_set} houses=${o.houses.length} error=${o.error}`); process.exit(o.error ? 1 : 0);
 }
+if (block.aldi_au) { // ALDI AU product-search JSON via Web Unlocker (country au); terms and/or category ids, compacted rows echoed as ALROW
+  const tok = process.env.BRD_API_TOKEN; if (!tok) { console.error("missing BRD_API_TOKEN"); process.exit(2); }
+  const a = block.aldi_au; const day = new Date().toISOString().slice(0, 10);
+  const dir = path.join("data", block.retailer, block.block_id.replace(/[^a-z0-9@_.-]/gi, "_")); fs.mkdirSync(dir, { recursive: true });
+  const base = "https://api.aldi.com.au/v3/product-search?currency=AUD&serviceType=walk-in&limit=60";
+  const queries = [...(a.terms || []).map(t => ({ q: t, url: `${base}&q=${encodeURIComponent(t)}` })), ...(a.categories || []).map(c => ({ q: "cat:" + c, url: `${base}&categoryTree=${c}` }))];
+  const rows = [], seen = new Set();
+  for (const qq of queries) for (let offset = 0; offset < (a.max || 180); offset += 60) {
+    let j = null;
+    for (let tr = 0; tr < 3 && !j; tr++) { try { const r = await fetch("https://api.brightdata.com/request", { method: "POST", headers: { Authorization: `Bearer ${tok}`, "content-type": "application/json" }, body: JSON.stringify({ zone: "mcp_unlocker", url: qq.url + "&offset=" + offset, format: "raw", country: "au" }) }); const t = await r.text(); j = JSON.parse(t); } catch (e) { console.log("aldi retry", qq.q, String(e).slice(0, 120)); } }
+    if (!j || !j.data) { console.log("aldi fail", qq.q, offset); break; }
+    for (const p of j.data) { const row = { sku: p.sku, brand: p.brandName, name: p.name, size: p.sellingSize, price: p.price && p.price.amount / 100, was_price: p.price && p.price.wasPriceDisplay, cup: p.price && p.price.comparisonDisplay, cup_cents: p.price && p.price.comparison, on_sale: p.onSaleDateDisplay, categories: (p.categories || []).map(c => c.name).join(" > "), slug: p.urlSlugText, term: qq.q };
+      if (seen.has(p.sku)) continue; seen.add(p.sku); rows.push(row); console.log("ALROW\t" + JSON.stringify(row)); }
+    const tot = j.meta && j.meta.pagination && j.meta.pagination.totalCount || 0; console.log("aldi", qq.q, offset, j.data.length, "of", tot);
+    if (offset + 60 >= tot) break;
+  }
+  fs.writeFileSync(path.join(dir, day + ".json"), JSON.stringify({ block_id: block.block_id, pulled_at: new Date().toISOString(), rows })); process.exit(0);
+}
 if (block.woolworths_au) { // Woolworths AU search JSON via Web Unlocker (country au), compacted to the fields we land
   const tok = process.env.BRD_API_TOKEN; if (!tok) { console.error("missing BRD_API_TOKEN"); process.exit(2); }
   const w = block.woolworths_au; const day = new Date().toISOString().slice(0, 10);
