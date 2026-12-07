@@ -237,6 +237,7 @@ if (block.woolworths_au_stores) { // Woolworths AU store-pinned read: Scraping B
   const pg = await br.newPage();
   await pg.goto("https://www.woolworths.com.au/shop/search/products?searchTerm=mousse", { waitUntil: "domcontentloaded", timeout: 120000 }); await pg.waitForTimeout(6000);
   const call = (method, url, body) => pg.evaluate(async ([m, u, b]) => { try { const r = await fetch(u, { method: m, credentials: "include", headers: { "content-type": "application/json", accept: "application/json" }, body: b ? JSON.stringify(b) : undefined }); return { status: r.status, text: await r.text() }; } catch (e) { return { status: -1, text: String(e) }; } }, [method, url, body]);
+  if (w.map_endpoints) { const found = await pg.evaluate(async () => { const out = new Set(); const srcs = [...document.querySelectorAll("script[src]")].map(x => x.src).filter(u => u.includes("woolworths")); for (const u of srcs.slice(0, 40)) { try { const t = await (await fetch(u)).text(); for (const m of t.matchAll(/["'`](\/?apis?\/[A-Za-z0-9_\/\-\.\$\{\}]*(?:ulfil|ickup|tore|ddress|ocation)[A-Za-z0-9_\/\-\.\$\{\}\?=&]*)/g)) out.add(m[1]); } catch (e) {} } return [srcs.length, ...out]; }); console.log("WSMAP\t" + JSON.stringify(found).slice(0, 6000)); }
   if (w.probe) for (const [m, u, b] of w.probe) { const r = await call(m, u, b); console.log("WSPROBE\t" + JSON.stringify({ m, u, b, status: r.status, text: r.text.slice(0, 700) })); }
   for (const st of (w.stores || [])) {
     let pin = null;
