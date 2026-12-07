@@ -63,6 +63,7 @@ if (block.woolworths_au) { // Woolworths AU search JSON via Web Unlocker (countr
         }
       } catch (e) { rec.error = String(e).slice(0, 300); }
     }
+    for (const h of rec.houses) console.log("WWROW\t" + JSON.stringify({ t: term, ...h, pies_category: undefined, barcode: undefined }));
     console.log(`woolworths "${term}": status=${rec.status} houses=${rec.houses.length} store=${rec.store} err=${rec.error}`);
     out.searches[term] = rec;
   }
