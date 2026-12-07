@@ -1,3 +1,8 @@
-{"block_id":"au-woolworths-storeprobe","retailer":"woolworths-au","woolworths_au_stores":{"map_endpoints":true,
+{"block_id":"au-woolworths-storeprobe","retailer":"woolworths-au","woolworths_au_stores":{"pin_by_postcode":true,
  "probe":[],
- "stores":[{"store":"default","state":"?","name":"session default"}],"pin":[],"terms":["goraw desserts","go raw mousse","wicked sister protein pudding"],"brands":["goraw","wicked"]}}
+ "stores":[{"store":"default","state":"?","name":"session default"},
+  {"store":"nsw","state":"NSW","postcode":"2000"},{"store":"nsw-north","state":"NSW","postcode":"2481"},{"store":"vic","state":"VIC","postcode":"3000"},
+  {"store":"qld","state":"QLD","postcode":"4000"},{"store":"wa","state":"WA","postcode":"6000"},{"store":"sa","state":"SA","postcode":"5000"},
+  {"store":"tas","state":"TAS","postcode":"7000"},{"store":"act","state":"ACT","postcode":"2601"},{"store":"nt","state":"NT","postcode":"0800"}],
+ "stockcodes":[394218,6004012,169531],
+ "terms":["goraw"],"brands":["goraw","go raw"]}}

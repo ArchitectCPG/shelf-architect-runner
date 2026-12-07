@@ -242,6 +242,14 @@ if (block.woolworths_au_stores) { // Woolworths AU store-pinned read: Scraping B
   for (const st of (w.stores || [])) {
     let pin = null;
     for (const [m, u, b] of (w.pin || [])) { const bb = JSON.parse(JSON.stringify(b).replaceAll('"{{store}}"', String(Number(st.store))).replaceAll("{{store}}", String(st.store)).replaceAll("{{postcode}}", String(st.postcode || ""))); const r = await call(m, u.replaceAll("{{store}}", st.store).replaceAll("{{postcode}}", st.postcode || ""), bb); pin = { u, status: r.status, text: r.text.slice(0, 300) }; console.log("WSPIN\t" + JSON.stringify({ store: st.store, ...pin })); }
+    if (w.pin_by_postcode && st.postcode) {
+      const sr = await call("GET", `/api/v3/ui/fulfilment/stores?postcode=${st.postcode}`); console.log("WSPROBE\t" + JSON.stringify({ store: st.store, u: "fulfilment/stores", status: sr.status, text: sr.text.slice(0, 500) }));
+      let sj = null; try { sj = JSON.parse(sr.text); } catch (e) {}
+      const s0 = sj && (sj.Stores || sj.stores || sj)[0];
+      if (s0) { const aid = s0.AddressId ?? s0.addressId; st.name = s0.Description || s0.Name || st.name; st.pinned_store = s0.FulfilmentStoreId ?? s0.fulfilmentStoreId;
+        for (const [m, u, b] of [["POST", "/api/v3/ui/fulfilment", { addressId: aid, fulfilmentMethod: "Pickup" }], ["POST", "/apis/ui/Fulfilment", { addressId: aid, fulfilmentMethod: "Pickup" }]]) { const r = await call(m, u, b); console.log("WSPIN\t" + JSON.stringify({ store: st.store, aid, pinned_store: st.pinned_store, u, status: r.status, text: r.text.slice(0, 300) })); if (r.status === 200) break; } }
+    }
+    for (const sc of (w.stockcodes || [])) { const r = await call("GET", `/apis/ui/product/detail/${sc}`); let j = null; try { j = JSON.parse(r.text); } catch (e) {} const p = j && (j.Product || j); console.log("WSDET\t" + JSON.stringify(p && p.Stockcode ? { store: st.store, state: st.state, store_name: st.name, fulfil_store: p.FulfilmentStoreId, stockcode: p.Stockcode, name: p.DisplayName, price: p.Price, was_price: p.WasPrice, instore_price: p.InstorePrice, half_price: p.IsHalfPrice, ranged: p.IsRanged, in_stock: p.IsInStock, available: p.IsAvailable, purchasable: p.IsPurchasable } : { store: st.store, stockcode: sc, status: r.status, text: r.text.slice(0, 200) })); }
     for (const term of w.terms) {
       const r = await call("GET", `/apis/ui/Search/products?searchTerm=${encodeURIComponent(term)}&pageSize=36&pageNumber=1&sortType=TraderRelevance`);
       let j = null; try { j = JSON.parse(r.text); } catch (e) { console.log("WSFAIL\t" + JSON.stringify({ store: st.store, term, status: r.status, text: r.text.slice(0, 200) })); continue; }
