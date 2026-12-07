@@ -45,6 +45,29 @@ if (block.kroger_api) { // Kroger Developer API: client_credentials -> locations
   fs.writeFileSync(path.join(outDir, `${day}.json`), JSON.stringify(o, null, 1));
   console.log(`\nRESULT block=${o.block_id} store=${o.store_set} houses=${o.houses.length} error=${o.error}`); process.exit(o.error ? 1 : 0);
 }
+if (block.woolworths_au) { // Woolworths AU search JSON via Web Unlocker (country au), compacted to the fields we land
+  const tok = process.env.BRD_API_TOKEN; if (!tok) { console.error("missing BRD_API_TOKEN"); process.exit(2); }
+  const w = block.woolworths_au; const day = new Date().toISOString().slice(0, 10);
+  const dir = path.join("data", block.retailer, block.block_id.replace(/[^a-z0-9@_.-]/gi, "_")); fs.mkdirSync(dir, { recursive: true });
+  const out = { block_id: block.block_id, retailer: block.retailer, pulled_at: new Date().toISOString(), runner: "github-actions+unlocker-au", searches: {} };
+  for (const term of w.terms) {
+    const url = `https://www.woolworths.com.au/apis/ui/Search/products?searchTerm=${encodeURIComponent(term)}&pageSize=${w.page_size || 36}&pageNumber=1&sortType=TraderRelevance`;
+    let rec = { status: null, error: null, store: null, total: null, houses: [] };
+    for (let attempt = 0; attempt < 3 && !rec.houses.length; attempt++) {
+      try {
+        const r = await fetch("https://api.brightdata.com/request", { method: "POST", headers: { Authorization: `Bearer ${tok}`, "content-type": "application/json" }, body: JSON.stringify({ zone: w.zone || "mcp_unlocker", url, format: "raw", country: "au" }) });
+        rec.status = r.status; const t = await r.text(); const j = JSON.parse(t); rec.total = j.SearchResultsCount ?? null;
+        for (const g of (j.Products || [])) for (const p of (g.Products || [])) {
+          const a = p.AdditionalAttributes || {}; rec.store = rec.store || p.FulfilmentStoreId || null;
+          rec.houses.push({ stockcode: p.Stockcode, brand: p.Brand, name: p.DisplayName, size: p.PackageSize, price: p.Price, was_price: p.WasPrice, instore_price: p.InstorePrice, on_special: p.IsOnSpecial, half_price: p.IsHalfPrice, cup_price: p.CupPrice, cup_measure: p.CupMeasure, instore_cup_price: p.InstoreCupPrice, ranged: p.IsRanged, in_stock: p.IsInStock, marketplace: p.IsMarketProduct, sponsored: p.IsSponsoredAd, barcode: p.Barcode, category: a.sapcategoryname || null, subcategory: a.sapsubcategoryname || null, segment: a.sapsegmentname || null, pies_category: a.piescategorynamesjson || null });
+        }
+      } catch (e) { rec.error = String(e).slice(0, 300); }
+    }
+    console.log(`woolworths "${term}": status=${rec.status} houses=${rec.houses.length} store=${rec.store} err=${rec.error}`);
+    out.searches[term] = rec;
+  }
+  fs.writeFileSync(path.join(dir, `${day}.json`), JSON.stringify(out, null, 1)); process.exit(0);
+}
 if (block.api_unlock) { // Bright Data Web Unlocker: fetch a URL through the unlocker zone (no browser), save body
   const tok = process.env.BRD_API_TOKEN; if (!tok) { console.error("missing BRD_API_TOKEN"); process.exit(2); }
   const u = block.api_unlock; const dir = path.join("data", block.retailer, block.block_id.replace(/[^a-z0-9@_.-]/gi, "_")); fs.mkdirSync(dir, { recursive: true }); const res = {};
