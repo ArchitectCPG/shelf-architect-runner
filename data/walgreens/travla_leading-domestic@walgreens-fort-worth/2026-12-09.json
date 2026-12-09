@@ -1,0 +1,37 @@
+{
+  "block_id": "travla/leading-domestic@walgreens-fort-worth",
+  "retailer": "walgreens",
+  "zip": "beer",
+  "neighborhood": "leading-domestic",
+  "pulled_at": "2026-12-09T23:14:50.100Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "76107",
+  "store_set": "4515 Camp Bowie Blvd, Fort Worth, TX",
+  "url_final": "https://www.walgreens.com/search/results.jsp?Ntt=light%20beer&analyticsTag=global",
+  "houses": [],
+  "raw_text_chars": 1634,
+  "steps": [
+    "23:14:50 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "23:14:51 connected to Bright Data Scraping Browser",
+    "23:14:54 goto https://www.walgreens.com/",
+    "23:15:02 captcha check passed",
+    "23:15:12 js ok clicked Nearest store 11607 98th Ave Ne, Kirklan | zipbox=true | dlg= | url=http",
+    "23:15:13 type_marked [data-zipbox='1']",
+    "23:15:21 js ok picked Shop this store of 10 | Skip to main content Earn up to $25 in rewards* 2",
+    "23:15:27 goto https://www.walgreens.com/",
+    "23:15:35 captcha check passed",
+    "23:15:44 search \"light beer\"",
+    "23:16:07 scrolled x3",
+    "23:16:13 store_set: 4515 Camp Bowie Blvd, Fort Worth, TX",
+    "23:16:13 few houses, reloading once",
+    "23:16:28 extracted 0 houses; raw text 1634 chars"
+  ],
+  "error": null,
+  "js_results": [
+    "clicked Nearest store 11607 98th Ave Ne, Kirklan | zipbox=true | dlg= | url=https://www.walgreens.com/",
+    "picked Shop this store of 10 | Skip to main content Earn up to $25 in rewards* 20% OFF $50+ eligible items sitewide* with code GIFT20 50% OFF Everything Photo Nearest store 11607 98th Ave Ne, Kirkland, WA Account Menu Pharmacy Health Services Shop Savings Photo Financial Services Weekly Ad Holiday Shop Vaccinations Español Find a Walgreens location Use my location View on map Include pharmacy-only locations 0.24 mi 4515 CAMP BOWIE BLVD FORT WORTH, TX 76107 Southeast corner of HULEN & CAMP BOWIE Today's store hours: 7AM - 11PM Today's pharmacy hours: 9AM - 8PM Pickup (curbside, drive-thru or in store) Shop this store View store details 1.93 mi 4350 OAK PARK LN FORT WORTH, TX 76109 Northeast corner of HULEN & OAK PARK Today's store hours: 7AM - 12AM Today's pharmacy hours: 9AM - 9PM Pickup (curbside, drive-thru or in store) Shop this store View store details 2.19 mi 6346 CAMP BOWIE BLVD FORT WORTH, TX 76116 CAMP BOWIE &"
+  ],
+  "reloaded": true,
+  "houses_text": 0
+}

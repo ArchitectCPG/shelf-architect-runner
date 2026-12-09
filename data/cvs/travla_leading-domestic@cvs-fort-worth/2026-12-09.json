@@ -1,0 +1,101 @@
+{
+  "block_id": "travla/leading-domestic@cvs-fort-worth",
+  "retailer": "cvs",
+  "zip": "beer",
+  "neighborhood": "leading-domestic",
+  "pulled_at": "2026-12-09T22:59:26.220Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "76107",
+  "store_set": null,
+  "url_final": "https://www.cvs.com/search?searchTerm=salsa",
+  "houses": [
+    {
+      "name": "Frito-Lay Tostitos Salsa Con Queso Medium",
+      "brand": "36.6¢/oz.",
+      "price": "$5.49",
+      "size": "",
+      "img": "https://www.cvs.com/shop-assets/media/snap-badge.b9433126.svg",
+      "link": "https://www.cvs.com/shop/frito-lay-tostitos-salsa-con-queso-medium-prodid-460815",
+      "card_text": [
+        "$5.49",
+        "36.6¢/oz.",
+        "Frito-Lay Tostitos Salsa Con Queso Medium",
+        "5.0 (1)"
+      ]
+    },
+    {
+      "name": "Tostitos, Medium Dip Chunky Salsa 15.5 Oz",
+      "brand": "27.7¢/oz.",
+      "price": "$4.29",
+      "size": "15.5 Oz",
+      "img": "https://www.cvs.com/shop-assets/media/snap-badge.b9433126.svg",
+      "link": "https://www.cvs.com/shop/tostitos-medium-dip-chunky-salsa-15-5-oz-prodid-412725",
+      "card_text": [
+        "$4.29",
+        "27.7¢/oz.",
+        "Tostitos, Medium Dip Chunky Salsa 15.5 Oz",
+        "5.0 (1)"
+      ]
+    },
+    {
+      "name": "Tostitos, Chunky Salsa Mild, 15.5 Oz",
+      "brand": "27.7¢/oz.",
+      "price": "$4.29",
+      "size": "15.5 Oz",
+      "img": "https://www.cvs.com/shop-assets/media/snap-badge.b9433126.svg",
+      "link": "https://www.cvs.com/shop/tostitos-chunky-salsa-mild-15-5-oz-prodid-412724",
+      "card_text": [
+        "$4.29",
+        "27.7¢/oz.",
+        "Tostitos, Chunky Salsa Mild, 15.5 Oz",
+        "0 (0)"
+      ]
+    },
+    {
+      "name": "Herdez Salsa Verde, 8.5 OZ",
+      "brand": "26.9¢/oz.",
+      "price": "$2.29",
+      "size": "8.5 OZ",
+      "img": "https://www.cvs.com/shop-assets/media/snap-badge.b9433126.svg",
+      "link": "https://www.cvs.com/shop/herdez-salsa-verde-8-5-oz-prodid-871366",
+      "card_text": [
+        "$2.29",
+        "26.9¢/oz.",
+        "Herdez Salsa Verde, 8.5 OZ",
+        "0 (0)"
+      ]
+    }
+  ],
+  "raw_text_chars": 1153,
+  "steps": [
+    "22:59:26 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "22:59:27 connected to Bright Data Scraping Browser",
+    "22:59:36 goto https://www.cvs.com/search?searchTerm=salsa",
+    "22:59:44 captcha check passed",
+    "22:59:51 dismissed \"Close\"",
+    "22:59:51 press Escape",
+    "22:59:53 scrolled x2",
+    "22:59:57 scrolled x2",
+    "23:00:01 scrolled x2",
+    "23:00:03 js ok {\"url\":\"https://www.cvs.com/search?searchTerm=salsa\",\"title\":\"Shop Beauty, Vitam",
+    "23:00:03 store_set: null",
+    "23:00:03 attempt 2: store not pinned, fresh page",
+    "23:00:11 goto https://www.cvs.com/search?searchTerm=salsa",
+    "23:00:19 captcha check passed",
+    "23:00:27 dismissed \"2425 13TH AVE SOUTHOpen, Close\"",
+    "23:00:27 press Escape",
+    "23:00:29 scrolled x2",
+    "23:00:33 scrolled x2",
+    "23:00:37 scrolled x2",
+    "23:00:39 js ok {\"url\":\"https://www.cvs.com/search?searchTerm=salsa\",\"title\":\"Shop Beauty, Vitam",
+    "23:00:39 store_set: null",
+    "23:00:39 few houses, reloading once",
+    "23:06:01 ERROR Error: mouse.wheel: Target page, context or browser has been closed\nBrowser logs:\n\nsession killed due to 300s of network inactivity\n"
+  ],
+  "error": "Error: mouse.wheel: Target page, context or browser has been closed\nBrowser logs:\n\nsession killed due to 300s of network inactivity\n",
+  "js_results": [
+    "{\"url\":\"https://www.cvs.com/search?searchTerm=salsa\",\"title\":\"Shop Beauty, Vitamins, Medicine & Everyday Essentials | CVS.com\",\"n_links\":46,\"prices\":4,\"inputs\":[],\"body\":\"Skip to main content Showing shop results Shop Pharmacy salsa Filter Sort by: Relevance Pickup Delivery Price Reviews 4 products $5.49 36.6¢/oz. Frito-Lay Tostitos Salsa Con Queso Medium 5.0 (1) $4.29 27.7¢/oz. Tostitos, Medium Dip Chunky Salsa 15.5 Oz 5.0 (1) $4.29 27.7¢/oz. Tostitos, Chunky Salsa Mild, 15.5 Oz 0 (0) $2.29 26.9¢/oz. Herdez Salsa Verde, 8.5 OZ 0 (0) Prices may vary from online to in store. 1 Share Feedback 1-800-679-9691 | Contact Us | Terms of Use | Accessibility | Privacy Policy | WA Privacy Policy | Sitemap | Wellness Zone | © 1999 - 2026 CVS.com\"}",
+    "{\"url\":\"https://www.cvs.com/search?searchTerm=salsa\",\"title\":\"Shop Beauty, Vitamins, Medicine & Everyday Essentials | CVS.com\",\"n_links\":46,\"prices\":4,\"inputs\":[],\"body\":\"Skip to main content Showing shop results Shop Pharmacy salsa Filter Sort by: Relevance Pickup Delivery Price Reviews 4 products $5.49 36.6¢/oz. Frito-Lay Tostitos Salsa Con Queso Medium 5.0 (1) $4.29 27.7¢/oz. Tostitos, Medium Dip Chunky Salsa 15.5 Oz 5.0 (1) $4.29 27.7¢/oz. Tostitos, Chunky Salsa Mild, 15.5 Oz 0 (0) $2.29 26.9¢/oz. Herdez Salsa Verde, 8.5 OZ 0 (0) Prices may vary from online to in store. 1 Share Feedback 1-800-679-9691 | Contact Us | Terms of Use | Accessibility | Privacy Policy | WA Privacy Policy | Sitemap | Wellness Zone | © 1999 - 2026 CVS.com Improving your site experience To provide you with a personalized experience, we use technologies on this site that collect data from and about you and may record site interactions, including your searches on our site. We use this information to provide our products and services and recommendations, understand how you engage with our site, and improve the services we offer you. We may share your data with trusted third parties, including our marketing, analytics and research partners. By continuing to use our site, you agree to ourPrivacy Policy andTerms of Use. Close\"}"
+  ]
+}
