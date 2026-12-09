@@ -1,0 +1,270 @@
+{
+ "client_id": "travla",
+ "name": "Travla",
+ "sandbox_note": "Alcohol (beer) client. Runner results are sandbox; nothing lands in the Travla app without a backup and Steve's OK.",
+ "vertical": "alcohol",
+ "brand_terms": [
+  "travla"
+ ],
+ "competitor_terms": {
+  "Bud Light": [
+   "bud light"
+  ],
+  "Budweiser": [
+   "budweiser"
+  ],
+  "Coors Light": [
+   "coors light"
+  ],
+  "Miller Lite": [
+   "miller lite"
+  ],
+  "Busch": [
+   "busch"
+  ],
+  "Michelob Ultra": [
+   "michelob ultra"
+  ],
+  "Corona": [
+   "corona"
+  ],
+  "Modelo": [
+   "modelo"
+  ],
+  "Pacifico": [
+   "pacifico"
+  ],
+  "Heineken": [
+   "heineken"
+  ],
+  "Stella Artois": [
+   "stella artois"
+  ],
+  "Garage Beer": [
+   "garage beer"
+  ],
+  "Montucky": [
+   "montucky"
+  ],
+  "Outlaw": [
+   "outlaw light",
+   "outlaw beer"
+  ],
+  "Lone Star": [
+   "lone star"
+  ],
+  "Shiner": [
+   "shiner"
+  ],
+  "Foster's": [
+   "foster's",
+   "fosters"
+  ],
+  "White Claw": [
+   "white claw"
+  ],
+  "High Noon": [
+   "high noon"
+  ]
+ },
+ "markets": {
+  "fort-worth": {
+   "zip": "76107",
+   "store_expect": "Fort Worth|Dallas|Arlington|Burleson|Mansfield|Hudson Oaks|Benbrook|\\b7[56]\\d{3}\\b",
+   "lat": 32.7499,
+   "lng": -97.357,
+   "note": "Texas lead market named on the kick-off call (Fort Worth feel, not Austin)"
+  }
+ },
+ "department": "beer",
+ "neighborhoods": [
+  {
+   "id": "leading-domestic",
+   "term": "light beer",
+   "relevance": "\\b(beer|lager|pilsner|cerveza|ale|bud ?light|budweiser|coors|miller|busch|michelob|natural light|keystone|modelo|corona|pacifico|heineken|stella artois|dos equis|tecate|lone star|shiner|garage|montucky|outlaw|foster'?s|yuengling|pabst)\\b",
+   "hard_exclude": "non.?alcoholic|alcohol.?free|\\b0\\.0\\b|root beer|ginger beer|beer batter|bratwurst|brat\\b|cheese|mustard|bread|glass(es)?\\b|koozie|cooler bag|shampoo|nuts?\\b|chips?\\b|sauce|salt\\b|michelada mix|mixer",
+   "temperature": "shelf_stable",
+   "note": "Bud Light, Coors Light, Miller Lite, Busch Light, Budweiser"
+  },
+  {
+   "id": "premium-import",
+   "term": "imported beer",
+   "relevance": "\\b(beer|lager|pilsner|cerveza|ale|bud ?light|budweiser|coors|miller|busch|michelob|natural light|keystone|modelo|corona|pacifico|heineken|stella artois|dos equis|tecate|lone star|shiner|garage|montucky|outlaw|foster'?s|yuengling|pabst)\\b",
+   "hard_exclude": "non.?alcoholic|alcohol.?free|\\b0\\.0\\b|root beer|ginger beer|beer batter|bratwurst|brat\\b|cheese|mustard|bread|glass(es)?\\b|koozie|cooler bag|shampoo|nuts?\\b|chips?\\b|sauce|salt\\b|michelada mix|mixer",
+   "temperature": "shelf_stable",
+   "note": "Modelo, Corona, Pacifico, Heineken, Stella"
+  },
+  {
+   "id": "low-carb",
+   "term": "michelob ultra",
+   "relevance": "\\b(beer|lager|pilsner|cerveza|ale|bud ?light|budweiser|coors|miller|busch|michelob|natural light|keystone|modelo|corona|pacifico|heineken|stella artois|dos equis|tecate|lone star|shiner|garage|montucky|outlaw|foster'?s|yuengling|pabst)\\b",
+   "hard_exclude": "non.?alcoholic|alcohol.?free|\\b0\\.0\\b|root beer|ginger beer|beer batter|bratwurst|brat\\b|cheese|mustard|bread|glass(es)?\\b|koozie|cooler bag|shampoo|nuts?\\b|chips?\\b|sauce|salt\\b|michelada mix|mixer",
+   "temperature": "shelf_stable",
+   "note": "light and low carb shelf, anchored on its leader"
+  },
+  {
+   "id": "new-american-lager",
+   "term": "garage beer",
+   "relevance": "\\b(beer|lager|pilsner|cerveza|ale|bud ?light|budweiser|coors|miller|busch|michelob|natural light|keystone|modelo|corona|pacifico|heineken|stella artois|dos equis|tecate|lone star|shiner|garage|montucky|outlaw|foster'?s|yuengling|pabst)\\b",
+   "hard_exclude": "non.?alcoholic|alcohol.?free|\\b0\\.0\\b|root beer|ginger beer|beer batter|bratwurst|brat\\b|cheese|mustard|bread|glass(es)?\\b|koozie|cooler bag|shampoo|nuts?\\b|chips?\\b|sauce|salt\\b|michelada mix|mixer",
+   "temperature": "shelf_stable",
+   "note": "Garage Beer, Montucky, Outlaw, Lone Star, Shiner"
+  },
+  {
+   "id": "australian-flag",
+   "term": "fosters beer",
+   "relevance": "foster'?s|australia",
+   "hard_exclude": "non.?alcoholic|alcohol.?free|\\b0\\.0\\b|root beer|ginger beer|beer batter|bratwurst|brat\\b|cheese|mustard|bread|glass(es)?\\b|koozie|cooler bag|shampoo|nuts?\\b|chips?\\b|sauce|salt\\b|michelada mix|mixer",
+   "temperature": "shelf_stable",
+   "note": "Foster's as the picture of Australian beer on a US shelf"
+  },
+  {
+   "id": "seltzer-scout",
+   "term": "hard seltzer",
+   "relevance": "seltzer|white claw|high noon|truly|topo chico hard|vizzy|happy dad",
+   "hard_exclude": "non.?alcoholic|sparkling water(?!.*hard)|mixer",
+   "temperature": "shelf_stable",
+   "note": "scout only, price read"
+  },
+  {
+   "id": "brand",
+   "term": "travla beer",
+   "relevance": "\\btravla\\b",
+   "brand_only": true,
+   "temperature": "shelf_stable"
+  }
+ ],
+ "hygiene": {
+  "exclude_brands": "",
+  "fragment_brands": "",
+  "brand_canon": {
+   "fosters": "Foster's",
+   "anheuser-busch": "Budweiser"
+  },
+  "private_label_brands": "kirkland|member'?s mark",
+  "note": "Rows need pack count, container oz and price per 12 oz; non-alcoholic versions are held out."
+ },
+ "retailers": [
+  {
+   "banner": "heb",
+   "channel": "Grocery",
+   "lane": "recipe",
+   "template": "heb",
+   "market": "fort-worth",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Kroger",
+   "market": "fort-worth",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "tomthumb",
+   "channel": "Grocery",
+   "lane": "recipe",
+   "template": "tomthumb",
+   "market": "fort-worth",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "albertsons",
+   "channel": "Grocery",
+   "lane": "recipe",
+   "template": "albertsons",
+   "market": "fort-worth",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "walmart",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "walmart",
+   "market": "fort-worth",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "market": "fort-worth",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "market": "fort-worth",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "samsclub-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "sams-club",
+   "market": "fort-worth",
+   "note": "probe: Instacart slug unproven",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "walgreens",
+   "channel": "Drug",
+   "lane": "recipe",
+   "template": "walgreens",
+   "market": "fort-worth",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "cvs",
+   "channel": "Drug",
+   "lane": "recipe",
+   "template": "cvs",
+   "market": "fort-worth",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "market": "fort-worth",
+   "note": "probe: Instacart slug unproven",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "specs-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "specs",
+   "market": "fort-worth",
+   "note": "probe: Instacart slug unproven",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "7eleven-ic",
+   "channel": "Convenience",
+   "lane": "instacart",
+   "slug": "7-eleven",
+   "market": "fort-worth",
+   "note": "probe: Instacart slug unproven",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  }
+ ]
+}
