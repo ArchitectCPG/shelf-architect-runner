@@ -1,0 +1,29 @@
+{
+  "block_id": "travla/seltzer-scout@giant-food-ic-laurel-md",
+  "retailer": "giant-food-ic",
+  "zip": "beer",
+  "neighborhood": "seltzer-scout",
+  "pulled_at": "2026-12-10T15:46:02.696Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "20707",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/giant-food/s?k=hard%20seltzer",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "15:46:02 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "15:46:04 connected to Bright Data Scraping Browser",
+    "15:47:48 goto https://www.instacart.com/store/giant-food/s?k=hard seltzer",
+    "15:47:56 captcha check passed",
+    "15:48:13 dismiss: nothing to close",
+    "15:48:26 js_houses 0 store null",
+    "15:48:28 store_set: null",
+    "15:48:28 attempt 2: store not pinned, fresh page",
+    "15:49:04 ERROR Error: page.goto: Protocol error (Page.navigate): Connection to destination host www.instacart.com:443 timed out. The target server did not respond within the allocated time. This could indicate the server is down, overloaded, or blocking connections. Please verify the target URL and port are correct and try again. (proxy_error). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy_error-messages\nCall log:\n  - navigating to \"https://www.instacart.com/store/giant-fo"
+  ],
+  "error": "Error: page.goto: Protocol error (Page.navigate): Connection to destination host www.instacart.com:443 timed out. The target server did not respond within the allocated time. This could indicate the server is down, overloaded, or blocking connections. Please verify the target URL and port are correct and try again. (proxy_error). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy_error-messages\nCall log:\n  - navigating to \"https://www.instacart.com/store/giant-fo",
+  "js_houses": [],
+  "js_store": null,
+  "js_debug": "DefaultShop 200 1637|ShopCollectionScoped 200 282|collection shops 0 noshop {\"data\":{\"defaultShop\":{\"id\":\"8251\",\"retailer\":{\"id\":\"5\",\"categories\":[\"grocery\",\"club\",\"readymeals\",\"gifts\",\"wholesale\"],\"homeCategories\":[\"club\"],\"slug\":\"costco\",\"name\":\"Costco\",\"retailerType\":\"Club/Warehouse Store\",\"backgroundColorHex\":\"#0060a9\",\"refreshHeaderBackgroundColorHex\":\"#0060a9\",\"logoBackgroundColorHex\":\"#ffffff\",\"viewSection\":{\"id\":\"retailers_response_backed:8af000b9:retailer:5\",\"nameString\":\"Costco\",\"retailerCardCategories\":[],\"logoImage\":{\"id\":\"f95775e5\",\"altText\":\"Costco logo\",\""
+}

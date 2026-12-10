@@ -1,0 +1,53 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-washington-dc",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T17:11:09.895Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "20002",
+ "store_set": "HART Harris Teeter - Constitution Square (09700352) 1201 1st St NE Washington 20002",
+ "houses": [
+  {
+   "name": "Garage Beer™ Classic Lime Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400861",
+   "product_id": "0085183400861",
+   "size": "12 cans / 12 fl oz",
+   "price": "$16.99",
+   "regular_price": 16.99,
+   "promo_price": null,
+   "availability": "delivery",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400861",
+   "link": "https://www.kroger.com/p/garage-beer-classic-lime-beer/0085183400861?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer™ Classic Light Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400860",
+   "product_id": "0085183400860",
+   "size": "12 cans / 12 fl oz",
+   "price": null,
+   "regular_price": null,
+   "promo_price": null,
+   "availability": "",
+   "stock": null,
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400860",
+   "link": "https://www.kroger.com/p/garage-beer-classic-light-beer/0085183400860?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "17:11:10 locations near 20002: 44 chains=HART",
+  "17:11:10 store HART Harris Teeter - Constitution Square (09700352) 1201 1st St NE Washington 20002",
+  "17:11:10 products start=0: 2",
+  "17:11:10 extracted 2 houses"
+ ],
+ "error": null
+}

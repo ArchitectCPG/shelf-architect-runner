@@ -1,0 +1,22 @@
+{
+  "block_id": "travla/australian-flag@acme-markets-ic-wilmington-de",
+  "retailer": "acme-markets-ic",
+  "zip": "beer",
+  "neighborhood": "australian-flag",
+  "pulled_at": "2026-12-10T17:00:42.450Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "19703",
+  "store_set": null,
+  "url_final": "about:blank",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "17:00:42 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "17:00:43 connected to Bright Data Scraping Browser",
+    "17:01:05 step failed (Error: page.goto: Protocol error (Page.navigate): Proxy Connect Timeout (proxy_t), will retry recipe",
+    "17:05:43 store_js failed Error: page.evaluate: Target page, context or browser has be",
+    "17:05:43 ERROR Error: page.evaluate: Target page, context or browser has been closed"
+  ],
+  "error": "Error: page.evaluate: Target page, context or browser has been closed"
+}

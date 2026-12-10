@@ -1,0 +1,2054 @@
+{
+  "block_id": "travla/new-american-lager@safeway-ic-washington-dc",
+  "retailer": "safeway-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T17:23:47.946Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "20002",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/safeway/s?k=garage%20beer",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "17:23:47 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "17:23:48 connected to Bright Data Scraping Browser",
+    "17:25:13 goto https://www.instacart.com/store/safeway/s?k=garage beer",
+    "17:25:21 captcha check passed",
+    "17:25:36 dismiss: nothing to close",
+    "17:27:03 js_houses 145 store API zip 20002 shop 23334 location 1960 retailer safeway",
+    "17:27:04 store_set: null",
+    "17:27:04 attempt 2: store not pinned, fresh page",
+    "17:29:04 ERROR TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/safeway/s?k=garage%20beer\", waiting until \"domcontentloaded\"\n"
+  ],
+  "error": "TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/safeway/s?k=garage%20beer\", waiting until \"domcontentloaded\"\n",
+  "js_houses": [
+    {
+      "name": "Narragansett Brewing Company Lager 12pk 12 oz cans",
+      "size": "12 oz",
+      "brand": "narragansett brewing company",
+      "price": "$15.99",
+      "item_id": "items_1960-20577519",
+      "product_id": "20577519",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_937eddb3-374d-4ea3-8530-20ca298d2886.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "12pk 12 oz cans",
+        "12 x 12 oz",
+        "$0.11/fl oz"
+      ]
+    },
+    {
+      "name": "Cigar City Brewing Jai Alai IPA 12 Pack 12 oz Cans",
+      "size": "12 fl oz",
+      "brand": "cigar city brewing",
+      "price": "$20.99",
+      "item_id": "items_1960-18490002",
+      "product_id": "18490002",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ab125e17-1b4e-4964-a17e-2656e717b7f3.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 Pack 12 oz Cans",
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Guinness Draught Stout, 4 pack Cans, 14.9 fl oz, 4.1% ABV",
+      "size": "14.9 fl oz",
+      "brand": "guinness",
+      "price": "$12.99",
+      "item_id": "items_1960-2579716",
+      "product_id": "2579716",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7f96c0b6-890c-4245-823f-bd266e57b4d2.jpg",
+      "availability": "inStock",
+      "hints": [
+        "4 pack Cans, 14.9 fl oz, 4.1% ",
+        "4 x 14.9 fl oz",
+        "$0.87/fl oz"
+      ]
+    },
+    {
+      "name": "Guinness Extra Stout Import Beer, 6 pack Bottles, 11.2 fl oz, 5.6% ABV",
+      "size": "11.2 fl oz",
+      "brand": "guinness",
+      "price": "$15.99",
+      "item_id": "items_1960-45093",
+      "product_id": "45093",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_618af65e-4865-42ab-bafe-2809494a3dc5.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 pack Bottles, 11.2 fl oz, 5.",
+        "6 x 11.2 fl oz",
+        "$0.24/fl oz"
+      ]
+    },
+    {
+      "name": "Oskar Blues Dale's Pale Ale 12 Pack - 12 Fl Oz",
+      "size": "12 fl oz",
+      "brand": "oskar blues",
+      "price": "$23.99",
+      "item_id": "items_1960-16930499",
+      "product_id": "16930499",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_831617e5-1525-467c-bbbe-9296021360b3.png",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack - 12 Fl Oz",
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light Beer Bottles",
+      "size": "12 fl oz",
+      "brand": "michelob ultra",
+      "price": "$12.99",
+      "item_id": "items_1960-16880695",
+      "product_id": "16880695",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_544b2add-8b02-437e-83c2-4dc9417fdce1.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "$0.18/fl oz"
+      ]
+    },
+    {
+      "name": "Outlaw Light American Light Beer",
+      "size": "12 fl oz",
+      "brand": "outlaw light",
+      "price": "$16.99",
+      "item_id": "items_1960-29239913",
+      "product_id": "29239913",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e75f6bd8-c86c-4c1c-8de8-823623f939ba.png",
+      "availability": "inStock",
+      "hints": [
+        "24 x 12 fl oz",
+        "$0.06/fl oz"
+      ]
+    },
+    {
+      "name": "Coors Light American Light Lager Beer, 4.2% ABV, 12-pack, 12-oz beer cans",
+      "size": "12 fl oz",
+      "brand": "coors light",
+      "price": "$14.99",
+      "item_id": "items_1960-16774198",
+      "product_id": "16774198",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_3c273c3e-84f8-4c98-93ee-dc4d1588465a.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 fl oz",
+        "$0.10/fl oz"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light Beer Slim Cans",
+      "size": "12 fl oz",
+      "brand": "michelob ultra",
+      "price": "$28.99",
+      "item_id": "items_1960-125863",
+      "product_id": "125863",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d6329af2-061b-4e93-b529-368d8de6a7f9.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Modelo Especial Mexican Lager Import Beer Bottles",
+      "size": "12 oz",
+      "brand": "modelo especial",
+      "price": "$15.99",
+      "item_id": "items_1960-45017",
+      "product_id": "45017",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5f1f63fc-e5e0-47ed-a4ed-ab8deaf42d65.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 oz"
+      ]
+    },
+    {
+      "name": "Coors Light Beer, American Light Lager Beer, 24-pack, 12-oz beer cans, 4.2% ABV",
+      "size": "12 fl oz",
+      "brand": "coors light",
+      "price": "$28.99",
+      "item_id": "items_1960-16930405",
+      "product_id": "16930405",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_51797c28-488a-43ec-b393-285200990f0c.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz",
+        "$0.10/fl oz"
+      ]
+    },
+    {
+      "name": "Miller Lite American Light Lager Beer, 24-pack, 12-oz beer cans, 4.2% ABV",
+      "size": "12 fl oz",
+      "brand": "miller lite",
+      "price": "$28.99",
+      "item_id": "items_1960-3239298",
+      "product_id": "3239298",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_44d2d60b-38b2-4309-ac69-5e228b279f6b.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz",
+        "$0.10/fl oz"
+      ]
+    },
+    {
+      "name": "Pabst Blue Ribbon Lager",
+      "size": "12 fl oz",
+      "brand": "pabst blue ribbon",
+      "price": "$25.99",
+      "item_id": "items_1960-3349580",
+      "product_id": "3349580",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_3209f683-4016-40f5-bee1-51aabf4b40ba.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "30 x 12 fl oz",
+        "$0.07/fl oz"
+      ]
+    },
+    {
+      "name": "Modelo Oro Mexican Lager Import Lower Calorie* Light Beer Cans",
+      "size": "12 oz",
+      "brand": "modelo oro",
+      "price": "$20.99",
+      "item_id": "items_1960-26326328",
+      "product_id": "26326328",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f18b14a6-8643-4cf2-8410-086e7ce81bfb.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 oz"
+      ]
+    },
+    {
+      "name": "Modelo Especial Mexican Lager Import Beer Cans",
+      "size": "12 fl oz",
+      "brand": "modelo especial",
+      "price": "$37.99",
+      "item_id": "items_1960-16788156",
+      "product_id": "16788156",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_1ceebb36-e0aa-4432-9ce4-6c5978fef43e.jpg",
+      "availability": "inStock",
+      "hints": [
+        "24 x 12 fl oz",
+        "$0.13/fl oz"
+      ]
+    },
+    {
+      "name": "Cigar City Brewing Jai Alai IPA",
+      "size": "12 oz",
+      "brand": "cigar city brewing",
+      "price": "$12.99",
+      "item_id": "items_1960-160397",
+      "product_id": "160397",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bcbf0229-6428-4117-ac4c-2e95d5693bdf.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 oz"
+      ]
+    },
+    {
+      "name": "Sierra Nevada Torpedo IPA Pack Craft Beer 12 Pack 12oz Cans",
+      "size": "12 oz",
+      "brand": "sierra nevada",
+      "price": "$26.99",
+      "item_id": "items_1960-68477150",
+      "product_id": "68477150",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2292853e-ce94-4f55-8737-1b4b246729e5.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack 12oz Cans",
+        "12 x 12 oz"
+      ]
+    },
+    {
+      "name": "Smirnoff Icy Island Variety Pack, 12 fl oz, 12 Pack Cans, 4.5% ABV",
+      "size": "12 fl oz",
+      "brand": "smirnoff",
+      "price": "$26.99",
+      "item_id": "items_1960-93232963",
+      "product_id": "93232963",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5a2098bd-8838-424b-a712-cf2a6262faa7.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack Cans, 4.5% ABV",
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Founders Brewing All Day IPA, Cans",
+      "size": "12 fl oz",
+      "brand": "founders brewing",
+      "price": "$26.99",
+      "item_id": "items_1960-251481",
+      "product_id": "251481",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ff7f26a6-beae-4c28-a1b8-b8629a0c6049.png",
+      "availability": "inStock",
+      "hints": [
+        "15 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Miller Lite American Light Lager Beer, 12-pack, 12-oz beer bottles, 4.2% ABV",
+      "size": "12 fl oz",
+      "brand": "miller lite",
+      "price": "$14.99",
+      "item_id": "items_1960-45069",
+      "product_id": "45069",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_61e845ac-0b34-4b0d-a514-3785298835c7.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 x 12 fl oz",
+        "$0.10/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Run Wild IPA",
+      "size": "12 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$22.99",
+      "item_id": "items_1960-24785322",
+      "product_id": "24785322",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2f7d42d8-80bc-44c7-a472-5517ac69e208.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 each",
+        "12 x 12 fl oz",
+        "$0.16/fl oz"
+      ]
+    },
+    {
+      "name": "Miller Lite American Pilsner Light Lager Beer, 4.2% ABV",
+      "size": "12 fl oz",
+      "brand": "miller lite",
+      "price": "$14.99",
+      "item_id": "items_1960-45070",
+      "product_id": "45070",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b8d11164-50d3-4caa-ad7a-8667c6b936e9.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "2 x 12 fl oz",
+        "12 x 12 fl oz",
+        "$0.10/fl oz"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 24 Pack, 12 Fl Oz Cans",
+      "size": "12 fl oz",
+      "brand": "bud light",
+      "price": "$28.99",
+      "item_id": "items_1960-361",
+      "product_id": "361",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_267931a0-e64a-4150-b2a8-c30679e3597a.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 Pack, 12 Fl Oz Cans",
+        "24 x 12 fl oz",
+        "$0.10/fl oz"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light Beer",
+      "size": "12 fl oz",
+      "brand": "michelob ultra",
+      "price": "$28.99",
+      "item_id": "items_1960-125866",
+      "product_id": "125866",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2cfb7817-9f3a-4745-8eff-b22464c3e2b4.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "18 x 12 fl oz",
+        "$0.13/fl oz"
+      ]
+    },
+    {
+      "name": "Oskar Blues Dale's Pale Ale",
+      "size": "12 fl oz",
+      "brand": "oskar blues",
+      "price": "$11.49",
+      "item_id": "items_1960-123285",
+      "product_id": "123285",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e5095e8f-890f-486b-8130-a9307efa31f8.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "$0.16/fl oz"
+      ]
+    },
+    {
+      "name": "Ketel One Vodka",
+      "size": "375 ml",
+      "brand": "ketel one",
+      "price": "$22.99",
+      "item_id": "items_1960-204106",
+      "product_id": "204106",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_dd7a4c85-e714-480c-b042-897d6674a356.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Ketel One Vodka",
+      "size": "750 ml",
+      "brand": "ketel one",
+      "price": "$29.99",
+      "item_id": "items_1960-3053255",
+      "product_id": "3053255",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_dd37fe19-696a-41c5-a8d2-e44f18bc402c.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Ketel One Botanical Peach & Orange Blossom Vodka Distilled With Real Botanicals And Infused With Natural Flavors",
+      "size": "750 ml",
+      "brand": "ketel one",
+      "price": "$29.99",
+      "item_id": "items_1960-18560525",
+      "product_id": "18560525",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_18aeb03c-3e90-4c55-883a-c56c0c101f4e.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Ketel One Botanical Grapefruit & Rose Vodka Distilled With Real Botanicals And Infused With Natural Flavors",
+      "size": "750 ml",
+      "brand": "ketel one",
+      "price": "$29.99",
+      "item_id": "items_1960-18562488",
+      "product_id": "18562488",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6fec5c14-02dd-4d48-9b13-a1e7fb5d2dd0.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Mr Black Cold Brew Coffee Liqueur (Made with Vodka)",
+      "size": "750 ml",
+      "brand": "mr black",
+      "price": "$30.99",
+      "item_id": "items_1960-19490569",
+      "product_id": "19490569",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7714bc9f-cd04-43f2-940d-d1810f4c7d00.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Guinness 0 Draught Non-Alcoholic Import Beer, 4 pack Cans, 14.9 fl oz, less than 0.5% ABV",
+      "size": "59.6 fl oz",
+      "brand": "guinness",
+      "price": "$12.99",
+      "item_id": "items_1960-24573958",
+      "product_id": "24573958",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e885a6a7-907a-48a2-a5c5-537c64de3386.jpg",
+      "availability": "inStock",
+      "hints": [
+        "4 pack Cans, 14.9 fl oz, less ",
+        "4 x 14.9 oz",
+        "4 x 59.6 fl oz",
+        "$0.22/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Beer, Lite, 12 Pack",
+      "size": "12 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$22.99",
+      "item_id": "items_1960-70488430",
+      "product_id": "70488430",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_750b9cf1-9c83-48b2-b62f-651a6918bb11.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 Pack",
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Sierra Nevada Pale Ale Craft Beer 12 Pack 12oz Cans",
+      "size": "12 fl oz",
+      "brand": "sierra nevada",
+      "price": "$26.99",
+      "item_id": "items_1960-17315227",
+      "product_id": "17315227",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bd46dc26-bf16-4f22-881a-a4e01fed2aaa.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack 12oz Cans",
+        "12 x 12 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Modelo Especial Mexican Lager Import Beer Cans",
+      "size": "12 fl oz",
+      "brand": "modelo especial",
+      "price": "$30.99",
+      "item_id": "items_1960-45054",
+      "product_id": "45054",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e53d642b-847d-4fbe-bb4d-d8fd820a3061.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "18 x 12 fl oz ",
+        "18 x 12 fl oz",
+        "$0.14/fl oz"
+      ]
+    },
+    {
+      "name": "Miller Genuine Draft Beer American Style Light Lager, 6 Pack, 12 fl oz Bottles, 4.7% ABV",
+      "size": "12 fl oz",
+      "brand": "miller genuine draft",
+      "price": "$12.99",
+      "item_id": "items_1960-45123",
+      "product_id": "45123",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_06069c76-faeb-41f5-a970-1767ef115de1.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack, 12 fl oz Bottles, 4.7%",
+        "6 x 12 fl oz",
+        "$0.18/fl oz"
+      ]
+    },
+    {
+      "name": "Four Roses Distillery Four Roses Single Barrel Bourbon, 100 Proof, Kentucky",
+      "size": "750 ml",
+      "brand": "four roses distillery",
+      "price": "$55.99",
+      "item_id": "items_1960-265493",
+      "product_id": "265493",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0e18e8c5-2a89-4de9-bfe9-e43db8c49049.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Four Roses Distillery Four Roses Bourbon Whiskey, 80 Proof",
+      "size": "750 ml",
+      "brand": "four roses distillery",
+      "price": "$29.99",
+      "item_id": "items_1960-2678201",
+      "product_id": "2678201",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c41dc997-7398-4205-921e-520b72bf6149.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Four Roses Single Barrel OESQ Bourbon, 100 Proof, Kentucky, 750 ml Bottle",
+      "size": "750 ml",
+      "brand": "four roses",
+      "price": "$55.99",
+      "item_id": "items_1960-111540639",
+      "product_id": "111540639",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_3d26f912-b60d-42b3-8a8c-26ae8da66889.png",
+      "availability": "inStock",
+      "hints": [
+        "16 x 750 ml"
+      ]
+    },
+    {
+      "name": "Four Roses Distillery Four Roses Small Batch Bourbon, 90 Proof, Kentucky, 750 ml Bottle",
+      "size": "750 ml",
+      "brand": "four roses distillery",
+      "price": "$45.99",
+      "item_id": "items_1960-249480",
+      "product_id": "249480",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bd96da87-d613-4c24-a7b3-3915cc3ac86a.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Four Roses Single Barrel OESF Bourbon, 100 Proof, Kentucky, 750 ml Bottle",
+      "size": "750 ml",
+      "brand": "four roses",
+      "price": "$55.99",
+      "item_id": "items_1960-87818278",
+      "product_id": "87818278",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_71735c7e-5b8f-4455-85b3-065b60c0bce0.png",
+      "availability": "inStock",
+      "hints": [
+        "16 x 750 ml"
+      ]
+    },
+    {
+      "name": "Miller High Life American Lager Beer, 4.6% ABV, 12-pack 12-oz. beer bottles",
+      "size": "12 fl oz",
+      "brand": "miller high life",
+      "price": "$14.99",
+      "item_id": "items_1960-3085545",
+      "product_id": "3085545",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7c3d3734-c63d-443f-b28c-8b8dda28947d.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Miller Lite American Light Lager Beer, 6-pack, 12-oz beer bottles, 4.2% ABV",
+      "size": "12 fl oz",
+      "brand": "miller lite",
+      "price": "$12.99",
+      "item_id": "items_1960-16664432",
+      "product_id": "16664432",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_461cff74-67f5-4dfb-b41f-98fb9ae6cd60.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Smirnoff Ice Strawberry Sunset, 11.2 fl oz, 6 Pack Bottles, 4.5% ABV",
+      "size": "11.2 fl oz",
+      "brand": "smirnoff",
+      "price": "$14.99",
+      "item_id": "items_1960-93232966",
+      "product_id": "93232966",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_dc8339a0-7d2e-45d5-954b-7adc4b2abe37.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack Bottles, 4.5% ABV",
+        "6pk",
+        "6 x 11.2 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Free Wave Hazy IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_1960-24048459",
+      "product_id": "24048459",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_254cc6a8-e1f6-4ed0-a7ac-fe44bab21987.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Angel's Envy Triple Oak 46% 75Cl/750Ml",
+      "size": "750 ml",
+      "brand": "angel's envy",
+      "price": "$79.99",
+      "item_id": "items_1960-52868013",
+      "product_id": "52868013",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_3d601cf5-febf-477c-8c7a-7e4ed9996ad5.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "SKYY Vodka",
+      "size": "1.75 L",
+      "brand": "skyy",
+      "price": "$33.99",
+      "item_id": "items_1960-16709317",
+      "product_id": "16709317",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0371a151-aa00-4e80-b654-67c34cef5c55.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "SKYY Vodka",
+      "size": "0.75 L",
+      "brand": "skyy",
+      "price": "$19.99",
+      "item_id": "items_1960-16712555",
+      "product_id": "16712555",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_cad48276-9337-4fd6-806c-20707c847e7d.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Espolon Anejo Tequila",
+      "size": "750 ml",
+      "brand": "espolon",
+      "price": "$45.99",
+      "item_id": "items_1960-2910431",
+      "product_id": "2910431",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e92801ac-45bd-403e-8470-3bd9394752f9.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Wild Turkey Rare Breed, Kentucky Bourbon",
+      "size": "750 ml",
+      "brand": "wild turkey",
+      "price": "$68.99",
+      "item_id": "items_1960-2746150",
+      "product_id": "2746150",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_68aa6092-8d4f-44ba-8d6c-597446db6431.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Wild Turkey Kentucky Straight Bourbon",
+      "size": "750 ml",
+      "brand": "wild turkey",
+      "price": "$28.99",
+      "item_id": "items_1960-93142",
+      "product_id": "93142",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_33b77187-f8ac-4f51-b559-9930a45df940.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Best Day Brewing IPA Non Alcoholic Variety",
+      "size": "12 fl oz",
+      "brand": "best day brewing",
+      "price": "$24.99",
+      "item_id": "items_1960-98914749",
+      "product_id": "98914749",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4467bbb5-5f80-45ea-b899-759745e5fe1e.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light American Lager Beer 12 Pack, 12 Fl Oz Cans",
+      "size": "12 fl oz",
+      "brand": "michelob ultra",
+      "price": "$16.99",
+      "item_id": "items_1960-2823860",
+      "product_id": "2823860",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ded6edda-b0e8-4b5b-adf1-430505eeb8e6.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 Pack, 12 Fl Oz Cans",
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Narragansett Beer Beer",
+      "size": "12 fl oz",
+      "brand": "narragansett beer",
+      "price": "$26.99",
+      "item_id": "items_1960-17520144",
+      "product_id": "17520144",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ceb62947-88cc-4791-9c4b-a487d0430052.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "30 x 12 fl oz ",
+        "30 x 12 fl oz",
+        "$0.07/fl oz"
+      ]
+    },
+    {
+      "name": "Yuengling Beer, Traditional Lager, 24 Pack",
+      "size": "12 fl oz",
+      "brand": "yuengling",
+      "price": "$30.99",
+      "item_id": "items_1960-125873",
+      "product_id": "125873",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b674712d-5ae1-48de-971d-4d839449e8ad.png",
+      "availability": "inStock",
+      "hints": [
+        "24 Pack",
+        "24 x 12 fl oz ",
+        "24 x 12 fl oz",
+        "$0.11/fl oz"
+      ]
+    },
+    {
+      "name": "Coors Light Beer, American Light Lager Beer, 4.2% ABV",
+      "size": "24 fl oz",
+      "brand": "coors light",
+      "price": "$4.04",
+      "item_id": "items_1960-193375",
+      "product_id": "193375",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_1aadde42-749d-469f-b1ef-45bcbca04ff5.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.17/fl oz"
+      ]
+    },
+    {
+      "name": "Angry Orchard Crisp Apple Hard Cider",
+      "size": "12 fl oz",
+      "brand": "angry orchard",
+      "price": "$28.99",
+      "item_id": "items_1960-16921649",
+      "product_id": "16921649",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_da439469-4581-4684-875e-c30737b5272c.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 fl oz",
+        "$0.20/fl oz"
+      ]
+    },
+    {
+      "name": "Icehouse Beer, American Lager, 30 Pack, 12 fl. oz. Cans, 5.5% ABV",
+      "size": "12 fl oz",
+      "brand": "icehouse",
+      "price": "$26.99",
+      "item_id": "items_1960-95145",
+      "product_id": "95145",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7126799e-5ff8-452b-a9bc-7a6b9ee226d1.jpg",
+      "availability": "inStock",
+      "hints": [
+        "30 Pack, 12 fl. oz. Cans, 5.5% ",
+        "30 x 12 fl oz ",
+        "30 x 12 fl oz",
+        "$0.07/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Run Wild Non-Alcoholic IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_1960-19052357",
+      "product_id": "19052357",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40ef7168-a6c7-45a3-88b5-cef6ecb2343e.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 72 fl oz"
+      ]
+    },
+    {
+      "name": "Smirnoff Ice Original, 6 pack Bottles, 11.2 fl oz, 4.5% ABV",
+      "size": "11.2 oz",
+      "brand": "smirnoff",
+      "price": "$15.99",
+      "item_id": "items_1960-470",
+      "product_id": "470",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_79e28013-ea47-4688-98eb-4cfd7a68e916.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 pack Bottles, 11.2 fl oz, 4.",
+        "6 x 11.2 oz",
+        "$0.24/fl oz"
+      ]
+    },
+    {
+      "name": "Angry Orchard Crisp Imperial Hard Cider, 8% ABV",
+      "size": "12 fl oz",
+      "brand": "angry orchard",
+      "price": "$16.99",
+      "item_id": "items_1960-33268289",
+      "product_id": "33268289",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2d743309-616d-4386-8d36-39f8c6c918b6.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "$0.24/fl oz"
+      ]
+    },
+    {
+      "name": "Yuengling Beer, Traditional Lager",
+      "size": "16 fl oz",
+      "brand": "yuengling",
+      "price": "$13.99",
+      "item_id": "items_1960-16535457",
+      "product_id": "16535457",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7a97f1b4-ba83-4d22-8526-6af1bf63cd4e.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 16 fl oz",
+        "$0.15/fl oz"
+      ]
+    },
+    {
+      "name": "Sierra Nevada Hazy Little Thing IPA Craft Beer 6 Pack 12oz Cans",
+      "size": "12 fl oz",
+      "brand": "sierra nevada",
+      "price": "$16.99",
+      "item_id": "items_1960-18062392",
+      "product_id": "18062392",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_83870372-e603-4d9b-99bc-18b6ce4a7fd4.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack 12oz Cans",
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Corona Light Mexican Lager Import Lower Calorie* Light Beer Cans",
+      "size": "12 fl oz",
+      "brand": "corona light",
+      "price": "$20.99",
+      "item_id": "items_1960-95256",
+      "product_id": "95256",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_aa3ac0d1-c954-4b57-902e-c4df8ff78c1e.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 x 12 fl oz",
+        "$0.15/fl oz"
+      ]
+    },
+    {
+      "name": "Kona Brewing Co. Big Wave Golden Ale Beer, 12 Pack, 12 fl oz Cans",
+      "size": "12 fl oz",
+      "brand": "kona brewing co.",
+      "price": "$16.99",
+      "item_id": "items_1960-16597836",
+      "product_id": "16597836",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e87f461a-1c8d-412f-8d2c-042760517023.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 Pack, 12 fl oz Cans",
+        "12 x 12 fl oz",
+        "$0.12/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Beer, Golden, Upside Dawn, 6 Pack",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_1960-19050582",
+      "product_id": "19050582",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f50466d0-793c-4f6e-82c2-b46869bb2a83.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 Pack",
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Athletic Lite",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_1960-26826843",
+      "product_id": "26826843",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4c8a8129-f294-4e7d-9a3e-d1acb31266ad.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Sierra Nevada Pale Ale Craft Beer 6 Pack 12oz Bottles",
+      "size": "12 oz",
+      "brand": "sierra nevada",
+      "price": "$16.99",
+      "item_id": "items_1960-16846432",
+      "product_id": "16846432",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_93111584-be70-4697-a1e9-8d24aec638dc.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 Pack 12oz Bottles",
+        "6 x 12 fl oz",
+        "6 x 12 oz",
+        "$0.24/fl oz"
+      ]
+    },
+    {
+      "name": "Montucky Cold Snacks American Lager, 4.1% ABV",
+      "size": "16 fl oz",
+      "brand": "montucky cold snacks",
+      "price": "$13.99",
+      "item_id": "items_1960-2783439",
+      "product_id": "2783439",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_60058f4c-5ea9-4383-845f-9e922e10a18e.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 16 fl oz",
+        "$0.15/fl oz"
+      ]
+    },
+    {
+      "name": "Modelo Negra Amber Lager Mexican Import Beer Bottles",
+      "size": "12 fl oz",
+      "brand": "modelo negra",
+      "price": "$15.99",
+      "item_id": "items_1960-3264025",
+      "product_id": "3264025",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_fa8d40c9-a840-42d5-9a72-be6c436f4043.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz ",
+        "6 x 12 fl oz",
+        "$0.22/fl oz"
+      ]
+    },
+    {
+      "name": "Shiner Beer",
+      "size": "12 fl oz",
+      "brand": "shiner",
+      "price": "$14.99",
+      "item_id": "items_1960-16912889",
+      "product_id": "16912889",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_289ec5ba-7cc3-4e11-aebf-d02e5a260030.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "$0.21/fl oz"
+      ]
+    },
+    {
+      "name": "Solace Brewing Co. Beer, Partly Cloudy, India Pale Ale",
+      "size": "16 fl oz",
+      "brand": "solace brewing co.",
+      "price": "$15.99",
+      "item_id": "items_1960-19335456",
+      "product_id": "19335456",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9b286652-f048-4880-a7a5-b458fc9b0cff.jpeg",
+      "availability": "highlyInStock",
+      "hints": [
+        "4 x 16 fl oz",
+        "$1.00/fl oz"
+      ]
+    },
+    {
+      "name": "Bold Rock Imperial Crate Hard Cider",
+      "size": "12 fl oz",
+      "brand": "bold rock",
+      "price": "$25.99",
+      "item_id": "items_1960-29218661",
+      "product_id": "29218661",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_3fea376a-21e7-4ee5-ac4d-ce1a080e946c.png",
+      "availability": "inStock",
+      "hints": [
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Cayman Jack Margarita, 6 Pack, 11.2 fl oz Bottles, 5.8% ABV",
+      "size": "11.2 fl oz",
+      "brand": "cayman jack",
+      "price": "$14.99",
+      "item_id": "items_1960-193404",
+      "product_id": "193404",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_38e852f2-73d5-4567-8941-6fc3044aa7d4.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 Pack, 11.2 fl oz Bottles, 5.",
+        "6 x 11.2 fl oz",
+        "$0.22/fl oz"
+      ]
+    },
+    {
+      "name": "Kona Brewing Co. Big Wave Golden Ale Beer, 6 Pack, 12 fl oz Bottles",
+      "size": "12 fl oz",
+      "brand": "kona brewing co.",
+      "price": "$12.99",
+      "item_id": "items_1960-45960",
+      "product_id": "45960",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6d5779a2-2797-4016-9db5-5bcc6d3c8b57.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 Pack, 12 fl oz Bottles",
+        "6 x 12 fl oz",
+        "$0.18/fl oz"
+      ]
+    },
+    {
+      "name": "Angry Orchard Crisp Apple Hard Cider",
+      "size": "12 fl oz",
+      "brand": "angry orchard",
+      "price": "$16.99",
+      "item_id": "items_1960-16315472",
+      "product_id": "16315472",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_fdff7be1-9758-46c6-8c01-eefb24f56044.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "$0.24/fl oz"
+      ]
+    },
+    {
+      "name": "Miller High Life High Life Beer LN Btl",
+      "size": "12 fl oz",
+      "brand": "miller high life",
+      "price": "$10.29",
+      "item_id": "items_1960-3249529",
+      "product_id": "3249529",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_17c4ab2c-4aa3-45d1-b367-0c1fa77523bd.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz ",
+        "6 x 12 fl oz",
+        "$0.14/fl oz"
+      ]
+    },
+    {
+      "name": "Natural Light Beer 18 - 12 Fl Oz Cans",
+      "size": "12 fl oz",
+      "brand": "natural light",
+      "price": "$19.99",
+      "item_id": "items_1960-1365031",
+      "product_id": "1365031",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_09d95a01-e9a1-47a8-84f5-437f5e9a74ff.jpg",
+      "availability": "inStock",
+      "hints": [
+        "18 x 12 fl oz ",
+        "18 x 12 fl oz",
+        "$0.09/fl oz"
+      ]
+    },
+    {
+      "name": "Yuengling Beer, Traditional Lager",
+      "size": "24 fl oz",
+      "brand": "yuengling",
+      "price": "$5.19",
+      "item_id": "items_1960-440611",
+      "product_id": "440611",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_3ef5b69e-92e6-4fc8-9405-007cf3390333.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Coors Banquet American Lager Beer, 5% ABV, 12-pack, 12-oz. beer bottles",
+      "size": "12 fl oz",
+      "brand": "coors banquet",
+      "price": "$14.99",
+      "item_id": "items_1960-2726618",
+      "product_id": "2726618",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_00931d27-7c1a-4df1-814b-aa7fa1108fe5.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 x 12 fl oz",
+        "$0.10/fl oz"
+      ]
+    },
+    {
+      "name": "Bold Rock Apple Hard Cider",
+      "size": "12 oz",
+      "brand": "bold rock",
+      "price": "$12.99",
+      "item_id": "items_1960-125569",
+      "product_id": "125569",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c8cd67e3-d3b8-4512-9b83-dafa7ee2f19f.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 oz",
+        "$0.18/fl oz"
+      ]
+    },
+    {
+      "name": "Sierra Nevada Trail Pass Non-Alc Variety Pack Craft Beer 12 Pack 12oz Cans",
+      "size": "12 oz",
+      "brand": "sierra nevada",
+      "price": "$26.99",
+      "item_id": "items_1960-46459805",
+      "product_id": "46459805",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5a582a0c-bba9-4799-9e6b-e82fb6f875e1.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack 12oz Cans",
+        "12 x 12 oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Miller Lite American Light Lager Beer, 1, 24-oz beer can, 4.2% ABV",
+      "size": "24 fl oz",
+      "brand": "miller lite",
+      "price": "$4.04",
+      "item_id": "items_1960-201340",
+      "product_id": "201340",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_492ae3da-dd4d-41d8-9b58-19b8c7ba7536.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.17/fl oz"
+      ]
+    },
+    {
+      "name": "Sapporo Premium Beer",
+      "size": "12 fl oz",
+      "brand": "sapporo",
+      "price": "$23.99",
+      "item_id": "items_1960-243958",
+      "product_id": "243958",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_352dae14-b095-4315-abfb-ca8918270d49.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Miller Lite American Light Lager Beer, 6-pack, 16-oz beer cans, 4.2% ABV",
+      "size": "16 fl oz",
+      "brand": "miller lite",
+      "price": "$13.99",
+      "item_id": "items_1960-3194806",
+      "product_id": "3194806",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ed92bf7b-0c30-4dc0-aa6d-793b598ee68a.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 16 fl oz ",
+        "6 x 16 fl oz",
+        "$0.15/fl oz"
+      ]
+    },
+    {
+      "name": "Solace Brewing Co. Beer, Lucy Juicy, Double IPA",
+      "size": "16 fl oz",
+      "brand": "solace brewing co.",
+      "price": "$16.99",
+      "item_id": "items_1960-19349901",
+      "product_id": "19349901",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4e95d374-a9a2-4a99-8885-0f8bd2359cd2.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "4 x 16 fl oz"
+      ]
+    },
+    {
+      "name": "Coors Light Beer, American Light Lager Beer, 6-pack, 16-oz beer cans, 4.2% ABV",
+      "size": "16 fl oz",
+      "brand": "coors light",
+      "price": "$13.99",
+      "item_id": "items_1960-210504",
+      "product_id": "210504",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_56b0c7ca-8631-491f-a0c6-26d586395b25.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 16 fl oz",
+        "$0.15/fl oz"
+      ]
+    },
+    {
+      "name": "Yuengling Traditional Lager",
+      "size": "12 fl oz",
+      "brand": "yuengling",
+      "price": "$12.99",
+      "item_id": "items_1960-125857",
+      "product_id": "125857",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b7a42de9-dcf8-4530-8cb2-ad4037985557.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz ",
+        "6 x 12 fl oz",
+        "$0.18/fl oz"
+      ]
+    },
+    {
+      "name": "Rolling Rock Lager Beer 6 Pack, 12 Fl Oz Bottles",
+      "size": "12 fl oz",
+      "brand": "rolling rock",
+      "price": "$11.49",
+      "item_id": "items_1960-78285",
+      "product_id": "78285",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_84915d4c-28e2-4fff-b851-9ab32ceac836.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack, 12 Fl Oz Bottles",
+        "6 x 12 fl oz",
+        "$0.16/fl oz"
+      ]
+    },
+    {
+      "name": "Yuengling Beer, Traditional Lager",
+      "size": "12 fl oz",
+      "brand": "yuengling",
+      "price": "$17.99",
+      "item_id": "items_1960-17327001",
+      "product_id": "17327001",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_cfb23d19-b71d-433d-b5ee-eada20d3c444.png",
+      "availability": "inStock",
+      "hints": [
+        "12 x 12 fl oz ",
+        "12 x 12 fl oz",
+        "$0.12/fl oz"
+      ]
+    },
+    {
+      "name": "Coors Banquet American Lager Beer, 5% ABV, 6-pack, 12-oz. beer bottles",
+      "size": "12 fl oz",
+      "brand": "coors banquet",
+      "price": "$12.99",
+      "item_id": "items_1960-125852",
+      "product_id": "125852",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ee2098bc-d387-4175-a308-323769df9180.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "4 x 12 fl oz",
+        "6 x 12 fl oz",
+        "$0.18/fl oz"
+      ]
+    },
+    {
+      "name": "Coors Light Beer, American Light Lager Beer, 6-pack, 12-oz beer bottles, 4.2% ABV",
+      "size": "12 fl oz",
+      "brand": "coors light",
+      "price": "$12.99",
+      "item_id": "items_1960-3094419",
+      "product_id": "3094419",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e8cabd59-178e-48b1-bffe-034e92d0a24c.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Heineken Original Lager Beer, 12 Pack, 12 fl oz Cans",
+      "size": "12 fl oz",
+      "brand": "heineken",
+      "price": "$20.99",
+      "item_id": "items_1960-3102688",
+      "product_id": "3102688",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6b52ecfc-0f67-42f6-82b3-f1c5dd0a2b77.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack, 12 fl oz Cans",
+        "12 x 12 oz ",
+        "12 x 12 oz",
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Modelo Especial Mexican Lager Import Beer Cans",
+      "size": "12 oz",
+      "brand": "modelo especial",
+      "price": "$14.99",
+      "item_id": "items_1960-29543956",
+      "product_id": "29543956",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9b90a8a6-075c-4b6e-9ac3-43c4d55fc25f.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 oz ",
+        "6 x 12 oz",
+        "$0.21/fl oz"
+      ]
+    },
+    {
+      "name": "Harp Lager Beer, 14.9oz Can, 4pk",
+      "size": "14.9 fl oz",
+      "brand": "harp",
+      "price": "$13.99",
+      "item_id": "items_1960-34956030",
+      "product_id": "34956030",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_63b59e03-3afa-4293-b966-0e090c4f8af7.jpg",
+      "availability": "inStock",
+      "hints": [
+        "4pk",
+        "4 x 14.9 fl oz"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 12 Pack, 12 Fl Oz Cans",
+      "size": "12 fl oz",
+      "brand": "bud light",
+      "price": "$17.99",
+      "item_id": "items_1960-16547972",
+      "product_id": "16547972",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a5ba6be8-00b8-4ca3-ae13-61d7d7568f09.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 Pack, 12 Fl Oz Cans",
+        "12 x 12 fl oz ",
+        "12 x 12 fl oz",
+        "$0.01/fl oz"
+      ]
+    },
+    {
+      "name": "Icehouse Beer, American Lager, 4 Pack, 16 fl. oz. Cans, 5.5% ABV",
+      "size": "16 fl oz",
+      "brand": "icehouse",
+      "price": "$5.99",
+      "item_id": "items_1960-172374",
+      "product_id": "172374",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_fa82eb8d-953a-4133-99a3-2f9f2f76ce8e.jpg",
+      "availability": "inStock",
+      "hints": [
+        "4 Pack, 16 fl. oz. Cans, 5.5% ",
+        "4 x 16 fl oz ",
+        "4 x 16 fl oz",
+        "$0.09/fl oz"
+      ]
+    },
+    {
+      "name": "Miller Lite American Light Lager Beer, 9-pack, 16-oz beer bottles, 4.2% ABV",
+      "size": "16 fl oz",
+      "brand": "miller lite",
+      "price": "$19.99",
+      "item_id": "items_1960-74307",
+      "product_id": "74307",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_86cad188-207c-45f0-866c-c3048400043b.jpg",
+      "availability": "inStock",
+      "hints": [
+        "9 x 16 fl oz",
+        "$0.14/fl oz"
+      ]
+    },
+    {
+      "name": "Coors Light Beer, American Light Lager Beer, 9-pack, 16-oz beer bottles, 4.2% ABV",
+      "size": "16 fl oz",
+      "brand": "coors light",
+      "price": "$19.99",
+      "item_id": "items_1960-380",
+      "product_id": "380",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e48a6d85-c496-4395-8fe8-194f52fb7ca2.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "9 x 16 fl oz ",
+        "9 x 16 fl oz",
+        "$0.14/fl oz"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light Beer Can",
+      "size": "25 fl oz",
+      "brand": "michelob ultra",
+      "price": "$5.19",
+      "item_id": "items_1960-3053503",
+      "product_id": "3053503",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_82de9dfe-2ebb-47c4-b813-9549f54ef3ad.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.21/fl oz"
+      ]
+    },
+    {
+      "name": "Corona Light Mexican Lager Import Lower Calorie* Light Beer Bottles",
+      "size": "12 oz",
+      "brand": "corona light",
+      "price": "$15.99",
+      "item_id": "items_1960-16630934",
+      "product_id": "16630934",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_51527339-0a0e-44b9-bdc8-d21ef3ddad89.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 oz ",
+        "6 x 12 oz",
+        "$0.22/fl oz"
+      ]
+    },
+    {
+      "name": "Leinenkugel's Summer Shandy Craft Beer, 4.2% ABV, 6-pack, 12-oz beer bottles",
+      "size": "12 oz",
+      "brand": "leinenkugel's summer shandy",
+      "price": "$16.99",
+      "item_id": "items_1960-3097935",
+      "product_id": "3097935",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bc31801c-53e3-4948-9cd6-587e08edb15d.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 oz"
+      ]
+    },
+    {
+      "name": "Samuel Adams Boston Lager Beer",
+      "size": "12 oz",
+      "brand": "samuel adams",
+      "price": "$16.99",
+      "item_id": "items_1960-307028",
+      "product_id": "307028",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_afb09a4a-0503-410d-9c66-23c8aca1f685.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 oz",
+        "$0.24/fl oz"
+      ]
+    },
+    {
+      "name": "Blue Moon 5.4% ABV Belgian White Wheat Beer",
+      "size": "12 fl oz",
+      "brand": "blue moon",
+      "price": "$16.99",
+      "item_id": "items_1960-25156802",
+      "product_id": "25156802",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6ca4fc2f-bb32-4a62-b60a-00b6532d4fe9.jpg",
+      "availability": "inStock",
+      "hints": [
+        "4 x 12 fl oz ",
+        "4 x 12 fl oz",
+        "6 x 12 fl oz",
+        "$0.24/fl oz"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 25 Fl Oz Can",
+      "size": "25 fl oz",
+      "brand": "bud light",
+      "price": "$4.04",
+      "item_id": "items_1960-193353",
+      "product_id": "193353",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_260f8f83-3c54-486e-a672-abfad1d3121c.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.16/fl oz"
+      ]
+    },
+    {
+      "name": "Miller High Life American Lager Beer, 4.6% ABV, 6-pack, 7-oz. beer bottles",
+      "size": "7 fl oz",
+      "brand": "miller high life",
+      "price": "$7.99",
+      "item_id": "items_1960-3085556",
+      "product_id": "3085556",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f2c1e9a7-9329-40ad-bf0b-767cb4514d4d.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 7 fl oz ",
+        "6 x 7 fl oz"
+      ]
+    },
+    {
+      "name": "Natty Daddy Beer, 15 Pack 12 Fl Oz Cans",
+      "size": "12 fl oz",
+      "brand": "natty daddy",
+      "price": "$14.99",
+      "item_id": "items_1960-17620081",
+      "product_id": "17620081",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f4aec2b5-2fe6-444f-b699-b8100b6d85c5.jpg",
+      "availability": "inStock",
+      "hints": [
+        "15 Pack 12 Fl Oz Cans",
+        "15 x 12 fl oz",
+        "$0.08/fl oz"
+      ]
+    },
+    {
+      "name": "Corona Extra Mexican Lager Import Beer Cans",
+      "size": "12 fl oz",
+      "brand": "corona extra",
+      "price": "$20.99",
+      "item_id": "items_1960-45098",
+      "product_id": "45098",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7dad7576-de98-4c50-83fa-443e8341a74b.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 x 12 fl oz ",
+        "12 x 12 fl oz",
+        "$0.15/fl oz"
+      ]
+    },
+    {
+      "name": "Dos Equis Mexican Lager Beer, 6 Pack, 12 fl oz Bottles",
+      "size": "12 oz",
+      "brand": "dos equis",
+      "price": "$14.99",
+      "item_id": "items_1960-16566748",
+      "product_id": "16566748",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c5a9023a-f14d-4992-a86f-9554da50a9ee.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 Pack, 12 fl oz Bottles",
+        "6 x 12 oz",
+        "$0.21/fl oz"
+      ]
+    },
+    {
+      "name": "Icehouse American Lager Beer",
+      "size": "24 fl oz",
+      "brand": "icehouse",
+      "price": "$3.46",
+      "item_id": "items_1960-312281",
+      "product_id": "312281",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0364772a-2597-4134-90c4-b177a60777a3.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.14/fl oz"
+      ]
+    },
+    {
+      "name": "Modelo Especial Mexican Lager Import Beer Cans",
+      "size": "12 fl oz",
+      "brand": "modelo especial",
+      "price": "$20.99",
+      "item_id": "items_1960-45053",
+      "product_id": "45053",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_71381092-1b73-42b6-8c2d-762fa7b09564.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Red Stripe Lager Beer, 6 Pack, 11.2 fl oz Bottles",
+      "size": "11.2 fl oz",
+      "brand": "red stripe",
+      "price": "$14.99",
+      "item_id": "items_1960-45094",
+      "product_id": "45094",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_08a43414-f882-4653-8276-5008f5e8123b.png",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack, 11.2 fl oz Bottles",
+        "6 x 11.2 fl oz",
+        "$0.22/fl oz"
+      ]
+    },
+    {
+      "name": "Heineken Original Lager Beer, 12 Pack, 12 fl oz Bottles",
+      "size": "12 oz",
+      "brand": "heineken",
+      "price": "$20.99",
+      "item_id": "items_1960-44981",
+      "product_id": "44981",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4b21b003-3b5b-42e9-97a1-ce5ef65e6460.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 Pack, 12 fl oz Bottles",
+        "12 x 12 oz",
+        "$0.15/fl oz"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light Beer Aluminum Bottles",
+      "size": "16 fl oz",
+      "brand": "michelob ultra",
+      "price": "$22.99",
+      "item_id": "items_1960-16998082",
+      "product_id": "16998082",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6915c385-3d81-40cb-be27-64d1feaaccbb.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack",
+        "12 x 16 fl oz",
+        "$0.12/fl oz"
+      ]
+    },
+    {
+      "name": "Utica Club Pilsener Lager Beer, 5% ABV",
+      "size": "16 fl oz",
+      "brand": "utica club",
+      "price": "$8.99",
+      "item_id": "items_1960-17261183",
+      "product_id": "17261183",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8d7dd6d4-0f75-4097-90d8-835429e9fb67.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 16 fl oz",
+        "$0.56/fl oz"
+      ]
+    },
+    {
+      "name": "Budweiser American Lager Beer 12 Pack, 12 Fl Oz Cans",
+      "size": "12 fl oz",
+      "brand": "budweiser",
+      "price": "$17.99",
+      "item_id": "items_1960-16306364",
+      "product_id": "16306364",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4131f4d0-a4e5-4903-8eb8-1a5abdda21f2.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack, 12 Fl Oz Cans",
+        "12 x 12 fl oz ",
+        "12 x 12 fl oz",
+        "$0.12/fl oz"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 3 Pack, 25 Fl Oz Cans",
+      "size": "25 fl oz",
+      "brand": "bud light",
+      "price": "$11.49",
+      "item_id": "items_1960-193352",
+      "product_id": "193352",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c0b045e7-a001-4058-96c6-9c8cdba848ce.jpg",
+      "availability": "inStock",
+      "hints": [
+        "3 Pack, 25 Fl Oz Cans",
+        "3 x 25 fl oz ",
+        "3 x 25 fl oz",
+        "$0.15/fl oz"
+      ]
+    },
+    {
+      "name": "Port City Brewing Company Beer, White Ale, Belgian Style, Optimal Wit",
+      "size": "12 fl oz",
+      "brand": "port city brewing company",
+      "price": "$14.99",
+      "item_id": "items_1960-143718",
+      "product_id": "143718",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_cf2dabcf-cae2-4e22-844e-9b6ddf5f94a2.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Natural Ice Beer, 30 Pack 12 Fl. Oz. Cans, 5.9% Abv",
+      "size": "12 fl oz",
+      "brand": "natural ice",
+      "price": "$26.99",
+      "item_id": "items_1960-45001",
+      "product_id": "45001",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b63420c3-a4a7-4cf8-a91f-f6abe980f294.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "30 Pack 12 Fl. Oz. Cans, 5.9% A",
+        "30 x 12 fl oz",
+        "$0.07/fl oz"
+      ]
+    },
+    {
+      "name": "Modelo Especial Mexican Lager Import Beer Bottles",
+      "size": "12 oz",
+      "brand": "modelo especial",
+      "price": "$20.99",
+      "item_id": "items_1960-16717384",
+      "product_id": "16717384",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a6dab914-83ad-4831-8798-420aaa72acb9.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 oz"
+      ]
+    },
+    {
+      "name": "Pacifico Clara Mexican Lager Import Beer Cans",
+      "size": "12 oz",
+      "brand": "pacifico",
+      "price": "$20.99",
+      "item_id": "items_1960-16773910",
+      "product_id": "16773910",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bb94ca73-204f-49d9-8a02-3aab7192aac7.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 oz ",
+        "12 x 12 oz",
+        "$0.15/fl oz"
+      ]
+    },
+    {
+      "name": "Heineken Original Lager Beer, 18 Pack, 12 fl oz Bottles",
+      "size": "12 fl oz",
+      "brand": "heineken",
+      "price": "$34.99",
+      "item_id": "items_1960-16695833",
+      "product_id": "16695833",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_18ab775e-db3e-4e52-9d9a-7b5d12c27f10.jpg",
+      "availability": "inStock",
+      "hints": [
+        "18 Pack, 12 fl oz Bottles",
+        "18 x 12 oz ",
+        "18 x 12 oz",
+        "18 x 12 fl oz",
+        "$0.16/fl oz"
+      ]
+    },
+    {
+      "name": "Stella Artois Premium Lager Beer, 12 Pack, 11.2 Fl Oz Glass Bottles, 5% Abv",
+      "size": "11.2 fl oz",
+      "brand": "stella artois",
+      "price": "$20.99",
+      "item_id": "items_1960-16707392",
+      "product_id": "16707392",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_be90c759-0488-4456-9417-609fd1595a32.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 Pack, 11.2 Fl Oz Glass Bottl",
+        "12 x 11.2 fl oz ",
+        "12 x 11.2 fl oz",
+        "$0.16/fl oz"
+      ]
+    },
+    {
+      "name": "Stella Artois Premium Lager Beer, 6 Pack Beer, 7 Fl Oz Glass Bottles, 5% Abv",
+      "size": "7 fl oz",
+      "brand": "stella artois",
+      "price": "$10.29",
+      "item_id": "items_1960-21180670",
+      "product_id": "21180670",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0c452732-9551-40bd-839b-3c338ce1552d.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack Beer, 7 Fl Oz Glass Bot",
+        "6 Pack",
+        "6 x 7 fl oz",
+        "$0.24/fl oz"
+      ]
+    },
+    {
+      "name": "Budweiser American Lager Beer 3 Pack, 25 Fl Oz Cans",
+      "size": "25 fl oz",
+      "brand": "budweiser",
+      "price": "$11.49",
+      "item_id": "items_1960-3282773",
+      "product_id": "3282773",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_13d88cc2-17c0-4cfc-8c9a-2c59139ace25.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "3 Pack, 25 Fl Oz Cans",
+        "3 x 25 fl oz",
+        "$0.15/fl oz"
+      ]
+    },
+    {
+      "name": "Presidente Pilsner Beer, 6 Pack 12 Fl Oz Bottles",
+      "size": "12 fl oz",
+      "brand": "presidente",
+      "price": "$11.49",
+      "item_id": "items_1960-201359",
+      "product_id": "201359",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_744a5ce4-b396-43db-8841-941f454e8efb.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack 12 Fl Oz Bottles",
+        "6 x 12 fl oz",
+        "$0.16/fl oz"
+      ]
+    },
+    {
+      "name": "Sierra Nevada PILS Premium Lager Craft Beer 8 Pack 8.4oz Cans",
+      "size": "8.4 oz",
+      "brand": "sierra nevada",
+      "price": "$14.99",
+      "item_id": "items_1960-79646161",
+      "product_id": "79646161",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e81ed003-e0b7-4136-b254-5869e59b6a97.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "8 Pack 8.4oz Cans",
+        "8pk-84oz-can",
+        "8 x 8.4 oz"
+      ]
+    },
+    {
+      "name": "Pabst Blue Ribbon Blue Ribbon Beer, Cans",
+      "size": "16 fl oz",
+      "brand": "pabst blue ribbon",
+      "price": "$10.29",
+      "item_id": "items_1960-95149",
+      "product_id": "95149",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c36a4c4e-b612-47ef-a89a-0f5620d51abf.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 16 fl oz ",
+        "6 x 16 fl oz",
+        "$0.11/fl oz"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 6 Pack, 12 Fl Oz Bottles",
+      "size": "12 fl oz",
+      "brand": "bud light",
+      "price": "$12.99",
+      "item_id": "items_1960-45114",
+      "product_id": "45114",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a5cd2b09-fa03-4886-88f1-4eb1295e2ff5.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 Pack, 12 Fl Oz Bottles",
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Corona Extra Mexican Lager Import Beer Can",
+      "size": "24 fl oz",
+      "brand": "corona extra",
+      "price": "$5.76",
+      "item_id": "items_1960-193507",
+      "product_id": "193507",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_3233f2b2-b4eb-46ba-8ef9-f6f49c609b86.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.24/fl oz"
+      ]
+    },
+    {
+      "name": "BECK'S Pilsner Beer, 12 Pack 12 Fl Oz Bottles",
+      "size": "12 fl oz",
+      "brand": "beck's",
+      "price": "$19.49",
+      "item_id": "items_1960-2007114",
+      "product_id": "2007114",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ded68885-1ae5-4249-b08d-57b8cc665690.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack 12 Fl Oz Bottles",
+        "12 x 12 fl oz ",
+        "12 x 12 fl oz",
+        "$0.14/fl oz"
+      ]
+    },
+    {
+      "name": "Budweiser Beer Cans",
+      "size": "12 fl oz",
+      "brand": "budweiser",
+      "price": "$28.99",
+      "item_id": "items_1960-95172",
+      "product_id": "95172",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d5fd9bc6-ff48-4ebe-97ba-147bf017af25.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz",
+        "$0.10/fl oz"
+      ]
+    },
+    {
+      "name": "Pacifico Clara Mexican Lager Import Beer Bottles",
+      "size": "12 fl oz",
+      "brand": "pacifico",
+      "price": "$14.99",
+      "item_id": "items_1960-3419576",
+      "product_id": "3419576",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b34fed97-355f-49a1-830a-a73861a4ee3e.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Heineken Lager Beer Bottles",
+      "size": "12 fl oz",
+      "brand": "heineken",
+      "price": "$15.99",
+      "item_id": "items_1960-18276430",
+      "product_id": "18276430",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5005e54d-a782-439d-bd1c-8528f6dd8582.jpeg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz ",
+        "6 x 12 fl oz",
+        "$0.22/fl oz"
+      ]
+    },
+    {
+      "name": "Stella Artois Premium Lager Beer, 6 Pack, 11.2 Fl Oz Glass Bottles, 5% Abv",
+      "size": "11.2 fl oz",
+      "brand": "stella artois",
+      "price": "$12.99",
+      "item_id": "items_1960-16293758",
+      "product_id": "16293758",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_643b3652-9795-4ce4-8803-6c162220dc27.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack, 11.2 Fl Oz Glass Bottl",
+        "6 x 11.2 fl oz ",
+        "6 x 11.2 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Dogfish Head Grateful Dead Citrus Daydream Lager Beer (12 fl. oz. Can, 6pk.)",
+      "size": "12 fl oz",
+      "brand": "dogfish head",
+      "price": "$15.99",
+      "item_id": "items_1960-102000145",
+      "product_id": "102000145",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_44c3ec7b-2778-4f76-a013-519f5b3bc45b.png",
+      "availability": "inStock",
+      "hints": [
+        "6pk.)",
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Heineken Original Lager Beer, Single 22 fl oz Bottle",
+      "size": "22 fl oz",
+      "brand": "heineken",
+      "price": "$5.76",
+      "item_id": "items_1960-95296",
+      "product_id": "95296",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_80f6b16b-9182-43e1-ac5d-644885fc7ca0.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Pilsner Urquell Beer, 6 Pack, 11.2 fl. oz. Bottles, 4.4% ABV",
+      "size": "11.2 fl oz",
+      "brand": "pilsner urquell",
+      "price": "$14.99",
+      "item_id": "items_1960-45143",
+      "product_id": "45143",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_1df1a5a5-b5eb-4169-abe3-ad6494bf5fab.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack, 11.2 fl. oz. Bottles, ",
+        "6 x 11.2 fl oz",
+        "$0.22/fl oz"
+      ]
+    },
+    {
+      "name": "Chr. Heurich Brewing Co. Senate Beer",
+      "size": "12 fl oz",
+      "brand": "chr. heurich brewing co.",
+      "price": "$14.99",
+      "item_id": "items_1960-24674374",
+      "product_id": "24674374",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_81d16381-9268-4225-a291-5b8c6a5032e2.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Port City Brewing Company Beer, Lager, Marzen-Style",
+      "size": "12 fl oz",
+      "brand": "port city brewing company",
+      "price": "$14.99",
+      "item_id": "items_1960-3135083",
+      "product_id": "3135083",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_be0fcd2c-1e6b-4c36-bed2-ec2486957401.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Budweiser American Lager Beer 25 Fl Oz Can",
+      "size": "25 fl oz",
+      "brand": "budweiser",
+      "price": "$4.04",
+      "item_id": "items_1960-100314",
+      "product_id": "100314",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e9762a81-c9f3-43d2-bb10-e2ced9e86e27.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.16/fl oz"
+      ]
+    },
+    {
+      "name": "BECK'S Beer",
+      "size": "12 fl oz",
+      "brand": "beck's",
+      "price": "$10.29",
+      "item_id": "items_1960-16707687",
+      "product_id": "16707687",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_33305ca9-6ceb-44a8-b55e-84f474db6f2b.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Port City Brewing Company Beer, Pilsner, Bohemian-Style",
+      "size": "12 fl oz",
+      "brand": "port city brewing company",
+      "price": "$14.99",
+      "item_id": "items_1960-16831242",
+      "product_id": "16831242",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5b640f96-7e8f-4b67-a373-c5aaaec108ac.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Michelob Superior American Lager Beer",
+      "size": "7 fl oz",
+      "brand": "michelob",
+      "price": "$7.99",
+      "item_id": "items_1960-1364475",
+      "product_id": "1364475",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ba3e921a-5e41-4c69-a820-ca89412577c4.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 7 fl oz"
+      ]
+    },
+    {
+      "name": "Heineken Lager Beer Bottles",
+      "size": "7 fl oz",
+      "brand": "heineken",
+      "price": "$12.99",
+      "item_id": "items_1960-20573684",
+      "product_id": "20573684",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a6919850-b2c7-4255-b72c-1b173371b3dd.jpeg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 7 fl oz"
+      ]
+    },
+    {
+      "name": "National Bohemian Beer",
+      "size": "16 fl oz",
+      "brand": "national bohemian",
+      "price": "$10.29",
+      "item_id": "items_1960-17250110",
+      "product_id": "17250110",
+      "img": "https://d1s8987jlndkbs.cloudfront.net/assets/missing-item-4bbe82b8555e4d1c12626fd482cb2409713e8e30835645ff3650ef66a725d03c.png",
+      "availability": "lowStock",
+      "hints": [
+        "6 x 16 fl oz"
+      ]
+    }
+  ],
+  "js_store": "API zip 20002 shop 23334 location 1960 retailer safeway",
+  "js_debug": "DefaultShop 200 1633 | ShopCollectionScoped 200 3491 | collection shops 2 | matched safeway | SearchResultsPlacements 200 586123 | shop 23334 loc 1960 zone 332 ids 145 | Items 200 337229 | Items 200 345176 | Items 200 341267 | Items 200 341065 | Items 200 277623"
+}

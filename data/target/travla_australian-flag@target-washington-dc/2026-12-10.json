@@ -1,0 +1,51 @@
+{
+  "block_id": "travla/australian-flag@target-washington-dc",
+  "retailer": "target",
+  "zip": "beer",
+  "neighborhood": "australian-flag",
+  "pulled_at": "2026-12-10T17:29:31.746Z",
+  "runner": "github-actions+brightdata-dataset-api",
+  "channel": "retail",
+  "temperature": null,
+  "store_requested_zip": "20002",
+  "store_set": "API zip 20002 (dataset gd_ltppk5mx2lp0v1k0vo)",
+  "houses": [
+    {
+      "name": "Foster's Australian Lager Beer - 25.4 fl oz Can",
+      "brand": "Foster's",
+      "price": "$2.99",
+      "size": "",
+      "img": "https://target.scene7.com/is/image/Target/GUEST_3cb2f0f1-8e1d-4e7c-9dca-49635569a380",
+      "link": "https://www.target.com/p/foster-39-s-australian-lager-beer-25-4-fl-oz-can/-/A-47137084",
+      "upc": "070897013315",
+      "availability": "in_stock",
+      "initial_price": 2.99,
+      "rating": 4.43,
+      "reviews": 14
+    },
+    {
+      "name": "Men's Fosters Since 1888 Logo Short Sleeve Graphic T-Shirt - Black - LG Big and Tall",
+      "brand": "Foster's",
+      "price": "$22.99",
+      "size": "",
+      "img": "https://target.scene7.com/is/image/Target/GUEST_8d5af437-f0a2-4ecc-950a-922da0a7a9e4",
+      "link": "https://www.target.com/p/men-s-fosters-since-1888-logo-short-sleeve-graphic-t-shirt-black-lg-big-and-tall/-/A-93418276",
+      "upc": "198568246258",
+      "availability": "in_stock",
+      "initial_price": 22.99,
+      "rating": 0,
+      "reviews": 0
+    }
+  ],
+  "steps": [
+    "17:29:32 snapshot sd_mxhu0o7n1jzw12lgem",
+    "17:29:52 poll 0: running",
+    "17:30:52 poll 3: running",
+    "17:31:13 extracted 2 houses from 2 records"
+  ],
+  "error": null,
+  "api_records": 2,
+  "api_errored": 0,
+  "api_first_error": null,
+  "price_basis": "store"
+}

@@ -1,0 +1,535 @@
+{
+  "block_id": "travla/new-american-lager@acme-markets-ic-wilmington-de",
+  "retailer": "acme-markets-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T17:05:20.054Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "19703",
+  "store_set": "API zip 19703 shop 2638 location 15177 retailer acme-markets",
+  "url_final": "https://www.instacart.com/store/acme-markets/s?k=garage%20beer",
+  "houses": [
+    {
+      "name": "Garage Beer Classic Barbecue Sauce",
+      "size": "15 fl oz",
+      "brand": "garage beer",
+      "price": "$8.99",
+      "item_id": "items_15177-95391232",
+      "product_id": "95391232",
+      "img": "https://d1s8987jlndkbs.cloudfront.net/assets/missing-item-4bbe82b8555e4d1c12626fd482cb2409713e8e30835645ff3650ef66a725d03c.png",
+      "availability": "inStock",
+      "hints": [
+        "$0.60/fl oz"
+      ]
+    },
+    {
+      "name": "SkyPop Root Beer Protein Soda",
+      "size": "12 fl oz",
+      "brand": "skypop",
+      "price": "$2.99",
+      "item_id": "items_15177-101774678",
+      "product_id": "101774678",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_44d64cd4-24a3-41e5-9f88-0461de7c0b0e.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "$0.25/fl oz"
+      ]
+    },
+    {
+      "name": "Pringles BBQ Potato Crisps Chips, Lunch Snacks, Party Stack",
+      "size": "7.1 oz",
+      "brand": "pringles",
+      "price": "$3.89",
+      "item_id": "items_15177-17774500",
+      "product_id": "17774500",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6997e295-723c-4ced-9cc4-87bc41724527.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.55/oz"
+      ]
+    },
+    {
+      "name": "Signature SELECT Curly Cut Seasoned French Fried Potatoes",
+      "size": "24 oz",
+      "brand": "signature select",
+      "price": "$3.99",
+      "item_id": "items_15177-50772783",
+      "product_id": "50772783",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_790a76a6-a9e7-455f-bbea-2b493a4a04bc.png",
+      "availability": "inStock",
+      "hints": [
+        "$0.17/oz"
+      ]
+    },
+    {
+      "name": "Malta Goya Malt Beverage",
+      "size": "7 fl oz",
+      "brand": "malta goya",
+      "price": "$9.99",
+      "item_id": "items_15177-100921",
+      "product_id": "100921",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c733d763-9325-4613-8622-edf1162b2c1a.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "10 x 7 fl oz",
+        "$0.14/fl oz"
+      ]
+    },
+    {
+      "name": "McCain Craft Beer Battered Fries",
+      "size": "22 oz",
+      "brand": "mccain",
+      "price": "$5.99",
+      "item_id": "items_15177-1923414",
+      "product_id": "1923414",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b72db4d1-9fbb-4e5e-a6df-04ef421f2bf5.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.27/oz"
+      ]
+    },
+    {
+      "name": "Bar-S Franks - 12 Oz",
+      "size": "12 oz",
+      "brand": null,
+      "price": "$2.99",
+      "item_id": "items_15177-34794344",
+      "product_id": "34794344",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ee61e448-c294-4342-822b-d1c1a72c0197.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "$0.25/oz"
+      ]
+    },
+    {
+      "name": "Pringles BBQ Potato Crisps, Lunch Snacks",
+      "size": "5.5 oz",
+      "brand": "pringles",
+      "price": "$2.88",
+      "item_id": "items_15177-18025601",
+      "product_id": "18025601",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4ff8038c-fdc1-49d1-8dad-7cbb18e10393.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.52/oz"
+      ]
+    },
+    {
+      "name": "Pringles Smoky Mesquite BBQ Potato Crisps Chips, Lunch Snacks",
+      "size": "5.5 oz",
+      "brand": "pringles",
+      "price": "$2.88",
+      "item_id": "items_15177-80427101",
+      "product_id": "80427101",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f885684a-fa96-4777-b5f7-e4ca1fe0d5fe.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.52/oz"
+      ]
+    },
+    {
+      "name": "Pringles Original Potato Crisps Chips, Lunch Snacks, Party Stack",
+      "size": "6.8 oz",
+      "brand": "pringles",
+      "price": "$3.89",
+      "item_id": "items_15177-16968988",
+      "product_id": "16968988",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ef2afeb1-a2bf-448c-a9ae-d7b8b561393b.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.57/oz"
+      ]
+    },
+    {
+      "name": "Pringles Miller Lite Beer Cheese Burger Potato Crisps Chips, Lunch Snacks, Limited Edition",
+      "size": "5.5 oz",
+      "brand": "pringles",
+      "price": "$2.88",
+      "item_id": "items_15177-104897697",
+      "product_id": "104897697",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_90064af5-a86d-4af6-be23-64619e04ed1f.png",
+      "availability": "inStock",
+      "hints": [
+        "$0.52/oz"
+      ]
+    },
+    {
+      "name": "Signature SELECT Shoestring Classic French Fried Potatoes",
+      "size": "28 oz",
+      "brand": "signature select",
+      "price": "$3.99",
+      "item_id": "items_15177-166366",
+      "product_id": "166366",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_24da7eda-dec5-4904-ae4d-88f638fbcf58.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.14/oz"
+      ]
+    },
+    {
+      "name": "Pringles Original Potato Crisps Chips, Lunch Snacks",
+      "size": "5.2 oz",
+      "brand": "pringles",
+      "price": "$2.88",
+      "item_id": "items_15177-16847494",
+      "product_id": "16847494",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_17e11c79-440a-4da2-95c3-9e2555adef3a.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.55/oz"
+      ]
+    },
+    {
+      "name": "Signature SELECT Fries, Fast Food Style, Extra Crispy",
+      "size": "26 oz",
+      "brand": "signature select",
+      "price": "$3.99",
+      "item_id": "items_15177-25154651",
+      "product_id": "25154651",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_21601b96-67e1-45b2-9c9f-a11724fcb331.png",
+      "availability": "inStock",
+      "hints": [
+        "$0.15/oz"
+      ]
+    },
+    {
+      "name": "Signature SELECT Pickle Slicers, Dill",
+      "size": "16 fl oz",
+      "brand": "signature select",
+      "price": "$2.99",
+      "item_id": "items_15177-172365",
+      "product_id": "172365",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5fe665c9-76c0-41d1-970f-e629983cbac4.png",
+      "availability": "inStock",
+      "hints": [
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Malta Goya Non-Alcoholic Malt Beverage",
+      "size": "12 fl oz",
+      "brand": "malta goya",
+      "price": "$1.49",
+      "item_id": "items_15177-37019",
+      "product_id": "37019",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_799a7a00-3369-45ab-8a13-f8932a2887cd.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "$0.12/fl oz"
+      ]
+    },
+    {
+      "name": "Pringles BBQ Potato Crisps Chips, Lunch Snacks, Grab and Go",
+      "size": "2.5 oz",
+      "brand": "pringles",
+      "price": "$1.99",
+      "item_id": "items_15177-17757261",
+      "product_id": "17757261",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7ab2a297-3e41-486e-b02e-f26acbae0ea2.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.80/oz"
+      ]
+    },
+    {
+      "name": "me & my BIG ideas Beer-b-q Barbecue Sauce",
+      "size": "15 oz",
+      "brand": "me & my big ideas",
+      "price": "$8.99",
+      "item_id": "items_15177-95391494",
+      "product_id": "95391494",
+      "img": "https://d1s8987jlndkbs.cloudfront.net/assets/missing-item-4bbe82b8555e4d1c12626fd482cb2409713e8e30835645ff3650ef66a725d03c.png",
+      "availability": "inStock",
+      "hints": [
+        "$0.60/oz"
+      ]
+    },
+    {
+      "name": "Signature Select Potatoes French Fried Seasoned Restaurant Style - 32 Oz",
+      "size": "32 oz",
+      "brand": null,
+      "price": "$3.99",
+      "item_id": "items_15177-34825105",
+      "product_id": "34825105",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bc627c43-e2f8-433e-b48c-0a5b56ca5d51.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "$0.12/oz"
+      ]
+    }
+  ],
+  "raw_text_chars": 4672,
+  "steps": [
+    "17:05:20 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "17:05:21 connected to Bright Data Scraping Browser",
+    "17:05:48 goto https://www.instacart.com/store/acme-markets/s?k=garage beer",
+    "17:05:58 captcha check passed",
+    "17:06:19 dismissed \"Continue\"",
+    "17:06:24 js_houses 19 store API zip 19703 shop 2638 location 15177 retailer acme-markets",
+    "17:06:26 store_set: null",
+    "17:06:26 attempt 2: store not pinned, fresh page",
+    "17:06:41 goto https://www.instacart.com/store/acme-markets/s?k=garage beer",
+    "17:06:50 captcha check passed",
+    "17:07:09 dismissed \"Continue\"",
+    "17:07:16 js_houses 19 store API zip 19703 shop 2638 location 15177 retailer acme-markets",
+    "17:07:18 store_set: null",
+    "17:07:18 js_houses override: 19",
+    "17:07:20 extracted 19 houses; raw text 4672 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Garage Beer Classic Barbecue Sauce",
+      "size": "15 fl oz",
+      "brand": "garage beer",
+      "price": "$8.99",
+      "item_id": "items_15177-95391232",
+      "product_id": "95391232",
+      "img": "https://d1s8987jlndkbs.cloudfront.net/assets/missing-item-4bbe82b8555e4d1c12626fd482cb2409713e8e30835645ff3650ef66a725d03c.png",
+      "availability": "inStock",
+      "hints": [
+        "$0.60/fl oz"
+      ]
+    },
+    {
+      "name": "SkyPop Root Beer Protein Soda",
+      "size": "12 fl oz",
+      "brand": "skypop",
+      "price": "$2.99",
+      "item_id": "items_15177-101774678",
+      "product_id": "101774678",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_44d64cd4-24a3-41e5-9f88-0461de7c0b0e.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "$0.25/fl oz"
+      ]
+    },
+    {
+      "name": "Pringles BBQ Potato Crisps Chips, Lunch Snacks, Party Stack",
+      "size": "7.1 oz",
+      "brand": "pringles",
+      "price": "$3.89",
+      "item_id": "items_15177-17774500",
+      "product_id": "17774500",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6997e295-723c-4ced-9cc4-87bc41724527.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.55/oz"
+      ]
+    },
+    {
+      "name": "Signature SELECT Curly Cut Seasoned French Fried Potatoes",
+      "size": "24 oz",
+      "brand": "signature select",
+      "price": "$3.99",
+      "item_id": "items_15177-50772783",
+      "product_id": "50772783",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_790a76a6-a9e7-455f-bbea-2b493a4a04bc.png",
+      "availability": "inStock",
+      "hints": [
+        "$0.17/oz"
+      ]
+    },
+    {
+      "name": "Malta Goya Malt Beverage",
+      "size": "7 fl oz",
+      "brand": "malta goya",
+      "price": "$9.99",
+      "item_id": "items_15177-100921",
+      "product_id": "100921",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c733d763-9325-4613-8622-edf1162b2c1a.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "10 x 7 fl oz",
+        "$0.14/fl oz"
+      ]
+    },
+    {
+      "name": "McCain Craft Beer Battered Fries",
+      "size": "22 oz",
+      "brand": "mccain",
+      "price": "$5.99",
+      "item_id": "items_15177-1923414",
+      "product_id": "1923414",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b72db4d1-9fbb-4e5e-a6df-04ef421f2bf5.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.27/oz"
+      ]
+    },
+    {
+      "name": "Bar-S Franks - 12 Oz",
+      "size": "12 oz",
+      "brand": null,
+      "price": "$2.99",
+      "item_id": "items_15177-34794344",
+      "product_id": "34794344",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ee61e448-c294-4342-822b-d1c1a72c0197.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "$0.25/oz"
+      ]
+    },
+    {
+      "name": "Pringles BBQ Potato Crisps, Lunch Snacks",
+      "size": "5.5 oz",
+      "brand": "pringles",
+      "price": "$2.88",
+      "item_id": "items_15177-18025601",
+      "product_id": "18025601",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4ff8038c-fdc1-49d1-8dad-7cbb18e10393.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.52/oz"
+      ]
+    },
+    {
+      "name": "Pringles Smoky Mesquite BBQ Potato Crisps Chips, Lunch Snacks",
+      "size": "5.5 oz",
+      "brand": "pringles",
+      "price": "$2.88",
+      "item_id": "items_15177-80427101",
+      "product_id": "80427101",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f885684a-fa96-4777-b5f7-e4ca1fe0d5fe.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.52/oz"
+      ]
+    },
+    {
+      "name": "Pringles Original Potato Crisps Chips, Lunch Snacks, Party Stack",
+      "size": "6.8 oz",
+      "brand": "pringles",
+      "price": "$3.89",
+      "item_id": "items_15177-16968988",
+      "product_id": "16968988",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ef2afeb1-a2bf-448c-a9ae-d7b8b561393b.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.57/oz"
+      ]
+    },
+    {
+      "name": "Pringles Miller Lite Beer Cheese Burger Potato Crisps Chips, Lunch Snacks, Limited Edition",
+      "size": "5.5 oz",
+      "brand": "pringles",
+      "price": "$2.88",
+      "item_id": "items_15177-104897697",
+      "product_id": "104897697",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_90064af5-a86d-4af6-be23-64619e04ed1f.png",
+      "availability": "inStock",
+      "hints": [
+        "$0.52/oz"
+      ]
+    },
+    {
+      "name": "Signature SELECT Shoestring Classic French Fried Potatoes",
+      "size": "28 oz",
+      "brand": "signature select",
+      "price": "$3.99",
+      "item_id": "items_15177-166366",
+      "product_id": "166366",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_24da7eda-dec5-4904-ae4d-88f638fbcf58.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.14/oz"
+      ]
+    },
+    {
+      "name": "Pringles Original Potato Crisps Chips, Lunch Snacks",
+      "size": "5.2 oz",
+      "brand": "pringles",
+      "price": "$2.88",
+      "item_id": "items_15177-16847494",
+      "product_id": "16847494",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_17e11c79-440a-4da2-95c3-9e2555adef3a.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.55/oz"
+      ]
+    },
+    {
+      "name": "Signature SELECT Fries, Fast Food Style, Extra Crispy",
+      "size": "26 oz",
+      "brand": "signature select",
+      "price": "$3.99",
+      "item_id": "items_15177-25154651",
+      "product_id": "25154651",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_21601b96-67e1-45b2-9c9f-a11724fcb331.png",
+      "availability": "inStock",
+      "hints": [
+        "$0.15/oz"
+      ]
+    },
+    {
+      "name": "Signature SELECT Pickle Slicers, Dill",
+      "size": "16 fl oz",
+      "brand": "signature select",
+      "price": "$2.99",
+      "item_id": "items_15177-172365",
+      "product_id": "172365",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5fe665c9-76c0-41d1-970f-e629983cbac4.png",
+      "availability": "inStock",
+      "hints": [
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Malta Goya Non-Alcoholic Malt Beverage",
+      "size": "12 fl oz",
+      "brand": "malta goya",
+      "price": "$1.49",
+      "item_id": "items_15177-37019",
+      "product_id": "37019",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_799a7a00-3369-45ab-8a13-f8932a2887cd.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "$0.12/fl oz"
+      ]
+    },
+    {
+      "name": "Pringles BBQ Potato Crisps Chips, Lunch Snacks, Grab and Go",
+      "size": "2.5 oz",
+      "brand": "pringles",
+      "price": "$1.99",
+      "item_id": "items_15177-17757261",
+      "product_id": "17757261",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7ab2a297-3e41-486e-b02e-f26acbae0ea2.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.80/oz"
+      ]
+    },
+    {
+      "name": "me & my BIG ideas Beer-b-q Barbecue Sauce",
+      "size": "15 oz",
+      "brand": "me & my big ideas",
+      "price": "$8.99",
+      "item_id": "items_15177-95391494",
+      "product_id": "95391494",
+      "img": "https://d1s8987jlndkbs.cloudfront.net/assets/missing-item-4bbe82b8555e4d1c12626fd482cb2409713e8e30835645ff3650ef66a725d03c.png",
+      "availability": "inStock",
+      "hints": [
+        "$0.60/oz"
+      ]
+    },
+    {
+      "name": "Signature Select Potatoes French Fried Seasoned Restaurant Style - 32 Oz",
+      "size": "32 oz",
+      "brand": null,
+      "price": "$3.99",
+      "item_id": "items_15177-34825105",
+      "product_id": "34825105",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bc627c43-e2f8-433e-b48c-0a5b56ca5d51.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "$0.12/oz"
+      ]
+    }
+  ],
+  "js_store": "API zip 19703 shop 2638 location 15177 retailer acme-markets",
+  "js_debug": "DefaultShop 200 1670 | matched acme-markets | SearchResultsPlacements 200 92798 | shop 2638 loc 15177 zone 785 ids 19 | Items 200 207793",
+  "houses_text": 17,
+  "houses_page": 18
+}
