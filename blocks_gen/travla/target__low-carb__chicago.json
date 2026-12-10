@@ -4,7 +4,7 @@
  "zip": "beer",
  "neighborhood": "low-carb",
  "term": "michelob ultra",
- "store_zip": "60614",
+ "store_zip": "60435",
  "client_id": "travla",
  "api": {
   "dataset_id": "gd_ltppk5mx2lp0v1k0vo",
@@ -15,5 +15,5 @@
   },
   "limit": 48
  },
- "gate_store_expect": "Chicago|Evanston|Oak Park|\\b60[0-6]\\d{2}\\b"
+ "gate_store_expect": "Joliet|Shorewood|Plainfield|Crest Hill|New Lenox|\\b60[45]\\d{2}\\b"
 }

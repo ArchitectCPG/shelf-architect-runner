@@ -4,11 +4,11 @@
  "zip": "beer",
  "neighborhood": "premium-import",
  "term": "imported beer",
- "store_zip": "80206",
+ "store_zip": "80134",
  "client_id": "travla",
  "kroger_api": {
   "chain": "King Soopers",
   "max": 150
  },
- "gate_store_expect": "Denver|Aurora|Lakewood|Englewood|Glendale|\\b80[0-2]\\d{2}\\b"
+ "gate_store_expect": "Parker|Castle Rock|Aurora|Lone Tree|Centennial|\\b80[01]\\d{2}\\b"
 }

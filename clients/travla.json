@@ -74,7 +74,8 @@
    "lat": 32.7499,
    "lng": -97.357,
    "note": "Texas lead market named on the kick-off call (Fort Worth feel, not Austin)",
-   "state": "TX"
+   "state": "TX",
+   "setting": "urban-suburban"
   },
   "jacksonville": {
    "zip": "32256",
@@ -82,7 +83,8 @@
    "lat": 30.219,
    "lng": -81.559,
    "note": "North Florida lead market named on the kick-off call (Outback tie, Publix)",
-   "state": "FL"
+   "state": "FL",
+   "setting": "urban-suburban"
   },
   "dallas": {
    "zip": "75206",
@@ -90,7 +92,8 @@
    "lat": 32.83,
    "lng": -96.77,
    "state": "TX",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave, added 2026-12-09 night",
+   "setting": "urban-suburban"
   },
   "houston": {
    "zip": "77007",
@@ -98,7 +101,8 @@
    "lat": 29.77,
    "lng": -95.41,
    "state": "TX",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave, added 2026-12-09 night",
+   "setting": "urban-suburban"
   },
   "san-antonio": {
    "zip": "78209",
@@ -106,7 +110,8 @@
    "lat": 29.49,
    "lng": -98.46,
    "state": "TX",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave, added 2026-12-09 night",
+   "setting": "urban-suburban"
   },
   "austin": {
    "zip": "78704",
@@ -114,7 +119,8 @@
    "lat": 30.24,
    "lng": -97.77,
    "state": "TX",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave, added 2026-12-09 night",
+   "setting": "urban-suburban"
   },
   "tampa": {
    "zip": "33609",
@@ -122,7 +128,8 @@
    "lat": 27.94,
    "lng": -82.51,
    "state": "FL",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave, added 2026-12-09 night",
+   "setting": "urban-suburban"
   },
   "orlando": {
    "zip": "32803",
@@ -130,119 +137,179 @@
    "lat": 28.56,
    "lng": -81.35,
    "state": "FL",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave, added 2026-12-09 night",
+   "setting": "urban-suburban"
   },
   "atlanta": {
-   "zip": "30309",
-   "store_expect": "Atlanta|Decatur|Marietta|Sandy Springs|Smyrna|\\b30[0-3]\\d{2}\\b",
-   "lat": 33.8,
-   "lng": -84.39,
+   "zip": "30188",
+   "store_expect": "Woodstock|Canton|Kennesaw|Acworth|Marietta|Roswell|\\b30[01]\\d{2}\\b",
+   "lat": 34.1,
+   "lng": -84.52,
    "state": "GA",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave; pinned to Woodstock GA (suburban, per Steve 12/9: rural and suburban over urban)",
+   "setting": "suburban"
   },
   "nashville": {
-   "zip": "37203",
-   "store_expect": "Nashville|Brentwood|Franklin|Antioch|\\b37[0-2]\\d{2}\\b",
-   "lat": 36.15,
-   "lng": -86.79,
+   "zip": "37129",
+   "store_expect": "Murfreesboro|Smyrna|La Vergne|\\b37[01]\\d{2}\\b",
+   "lat": 35.87,
+   "lng": -86.42,
    "state": "TN",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave; pinned to Murfreesboro TN (suburban, per Steve 12/9: rural and suburban over urban)",
+   "setting": "suburban"
   },
   "charlotte": {
-   "zip": "28203",
-   "store_expect": "Charlotte|Matthews|Pineville|Huntersville|\\b28[0-2]\\d{2}\\b",
-   "lat": 35.21,
-   "lng": -80.86,
+   "zip": "28027",
+   "store_expect": "Concord|Kannapolis|Harrisburg|Huntersville|\\b28[01]\\d{2}\\b",
+   "lat": 35.4,
+   "lng": -80.63,
    "state": "NC",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave; pinned to Concord NC (suburban, per Steve 12/9: rural and suburban over urban)",
+   "setting": "suburban"
   },
   "phoenix": {
-   "zip": "85016",
-   "store_expect": "Phoenix|Scottsdale|Tempe|Glendale|Mesa|\\b85[0-3]\\d{2}\\b",
-   "lat": 33.51,
-   "lng": -112.03,
+   "zip": "85296",
+   "store_expect": "Gilbert|Mesa|Chandler|Queen Creek|\\b85[12]\\d{2}\\b",
+   "lat": 33.33,
+   "lng": -111.76,
    "state": "AZ",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave; pinned to Gilbert AZ (suburban, per Steve 12/9: rural and suburban over urban)",
+   "setting": "suburban"
   },
   "denver": {
-   "zip": "80206",
-   "store_expect": "Denver|Aurora|Lakewood|Englewood|Glendale|\\b80[0-2]\\d{2}\\b",
-   "lat": 39.73,
-   "lng": -104.95,
+   "zip": "80134",
+   "store_expect": "Parker|Castle Rock|Aurora|Lone Tree|Centennial|\\b80[01]\\d{2}\\b",
+   "lat": 39.5,
+   "lng": -104.77,
    "state": "CO",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave; pinned to Parker CO (suburban, per Steve 12/9: rural and suburban over urban)",
+   "setting": "suburban"
   },
   "columbus": {
-   "zip": "43215",
-   "store_expect": "Columbus|Dublin|Grandview|Upper Arlington|Westerville|\\b43[0-2]\\d{2}\\b",
-   "lat": 39.96,
-   "lng": -83.0,
+   "zip": "43123",
+   "store_expect": "Grove City|Hilliard|Columbus|\\b43[01]\\d{2}\\b",
+   "lat": 39.88,
+   "lng": -83.08,
    "state": "OH",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave; pinned to Grove City OH (suburban, per Steve 12/9: rural and suburban over urban)",
+   "setting": "suburban"
   },
   "kansas-city": {
-   "zip": "64111",
-   "store_expect": "Kansas City|Overland Park|Independence|Mission|\\b64[01]\\d{2}\\b|\\b66[12]\\d{2}\\b",
-   "lat": 39.06,
-   "lng": -94.59,
+   "zip": "64086",
+   "store_expect": "Lee'?s Summit|Blue Springs|Independence|Raytown|\\b64[01]\\d{2}\\b",
+   "lat": 38.92,
+   "lng": -94.36,
    "state": "MO",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave; pinned to Lees Summit MO (suburban, per Steve 12/9: rural and suburban over urban)",
+   "setting": "suburban"
   },
   "oklahoma-city": {
-   "zip": "73118",
-   "store_expect": "Oklahoma City|Edmond|Norman|Moore|\\b73[01]\\d{2}\\b",
-   "lat": 35.52,
-   "lng": -97.53,
+   "zip": "73099",
+   "store_expect": "Yukon|Mustang|Oklahoma City|El Reno|\\b73[01]\\d{2}\\b",
+   "lat": 35.5,
+   "lng": -97.75,
    "state": "OK",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave; pinned to Yukon OK (suburban, per Steve 12/9: rural and suburban over urban)",
+   "setting": "suburban"
   },
   "chicago": {
-   "zip": "60614",
-   "store_expect": "Chicago|Evanston|Oak Park|\\b60[0-6]\\d{2}\\b",
-   "lat": 41.92,
-   "lng": -87.65,
+   "zip": "60435",
+   "store_expect": "Joliet|Shorewood|Plainfield|Crest Hill|New Lenox|\\b60[45]\\d{2}\\b",
+   "lat": 41.55,
+   "lng": -88.12,
    "state": "IL",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave; pinned to Joliet IL (suburban, per Steve 12/9: rural and suburban over urban)",
+   "setting": "suburban"
   },
   "los-angeles": {
-   "zip": "90034",
-   "store_expect": "Los Angeles|Culver City|Santa Monica|\\b90\\d{3}\\b",
-   "lat": 34.03,
-   "lng": -118.4,
+   "zip": "92503",
+   "store_expect": "Riverside|Corona|Norco|Moreno Valley|\\b92[58]\\d{2}\\b",
+   "lat": 33.92,
+   "lng": -117.46,
    "state": "CA",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave; pinned to Riverside CA (suburban, per Steve 12/9: rural and suburban over urban)",
+   "setting": "suburban"
   },
   "las-vegas": {
-   "zip": "89117",
-   "store_expect": "Las Vegas|Henderson|\\b89[01]\\d{2}\\b",
-   "lat": 36.14,
-   "lng": -115.28,
+   "zip": "89052",
+   "store_expect": "Henderson|Las Vegas|\\b89[01]\\d{2}\\b",
+   "lat": 35.99,
+   "lng": -115.08,
    "state": "NV",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave; pinned to Henderson NV (suburban, per Steve 12/9: rural and suburban over urban)",
+   "setting": "suburban"
   },
   "indianapolis": {
-   "zip": "46220",
-   "store_expect": "Indianapolis|Carmel|Fishers|\\b46[0-2]\\d{2}\\b",
-   "lat": 39.87,
-   "lng": -86.12,
+   "zip": "46143",
+   "store_expect": "Greenwood|Indianapolis|Whiteland|Franklin|\\b46[12]\\d{2}\\b",
+   "lat": 39.61,
+   "lng": -86.11,
    "state": "IN",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave; pinned to Greenwood IN (suburban, per Steve 12/9: rural and suburban over urban)",
+   "setting": "suburban"
   },
   "louisville": {
-   "zip": "40207",
-   "store_expect": "Louisville|St\\.? Matthews|Jeffersontown|\\b40[0-2]\\d{2}\\b",
-   "lat": 38.26,
-   "lng": -85.65,
+   "zip": "40299",
+   "store_expect": "Jeffersontown|Louisville|Middletown|\\b40[0-2]\\d{2}\\b",
+   "lat": 38.19,
+   "lng": -85.57,
    "state": "KY",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave; pinned to Jeffersontown KY (suburban, per Steve 12/9: rural and suburban over urban)",
+   "setting": "suburban"
   },
   "minneapolis": {
-   "zip": "55416",
-   "store_expect": "Minneapolis|St\\.? Louis Park|Edina|St\\.? Paul|\\b55[0-4]\\d{2}\\b",
-   "lat": 44.95,
-   "lng": -93.34,
+   "zip": "55449",
+   "store_expect": "Blaine|Coon Rapids|Anoka|Fridley|Lino Lakes|\\b55[0-4]\\d{2}\\b",
+   "lat": 45.17,
+   "lng": -93.21,
    "state": "MN",
-   "note": "National wave, added 2026-12-09 night"
+   "note": "National wave; pinned to Blaine MN (suburban, per Steve 12/9: rural and suburban over urban)",
+   "setting": "suburban"
+  },
+  "weatherford": {
+   "zip": "76086",
+   "store_expect": "Weatherford|Hudson Oaks|Willow Park|Aledo|\\b760\\d{2}\\b",
+   "lat": 32.76,
+   "lng": -97.8,
+   "state": "TX",
+   "setting": "rural-suburban",
+   "note": "Small-town / outer-suburb pin, per Steve 12/9: rural and suburban over urban"
+  },
+  "conroe": {
+   "zip": "77304",
+   "store_expect": "Conroe|Montgomery|Willis|\\b773\\d{2}\\b",
+   "lat": 30.33,
+   "lng": -95.5,
+   "state": "TX",
+   "setting": "rural-suburban",
+   "note": "Small-town / outer-suburb pin, per Steve 12/9: rural and suburban over urban"
+  },
+  "new-braunfels": {
+   "zip": "78130",
+   "store_expect": "New Braunfels|Seguin|Schertz|\\b781\\d{2}\\b",
+   "lat": 29.7,
+   "lng": -98.12,
+   "state": "TX",
+   "setting": "rural-suburban",
+   "note": "Small-town / outer-suburb pin, per Steve 12/9: rural and suburban over urban"
+  },
+  "lakeland": {
+   "zip": "33813",
+   "store_expect": "Lakeland|Bartow|Mulberry|\\b338\\d{2}\\b",
+   "lat": 27.96,
+   "lng": -81.94,
+   "state": "FL",
+   "setting": "rural-suburban",
+   "note": "Small-town / outer-suburb pin, per Steve 12/9: rural and suburban over urban"
+  },
+  "st-augustine": {
+   "zip": "32092",
+   "store_expect": "St\\.? Augustine|St\\.? Johns|World Golf|\\b320\\d{2}\\b",
+   "lat": 29.95,
+   "lng": -81.49,
+   "state": "FL",
+   "setting": "rural-suburban",
+   "note": "Small-town / outer-suburb pin, per Steve 12/9: rural and suburban over urban"
   }
  },
  "department": "beer",
@@ -1251,6 +1318,177 @@
    "lane": "instacart",
    "slug": "total-wine-more",
    "market": "minneapolis",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "heb",
+   "channel": "Grocery",
+   "lane": "recipe",
+   "template": "heb",
+   "market": "weatherford",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Kroger",
+   "market": "weatherford",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "market": "weatherford",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "specs-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "specs",
+   "market": "weatherford",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "heb",
+   "channel": "Grocery",
+   "lane": "recipe",
+   "template": "heb",
+   "market": "conroe",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Kroger",
+   "market": "conroe",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "market": "conroe",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "specs-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "specs",
+   "market": "conroe",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "market": "conroe",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "heb",
+   "channel": "Grocery",
+   "lane": "recipe",
+   "template": "heb",
+   "market": "new-braunfels",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "market": "new-braunfels",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "specs-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "specs",
+   "market": "new-braunfels",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "market": "new-braunfels",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "publix",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "publix",
+   "market": "lakeland",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "market": "lakeland",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "market": "lakeland",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "publix",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "publix",
+   "market": "st-augustine",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "market": "st-augustine",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "market": "st-augustine",
    "brand_check": false,
    "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
   }

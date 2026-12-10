@@ -4,11 +4,11 @@
  "zip": "beer",
  "neighborhood": "new-american-lager",
  "term": "garage beer",
- "store_zip": "60614",
+ "store_zip": "60435",
  "client_id": "travla",
  "kroger_api": {
   "chain": "Mariano",
   "max": 150
  },
- "gate_store_expect": "Chicago|Evanston|Oak Park|\\b60[0-6]\\d{2}\\b"
+ "gate_store_expect": "Joliet|Shorewood|Plainfield|Crest Hill|New Lenox|\\b60[45]\\d{2}\\b"
 }

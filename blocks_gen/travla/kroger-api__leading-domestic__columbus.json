@@ -4,11 +4,11 @@
  "zip": "beer",
  "neighborhood": "leading-domestic",
  "term": "light beer",
- "store_zip": "43215",
+ "store_zip": "43123",
  "client_id": "travla",
  "kroger_api": {
   "chain": "Kroger",
   "max": 150
  },
- "gate_store_expect": "Columbus|Dublin|Grandview|Upper Arlington|Westerville|\\b43[0-2]\\d{2}\\b"
+ "gate_store_expect": "Grove City|Hilliard|Columbus|\\b43[01]\\d{2}\\b"
 }

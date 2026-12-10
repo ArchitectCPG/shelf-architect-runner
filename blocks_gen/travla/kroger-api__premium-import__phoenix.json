@@ -4,11 +4,11 @@
  "zip": "beer",
  "neighborhood": "premium-import",
  "term": "imported beer",
- "store_zip": "85016",
+ "store_zip": "85296",
  "client_id": "travla",
  "kroger_api": {
   "chain": "Fry",
   "max": 150
  },
- "gate_store_expect": "Phoenix|Scottsdale|Tempe|Glendale|Mesa|\\b85[0-3]\\d{2}\\b"
+ "gate_store_expect": "Gilbert|Mesa|Chandler|Queen Creek|\\b85[12]\\d{2}\\b"
 }

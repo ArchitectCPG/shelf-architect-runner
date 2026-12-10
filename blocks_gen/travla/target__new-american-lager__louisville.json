@@ -4,7 +4,7 @@
  "zip": "beer",
  "neighborhood": "new-american-lager",
  "term": "garage beer",
- "store_zip": "40207",
+ "store_zip": "40299",
  "client_id": "travla",
  "api": {
   "dataset_id": "gd_ltppk5mx2lp0v1k0vo",
@@ -15,5 +15,5 @@
   },
   "limit": 48
  },
- "gate_store_expect": "Louisville|St\\.? Matthews|Jeffersontown|\\b40[0-2]\\d{2}\\b"
+ "gate_store_expect": "Jeffersontown|Louisville|Middletown|\\b40[0-2]\\d{2}\\b"
 }
