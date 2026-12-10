@@ -1,0 +1,53 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-qfc-seattle",
+ "retailer": "kroger-api-qfc",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T16:16:40.488Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "98374",
+ "store_set": "QFC Quality Food Center - Parkland (70500105) 11104 Pacific Ave S Tacoma 98444",
+ "houses": [
+  {
+   "name": "Garage Beer Light",
+   "brand": "Garage Beer",
+   "upc": "0085006699408",
+   "product_id": "0085006699408",
+   "size": "6 bottles / 12 fl oz",
+   "price": null,
+   "regular_price": null,
+   "promo_price": null,
+   "availability": "",
+   "stock": null,
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699408",
+   "link": "https://www.kroger.com/p/garage-beer-light/0085006699408?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer Lime",
+   "brand": "Garage Beer",
+   "upc": "0085006699409",
+   "product_id": "0085006699409",
+   "size": "6 bottles / 12 fl oz",
+   "price": null,
+   "regular_price": null,
+   "promo_price": null,
+   "availability": "",
+   "stock": null,
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699409",
+   "link": "https://www.kroger.com/p/garage-beer-lime/0085006699409?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "16:16:41 locations near 98374: 50 chains=FRED|QFC",
+  "16:16:41 store QFC Quality Food Center - Parkland (70500105) 11104 Pacific Ave S Tacoma 98444",
+  "16:16:41 products start=0: 2",
+  "16:16:41 extracted 2 houses"
+ ],
+ "error": null
+}

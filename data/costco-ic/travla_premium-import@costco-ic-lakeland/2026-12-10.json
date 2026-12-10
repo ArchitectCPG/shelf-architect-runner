@@ -1,0 +1,24 @@
+{
+  "block_id": "travla/premium-import@costco-ic-lakeland",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "premium-import",
+  "pulled_at": "2026-12-10T16:50:48.053Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "33813",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/costco/s?k=imported%20beer",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "16:50:48 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:50:58 connected to Bright Data Scraping Browser",
+    "16:51:02 goto https://www.instacart.com/store/costco/s?k=imported beer",
+    "16:51:25 captcha check passed",
+    "16:51:29 step failed (Error: page.waitForTimeout: Target page, context or browser has been closed), will retry recipe",
+    "16:51:29 store_js failed Error: page.evaluate: Target page, context or browser has be",
+    "16:51:29 ERROR Error: page.evaluate: Target page, context or browser has been closed"
+  ],
+  "error": "Error: page.evaluate: Target page, context or browser has been closed"
+}
