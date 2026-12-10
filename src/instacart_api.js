@@ -20,6 +20,6 @@ if(typeof COLLECTION!=='undefined'&&COLLECTION){for(const slug of String(COLLECT
 dbg.push('shop '+shopId+' loc '+locId+' zone '+zoneId+' ids '+ids.length);
 const houses=[];
 for(let i=0;i<ids.length&&i<1000;i+=30){const it=await gq('Items',{ids:ids.slice(i,i+30),shopId,zoneId:zoneId||'0',postalCode:ZIP},H.Items);
- for(const x of ((it.data&&it.data.items)||[])){const pr=x.price&&x.price.viewSection; houses.push({name:x.name,size:x.size||null,brand:x.brandName||null,price:(pr&&(pr.itemCard&&pr.itemCard.priceString||pr.priceString))||null,item_id:x.id,product_id:x.productId||null,img:(x.viewSection&&x.viewSection.itemImage&&x.viewSection.itemImage.url)||null,availability:(x.availability&&x.availability.stockLevel)||null});}}
+ for(const x of ((it.data&&it.data.items)||[])){const pr=x.price&&x.price.viewSection; houses.push({name:x.name,size:x.size||null,brand:x.brandName||null,price:(pr&&(pr.itemCard&&pr.itemCard.priceString||pr.priceString))||null,item_id:x.id,product_id:x.productId||null,img:(x.viewSection&&x.viewSection.itemImage&&x.viewSection.itemImage.url)||null,availability:(x.availability&&x.availability.stockLevel)||null,hints:[...new Set((JSON.stringify(x).match(/\$[\d.]+\s*\/\s*(?:fl\.? ?oz|oz|ct|each|can|bottle|pack)|\b\d+\s*(?:x|ct|pk|pack|count|cans|bottles)\b[^"\\]{0,24}/gi)||[]))].slice(0,10)});}}
 if(!houses.length) dbg.push('items0 '+JSON.stringify(sr).slice(0,600));
 return JSON.stringify({store:'API zip '+ZIP+' shop '+shopId+' location '+locId+' retailer '+matchedSlug,houses,debug:dbg.join(' | ')});
