@@ -1,0 +1,835 @@
+{
+ "block_id": "travla/seltzer-scout@kroger-api-weatherford",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "seltzer-scout",
+ "pulled_at": "2026-12-10T04:04:35.839Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "76086",
+ "store_set": "KROGER Kroger - Westside Market (03500439) 9114 Camp Bowie West Blvd Fort Worth 76116",
+ "houses": [
+  {
+   "name": "White Claw Variety Pack Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598510024",
+   "product_id": "0063598510024",
+   "size": "24 pack, 12 fl oz cans",
+   "price": "$29.99",
+   "regular_price": 33.99,
+   "promo_price": 29.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598510024",
+   "link": "https://www.kroger.com/p/white-claw-variety-pack-hard-seltzer/0063598510024?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Topo Chico Hard Seltzer Variety Pack",
+   "brand": "Topo Chico",
+   "upc": "0002113618087",
+   "product_id": "0002113618087",
+   "size": "12 cans / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 20.99,
+   "promo_price": 15.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0002113618087",
+   "link": "https://www.kroger.com/p/topo-chico-hard-seltzer-variety-pack/0002113618087?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "TRULY Hard Seltzer Sunset Mix Variety Pack",
+   "brand": "Truly",
+   "upc": "0008769201282",
+   "product_id": "0008769201282",
+   "size": "12 cans / 12 fl oz",
+   "price": "$18.99",
+   "regular_price": 20.99,
+   "promo_price": 18.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008769201282",
+   "link": "https://www.kroger.com/p/truly-hard-seltzer-sunset-mix-variety-pack/0008769201282?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Variety Pack No. 1 Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598554890",
+   "product_id": "0063598554890",
+   "size": "12 pack, 12 fl oz cans",
+   "price": "$15.99",
+   "regular_price": 19.99,
+   "promo_price": 15.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598554890",
+   "link": "https://www.kroger.com/p/white-claw-variety-pack-no-1-hard-seltzer/0063598554890?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Variety Pack No. 3 Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598580026",
+   "product_id": "0063598580026",
+   "size": "12 pack, 12 fl oz cans",
+   "price": "$15.99",
+   "regular_price": 19.99,
+   "promo_price": 15.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598580026",
+   "link": "https://www.kroger.com/p/white-claw-variety-pack-no-3-hard-seltzer/0063598580026?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "TRULY Unruly High ABV Hard Seltzer Variety Pack",
+   "brand": "Truly",
+   "upc": "0008769201904",
+   "product_id": "0008769201904",
+   "size": "12 pk / 12 fl oz",
+   "price": "$18.99",
+   "regular_price": 20.99,
+   "promo_price": 18.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008769201904",
+   "link": "https://www.kroger.com/p/truly-unruly-high-abv-hard-seltzer-variety-pack/0008769201904?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Lone River Ranch Water Hard Seltzer Variety Pack",
+   "brand": "Lone River",
+   "upc": "0086000362349",
+   "product_id": "0086000362349",
+   "size": "12 - 12.0 fl oz",
+   "price": "$16.99",
+   "regular_price": 17.99,
+   "promo_price": 16.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0086000362349",
+   "link": "https://www.kroger.com/p/lone-river-ranch-water-hard-seltzer-variety-pack/0086000362349?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "TRULY Hard Seltzer Paradise Variety Pack",
+   "brand": "Truly",
+   "upc": "0008769202394",
+   "product_id": "0008769202394",
+   "size": "12 cans / 12 fl oz",
+   "price": "$18.99",
+   "regular_price": 21.99,
+   "promo_price": 18.99,
+   "availability": "",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008769202394",
+   "link": "https://www.kroger.com/p/truly-hard-seltzer-paradise-variety-pack/0008769202394?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "TRULY Punch Hard Seltzer Variety Pack",
+   "brand": "Truly",
+   "upc": "0008769201227",
+   "product_id": "0008769201227",
+   "size": "12 cans / 12 fl oz",
+   "price": "$18.99",
+   "regular_price": 20.99,
+   "promo_price": 18.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008769201227",
+   "link": "https://www.kroger.com/p/truly-punch-hard-seltzer-variety-pack/0008769201227?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Topo Chico Hard Seltzer Variety Pack",
+   "brand": "Topo Chico",
+   "upc": "0081007878058",
+   "product_id": "0081007878058",
+   "size": "24 cans / 12 fl oz",
+   "price": "$26.99",
+   "regular_price": 37.99,
+   "promo_price": 26.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081007878058",
+   "link": "https://www.kroger.com/p/topo-chico-hard-seltzer-variety-pack/0081007878058?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Variety Pack No. 2 Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598580006",
+   "product_id": "0063598580006",
+   "size": "12 pack, 12 fl oz cans",
+   "price": "$15.99",
+   "regular_price": 19.99,
+   "promo_price": 15.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598580006",
+   "link": "https://www.kroger.com/p/white-claw-variety-pack-no-2-hard-seltzer/0063598580006?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "TRULY Berry Hard Seltzer Variety Pack",
+   "brand": "Truly",
+   "upc": "0008769200686",
+   "product_id": "0008769200686",
+   "size": "12 cans / 12 fl oz",
+   "price": "$18.99",
+   "regular_price": 20.99,
+   "promo_price": 18.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008769200686",
+   "link": "https://www.kroger.com/p/truly-berry-hard-seltzer-variety-pack/0008769200686?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Happy Dad Records Hard Seltzer",
+   "brand": "Happy Dad",
+   "upc": "0085004652215",
+   "product_id": "0085004652215",
+   "size": "12 ct / 12 fl oz",
+   "price": "$18.49",
+   "regular_price": 19.99,
+   "promo_price": 18.49,
+   "availability": "",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085004652215",
+   "link": "https://www.kroger.com/p/happy-dad-records-hard-seltzer/0085004652215?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Michelob ULTRA Organic Hard Seltzer Variety Pack",
+   "brand": "Michelob",
+   "upc": "0001820020263",
+   "product_id": "0001820020263",
+   "size": "12 cans / 12 fl oz",
+   "price": "$18.99",
+   "regular_price": 21.99,
+   "promo_price": 18.99,
+   "availability": "",
+   "stock": null,
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820020263",
+   "link": "https://www.kroger.com/p/michelob-ultra-organic-hard-seltzer-variety-pack/0001820020263?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Black Cherry Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598526089",
+   "product_id": "0063598526089",
+   "size": "12 pack, 12 fl oz cans",
+   "price": "$15.99",
+   "regular_price": 19.99,
+   "promo_price": 15.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598526089",
+   "link": "https://www.kroger.com/p/white-claw-black-cherry-hard-seltzer/0063598526089?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Black Cherry Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598580198",
+   "product_id": "0063598580198",
+   "size": "19.2 fl oz can",
+   "price": "$3.5",
+   "regular_price": 4.99,
+   "promo_price": 3.5,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598580198",
+   "link": "https://www.kroger.com/p/white-claw-black-cherry-hard-seltzer/0063598580198?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Surge Variety Pack No. 1 Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598580080",
+   "product_id": "0063598580080",
+   "size": "12 pack, 12 fl oz cans",
+   "price": "$15.99",
+   "regular_price": 19.99,
+   "promo_price": 15.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598580080",
+   "link": "https://www.kroger.com/p/white-claw-surge-variety-pack-no-1-hard-seltzer/0063598580080?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Surge Variety Pack No. 2 Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598580252",
+   "product_id": "0063598580252",
+   "size": "12 pack, 12 fl oz cans",
+   "price": "$15.99",
+   "regular_price": 19.99,
+   "promo_price": 15.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598580252",
+   "link": "https://www.kroger.com/p/white-claw-surge-variety-pack-no-2-hard-seltzer/0063598580252?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Mango Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598580213",
+   "product_id": "0063598580213",
+   "size": "19.2 fl oz can",
+   "price": "$3.5",
+   "regular_price": 4.99,
+   "promo_price": 3.5,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598580213",
+   "link": "https://www.kroger.com/p/white-claw-mango-hard-seltzer/0063598580213?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "TRULY Lemonade Hard Seltzer Variety Pack",
+   "brand": "Truly",
+   "upc": "0008769200991",
+   "product_id": "0008769200991",
+   "size": "12 cans / 12 fl oz",
+   "price": "$18.99",
+   "regular_price": 20.99,
+   "promo_price": 18.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008769200991",
+   "link": "https://www.kroger.com/p/truly-lemonade-hard-seltzer-variety-pack/0008769200991?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Black Cherry Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598520025",
+   "product_id": "0063598520025",
+   "size": "6 pack, 12 fl oz cans",
+   "price": "$9.99",
+   "regular_price": 11.49,
+   "promo_price": 9.99,
+   "availability": "",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598520025",
+   "link": "https://www.kroger.com/p/white-claw-black-cherry-hard-seltzer/0063598520025?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Surge Cranberry Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598580208",
+   "product_id": "0063598580208",
+   "size": "19.2 fl oz can",
+   "price": "$3.5",
+   "regular_price": 4.99,
+   "promo_price": 3.5,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598580208",
+   "link": "https://www.kroger.com/p/white-claw-surge-cranberry-hard-seltzer/0063598580208?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "TRULY Wild Berry Hard Seltzer",
+   "brand": "Truly",
+   "upc": "0008769200951",
+   "product_id": "0008769200951",
+   "size": "24 fl oz",
+   "price": "$3.5",
+   "regular_price": 4.49,
+   "promo_price": 3.5,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008769200951",
+   "link": "https://www.kroger.com/p/truly-wild-berry-hard-seltzer/0008769200951?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "TRULY Unruly Lemonade High ABV Hard Seltzer Variety Pack",
+   "brand": "Truly",
+   "upc": "0008769202199",
+   "product_id": "0008769202199",
+   "size": "12 pk / 12 fl oz",
+   "price": "$18.99",
+   "regular_price": 20.99,
+   "promo_price": 18.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008769202199",
+   "link": "https://www.kroger.com/p/truly-unruly-lemonade-high-abv-hard-seltzer-variety-pack/0008769202199?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Grape Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598580364",
+   "product_id": "0063598580364",
+   "size": "6 pack, 12 fl oz cans",
+   "price": "$9.99",
+   "regular_price": 11.49,
+   "promo_price": 9.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598580364",
+   "link": "https://www.kroger.com/p/white-claw-grape-hard-seltzer/0063598580364?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Surge Blueberry Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598580369",
+   "product_id": "0063598580369",
+   "size": "19.2 fl oz can",
+   "price": "$3.5",
+   "regular_price": 4.99,
+   "promo_price": 3.5,
+   "availability": "",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598580369",
+   "link": "https://www.kroger.com/p/white-claw-surge-blueberry-hard-seltzer/0063598580369?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Hard Seltzer Pineapple",
+   "brand": "White Claw",
+   "upc": "0063598500044",
+   "product_id": "0063598500044",
+   "size": "6 pack, 12 fl oz cans",
+   "price": "$9.99",
+   "regular_price": 11.49,
+   "promo_price": 9.99,
+   "availability": "",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598500044",
+   "link": "https://www.kroger.com/p/white-claw-hard-seltzer-pineapple/0063598500044?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Peach Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598580371",
+   "product_id": "0063598580371",
+   "size": "12 pack, 12 fl oz cans",
+   "price": "$15.99",
+   "regular_price": 19.99,
+   "promo_price": 15.99,
+   "availability": "",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598580371",
+   "link": "https://www.kroger.com/p/white-claw-peach-hard-seltzer/0063598580371?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Natural Lime Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598502598",
+   "product_id": "0063598502598",
+   "size": "6 pack, 12 fl oz cans",
+   "price": "$9.99",
+   "regular_price": 11.49,
+   "promo_price": 9.99,
+   "availability": "",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598502598",
+   "link": "https://www.kroger.com/p/white-claw-natural-lime-hard-seltzer/0063598502598?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Topo Chico Ranch Water Gluten Free Hard Seltzer",
+   "brand": "Topo Chico",
+   "upc": "0081007878002",
+   "product_id": "0081007878002",
+   "size": "12 cans / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 20.99,
+   "promo_price": 15.99,
+   "availability": "",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081007878002",
+   "link": "https://www.kroger.com/p/topo-chico-ranch-water-gluten-free-hard-seltzer/0081007878002?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Green Apple Hard Seltzer",
+   "brand": "White Claw",
+   "upc": "0063598580273",
+   "product_id": "0063598580273",
+   "size": "6 pack, 12 fl oz cans",
+   "price": "$9.99",
+   "regular_price": 11.49,
+   "promo_price": 9.99,
+   "availability": "",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598580273",
+   "link": "https://www.kroger.com/p/white-claw-green-apple-hard-seltzer/0063598580273?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Lone River Ranch Water Original Hard Seltzer",
+   "brand": "Lone River",
+   "upc": "0086000285861",
+   "product_id": "0086000285861",
+   "size": "6 - 12.0 fl oz",
+   "price": "$8.99",
+   "regular_price": 11.99,
+   "promo_price": 8.99,
+   "availability": "",
+   "stock": null,
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0086000285861",
+   "link": "https://www.kroger.com/p/lone-river-ranch-water-original-hard-seltzer/0086000285861?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Topo Chico Strawberry Guava Gluten Free Hard Seltzer",
+   "brand": "Topo Chico",
+   "upc": "0081007878007",
+   "product_id": "0081007878007",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 20.99,
+   "promo_price": 15.99,
+   "availability": "",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081007878007",
+   "link": "https://www.kroger.com/p/topo-chico-strawberry-guava-gluten-free-hard-seltzer/0081007878007?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Happy Dad Hard Seltzer Texas Variety Pack",
+   "brand": "Happy Dad",
+   "upc": "0085004652228",
+   "product_id": "0085004652228",
+   "size": "12 cans / 12 fl oz",
+   "price": "$18.49",
+   "regular_price": 19.99,
+   "promo_price": 18.49,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085004652228",
+   "link": "https://www.kroger.com/p/happy-dad-hard-seltzer-texas-variety-pack/0085004652228?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Lone River Lemonade Splash Hard Seltzer",
+   "brand": "Lone River",
+   "upc": "0008200081004",
+   "product_id": "0008200081004",
+   "size": "12 - 12.0 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008200081004",
+   "link": "https://www.kroger.com/p/lone-river-lemonade-splash-hard-seltzer/0008200081004?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "White Claw Surge Hard Seltzer Grape",
+   "brand": "White Claw",
+   "upc": "0063598500062",
+   "product_id": "0063598500062",
+   "size": "19.2 fl oz can",
+   "price": "$3.5",
+   "regular_price": 4.99,
+   "promo_price": 3.5,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598500062",
+   "link": "https://www.kroger.com/p/white-claw-surge-hard-seltzer-grape/0063598500062?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Mike's Harder Lemonade Party Variety Pack",
+   "brand": "Mike's",
+   "upc": "0063598580241",
+   "product_id": "0063598580241",
+   "size": "12 pack, 12 fl oz cans",
+   "price": "$18.99",
+   "regular_price": 19.99,
+   "promo_price": 18.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598580241",
+   "link": "https://www.kroger.com/p/mike-s-harder-lemonade-party-variety-pack/0063598580241?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Topo Chico Hard Margarita Flavored Alcohol Beverage Variety Pack",
+   "brand": "Topo Chico",
+   "upc": "0081007878221",
+   "product_id": "0081007878221",
+   "size": "12 cans / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 20.99,
+   "promo_price": 15.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081007878221",
+   "link": "https://www.kroger.com/p/topo-chico-hard-margarita-flavored-alcohol-beverage-variety-pack/0081007878221?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Cantaritos Jarritos Variety Hard Soda",
+   "brand": "Jarritos",
+   "upc": "0001820020390",
+   "product_id": "0001820020390",
+   "size": "12 / 12 fl. oz",
+   "price": "$17.99",
+   "regular_price": 19.99,
+   "promo_price": 17.99,
+   "availability": "",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820020390",
+   "link": "https://www.kroger.com/p/cantaritos-jarritos-variety-hard-soda/0001820020390?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Topo Chico Hard Margarita Beverages, Signature Flavor",
+   "brand": "Topo Chico",
+   "upc": "0081007878267",
+   "product_id": "0081007878267",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 11.99,
+   "promo_price": 9.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081007878267",
+   "link": "https://www.kroger.com/p/topo-chico-hard-margarita-beverages-signature-flavor/0081007878267?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Simply Spiked Hard Lemonade Dual Flavor Pack Variety Pack",
+   "brand": "Simply Spiked",
+   "upc": "0081007878263",
+   "product_id": "0081007878263",
+   "size": "12 cans / 12 fl oz",
+   "price": "$18.99",
+   "regular_price": 19.99,
+   "promo_price": 18.99,
+   "availability": "",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081007878263",
+   "link": "https://www.kroger.com/p/simply-spiked-hard-lemonade-dual-flavor-pack-variety-pack/0081007878263?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "BuzzBallz Tropical Tang Wine Chiller Single Bottle",
+   "brand": "BuzzBallz",
+   "upc": "0008800408441",
+   "product_id": "0008800408441",
+   "size": "187 ml",
+   "price": "$1.99",
+   "regular_price": 4.49,
+   "promo_price": 1.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008800408441",
+   "link": "https://www.kroger.com/p/buzzballz-tropical-tang-wine-chiller-single-bottle/0008800408441?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Cayman Jacked Margarita Variety Pack",
+   "brand": "Cayman Jack",
+   "upc": "0063598500096",
+   "product_id": "0063598500096",
+   "size": "12 pack, 12 fl oz cans",
+   "price": "$15.99",
+   "regular_price": 19.99,
+   "promo_price": 15.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063598500096",
+   "link": "https://www.kroger.com/p/cayman-jacked-margarita-variety-pack/0063598500096?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "BuzzBallz Variety Wine Chiller Multipack",
+   "brand": "BuzzBallz",
+   "upc": "0008800407897",
+   "product_id": "0008800407897",
+   "size": "6 pack - 187 ml",
+   "price": "$15.99",
+   "regular_price": 27.99,
+   "promo_price": 15.99,
+   "availability": "",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008800407897",
+   "link": "https://www.kroger.com/p/buzzballz-variety-wine-chiller-multipack/0008800407897?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "BeatBox 4pack Fruit Punch",
+   "brand": "BeatBox",
+   "upc": "0085005919555",
+   "product_id": "0085005919555",
+   "size": "4 pk / 500 ml",
+   "price": "$14.49",
+   "regular_price": 19.99,
+   "promo_price": 14.49,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085005919555",
+   "link": "https://www.kroger.com/p/beatbox-4pack-fruit-punch/0085005919555?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "BuzzBallz Fruity Faves Cocktails 6‑Pack (), 15% ABV – Pink Lemonsqueezy, Grapes Gone Wild, Peachball",
+   "brand": "BuzzBallz",
+   "upc": "0008800407901",
+   "product_id": "0008800407901",
+   "size": "187 ml",
+   "price": "$15.99",
+   "regular_price": 27.99,
+   "promo_price": 15.99,
+   "availability": "",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008800407901",
+   "link": "https://www.kroger.com/p/buzzballz-fruity-faves-cocktails-6-pack-15-abv-pink-lemonsqueezy-grapes-gone-wild-peachball/0008800407901?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "BuzzBallz Berry Cherry Limeade Cocktail, 4-pack , 30 Proof (15% ABV)",
+   "brand": "BuzzBallz",
+   "upc": "0085002138383",
+   "product_id": "0085002138383",
+   "size": "187 ml",
+   "price": "$37.99",
+   "regular_price": 51.99,
+   "promo_price": 37.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085002138383",
+   "link": "https://www.kroger.com/p/buzzballz-berry-cherry-limeade-cocktail-4-pack-30-proof-15-abv-/0085002138383?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "ICE BREAKERS Sparkling Raspberry Lemon Seltzer Flavored Sugar Free Mints Puck",
+   "brand": "Ice Breakers",
+   "upc": "0003400072508",
+   "product_id": "0003400072508",
+   "size": "1.5 oz",
+   "price": "$3.49",
+   "regular_price": 3.99,
+   "promo_price": 3.49,
+   "availability": "",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Candy"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003400072508",
+   "link": "https://www.kroger.com/p/ice-breakers-sparkling-raspberry-lemon-seltzer-flavored-sugar-free-mints-puck/0003400072508?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "04:04:36 locations near 76086: 28 chains=KROGER",
+  "04:04:36 store KROGER Kroger - Westside Market (03500439) 9114 Camp Bowie West Blvd Fort Worth 76116",
+  "04:04:37 products start=0: 48",
+  "04:04:37 extracted 48 houses"
+ ],
+ "error": null
+}

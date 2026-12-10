@@ -1,0 +1,183 @@
+{
+  "block_id": "travla/new-american-lager@totalwine-ic-new-braunfels",
+  "retailer": "totalwine-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T05:32:22.517Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "78130",
+  "store_set": "API zip 78130 shop 108675 location 25159 retailer total-wine-more",
+  "url_final": "https://www.instacart.com/store/total-wine-more/s?k=garage%20beer",
+  "houses": [
+    {
+      "name": "Athletic Brewing Co. Athletic Lite",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$10.99",
+      "item_id": "items_25159-26826843",
+      "product_id": "26826843",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4c8a8129-f294-4e7d-9a3e-d1acb31266ad.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.15/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Run Wild Non-Alcoholic IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$11.99",
+      "item_id": "items_25159-19052357",
+      "product_id": "19052357",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40ef7168-a6c7-45a3-88b5-cef6ecb2343e.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 72 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Brew Lime & Salt Beer",
+      "size": "12 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$10.99",
+      "item_id": "items_25159-73538781",
+      "product_id": "73538781",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4bc95dc8-fcaf-45d7-b3e9-da70c75bcff0.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Run Wild IPA",
+      "size": "12 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$19.99",
+      "item_id": "items_25159-24785322",
+      "product_id": "24785322",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2f7d42d8-80bc-44c7-a472-5517ac69e208.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 each",
+        "12 x 12 fl oz",
+        "$0.14/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Beer, Golden, Upside Dawn, 6 Pack",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$11.99",
+      "item_id": "items_25159-19050582",
+      "product_id": "19050582",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f50466d0-793c-4f6e-82c2-b46869bb2a83.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 Pack",
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.17/fl oz"
+      ]
+    }
+  ],
+  "raw_text_chars": 8533,
+  "steps": [
+    "05:32:22 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "05:32:23 connected to Bright Data Scraping Browser",
+    "05:32:49 goto https://www.instacart.com/store/total-wine-more/s?k=garage beer",
+    "05:33:15 captcha check passed",
+    "05:33:27 dismissed \"Continue\"",
+    "05:33:29 js_houses 1 store API zip 78130 shop 108675 location 25159 retailer total-wine-more",
+    "05:33:30 store_set: null",
+    "05:33:30 attempt 2: store not pinned, fresh page",
+    "05:33:33 goto https://www.instacart.com/store/total-wine-more/s?k=garage beer",
+    "05:33:49 captcha check passed",
+    "05:34:00 dismissed \"Continue\"",
+    "05:34:03 js_houses 5 store API zip 78130 shop 108675 location 25159 retailer total-wine-more",
+    "05:34:04 store_set: null",
+    "05:34:04 js_houses override: 5",
+    "05:34:04 extracted 5 houses; raw text 8533 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Athletic Brewing Co. Athletic Lite",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$10.99",
+      "item_id": "items_25159-26826843",
+      "product_id": "26826843",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4c8a8129-f294-4e7d-9a3e-d1acb31266ad.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.15/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Run Wild Non-Alcoholic IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$11.99",
+      "item_id": "items_25159-19052357",
+      "product_id": "19052357",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40ef7168-a6c7-45a3-88b5-cef6ecb2343e.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 72 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Brew Lime & Salt Beer",
+      "size": "12 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$10.99",
+      "item_id": "items_25159-73538781",
+      "product_id": "73538781",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4bc95dc8-fcaf-45d7-b3e9-da70c75bcff0.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Run Wild IPA",
+      "size": "12 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$19.99",
+      "item_id": "items_25159-24785322",
+      "product_id": "24785322",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2f7d42d8-80bc-44c7-a472-5517ac69e208.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 each",
+        "12 x 12 fl oz",
+        "$0.14/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Beer, Golden, Upside Dawn, 6 Pack",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$11.99",
+      "item_id": "items_25159-19050582",
+      "product_id": "19050582",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f50466d0-793c-4f6e-82c2-b46869bb2a83.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 Pack",
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.17/fl oz"
+      ]
+    }
+  ],
+  "js_store": "API zip 78130 shop 108675 location 25159 retailer total-wine-more",
+  "js_debug": "DefaultShop 200 1688 | matched total-wine-more | SearchResultsPlacements 200 72884 | shop 108675 loc 25159 zone 360 ids 5 | Items 200 47400",
+  "houses_text": 8,
+  "houses_page": 63
+}

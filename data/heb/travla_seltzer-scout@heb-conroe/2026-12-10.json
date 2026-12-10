@@ -1,0 +1,39 @@
+{
+  "block_id": "travla/seltzer-scout@heb-conroe",
+  "retailer": "heb",
+  "zip": "beer",
+  "neighborhood": "seltzer-scout",
+  "pulled_at": "2026-12-10T04:29:50.552Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "77304",
+  "store_set": null,
+  "url_final": "chrome-error://chromewebdata/",
+  "houses": [],
+  "raw_text_chars": 179,
+  "steps": [
+    "04:29:50 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "04:29:51 connected to Bright Data Scraping Browser",
+    "04:30:07 step failed (Error: page.goto: net::ERR_SOCKET_NOT_CONNECTED at https://www.heb.com/\nCall log), will retry recipe",
+    "04:30:07 store_set: null",
+    "04:30:07 attempt 2: store not pinned, fresh page",
+    "04:30:11 goto https://www.heb.com/",
+    "04:30:19 captcha check passed",
+    "04:30:59 js ok opened | clicked H-E-B Select Ingredients | inputs=[\"Search\"] | dlg=none",
+    "04:31:14 type_marked miss TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting f",
+    "04:31:42 js ok nopick | ",
+    "04:31:48 press Escape",
+    "04:32:12 search \"hard seltzer\"",
+    "04:32:29 scrolled x4",
+    "04:32:31 store_set: null",
+    "04:32:31 few houses, reloading once",
+    "04:33:03 extracted 0 houses; raw text 179 chars"
+  ],
+  "error": null,
+  "js_results": [
+    "opened | clicked H-E-B Select Ingredients | inputs=[\"Search\"] | dlg=none",
+    "nopick | "
+  ],
+  "reloaded": true,
+  "houses_text": 0
+}

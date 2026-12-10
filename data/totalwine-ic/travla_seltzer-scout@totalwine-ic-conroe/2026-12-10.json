@@ -1,0 +1,23 @@
+{
+  "block_id": "travla/seltzer-scout@totalwine-ic-conroe",
+  "retailer": "totalwine-ic",
+  "zip": "beer",
+  "neighborhood": "seltzer-scout",
+  "pulled_at": "2026-12-10T05:01:38.705Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "77304",
+  "store_set": null,
+  "url_final": "about:blank",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "05:01:38 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "05:01:39 connected to Bright Data Scraping Browser",
+    "05:02:50 step failed (Error: page.goto: net::ERR_TIMED_OUT at https://www.instacart.com/store/total-wi), will retry recipe",
+    "05:02:50 store_set: null",
+    "05:02:50 attempt 2: store not pinned, fresh page",
+    "05:03:20 ERROR Error: page.goto: net::ERR_TIMED_OUT at https://www.instacart.com/store/total-wine-more/s?k=hard%20seltzer\nCall log:\n  - navigating to \"https://www.instacart.com/store/total-wine-more/s?k=hard%20seltzer\", waiting until \"domcontentloaded\"\n"
+  ],
+  "error": "Error: page.goto: net::ERR_TIMED_OUT at https://www.instacart.com/store/total-wine-more/s?k=hard%20seltzer\nCall log:\n  - navigating to \"https://www.instacart.com/store/total-wine-more/s?k=hard%20seltzer\", waiting until \"domcontentloaded\"\n"
+}
