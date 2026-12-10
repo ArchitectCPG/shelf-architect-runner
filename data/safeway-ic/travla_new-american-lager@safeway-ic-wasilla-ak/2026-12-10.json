@@ -1,0 +1,65 @@
+{
+  "block_id": "travla/new-american-lager@safeway-ic-wasilla-ak",
+  "retailer": "safeway-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T16:00:02.222Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "99654",
+  "store_set": "API zip 99654 shop 526769 location 35561 retailer safeway",
+  "url_final": "https://www.instacart.com/store/safeway/s?k=garage%20beer",
+  "houses": [
+    {
+      "name": "Pringles Miller Lite Beer-Braised Steak Potato Crisps Chips, Lunch Snacks",
+      "size": "5.5 oz",
+      "brand": "pringles",
+      "price": "$4.60",
+      "item_id": "items_35561-71329253",
+      "product_id": "71329253",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_07e2de32-41e9-4be1-b0f9-c3d1601bc745.jpeg",
+      "availability": "lowStock",
+      "hints": [
+        "$0.84/oz"
+      ]
+    }
+  ],
+  "raw_text_chars": 2212,
+  "steps": [
+    "16:00:02 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:00:02 connected to Bright Data Scraping Browser",
+    "16:00:48 goto https://www.instacart.com/store/safeway/s?k=garage beer",
+    "16:00:56 captcha check passed",
+    "16:01:07 dismissed \"Continue\"",
+    "16:01:09 js_houses 1 store API zip 99654 shop 526769 location 35561 retailer safeway",
+    "16:01:11 store_set: null",
+    "16:01:11 attempt 2: store not pinned, fresh page",
+    "16:01:14 goto https://www.instacart.com/store/safeway/s?k=garage beer",
+    "16:01:24 captcha check passed",
+    "16:01:36 dismissed \"Continue\"",
+    "16:01:38 js_houses 1 store API zip 99654 shop 526769 location 35561 retailer safeway",
+    "16:01:39 store_set: 2400 Peoples Plaza",
+    "16:01:39 js_houses override: 1",
+    "16:01:40 extracted 1 houses; raw text 2212 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Pringles Miller Lite Beer-Braised Steak Potato Crisps Chips, Lunch Snacks",
+      "size": "5.5 oz",
+      "brand": "pringles",
+      "price": "$4.60",
+      "item_id": "items_35561-71329253",
+      "product_id": "71329253",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_07e2de32-41e9-4be1-b0f9-c3d1601bc745.jpeg",
+      "availability": "lowStock",
+      "hints": [
+        "$0.84/oz"
+      ]
+    }
+  ],
+  "js_store": "API zip 99654 shop 526769 location 35561 retailer safeway",
+  "js_debug": "DefaultShop 200 1629 | matched safeway | SearchResultsPlacements 200 18957 | shop 526769 loc 35561 zone 861 ids 1 | Items 200 11736",
+  "houses_text": 2,
+  "houses_page": 5
+}

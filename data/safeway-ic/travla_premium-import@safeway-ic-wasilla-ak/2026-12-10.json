@@ -1,0 +1,25 @@
+{
+  "block_id": "travla/premium-import@safeway-ic-wasilla-ak",
+  "retailer": "safeway-ic",
+  "zip": "beer",
+  "neighborhood": "premium-import",
+  "pulled_at": "2026-12-10T15:59:59.591Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "99654",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/safeway/s?k=imported%20beer",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "15:59:59 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:00:00 connected to Bright Data Scraping Browser",
+    "16:02:01 step failed (TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to ), will retry recipe",
+    "16:02:01 store_set: null",
+    "16:02:01 attempt 2: store not pinned, fresh page",
+    "16:02:15 rate limited, retry 1",
+    "16:02:41 rate limited, retry 2",
+    "16:04:57 ERROR TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/safeway/s?k=imported%20beer\", waiting until \"domcontentloaded\"\n"
+  ],
+  "error": "TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/safeway/s?k=imported%20beer\", waiting until \"domcontentloaded\"\n"
+}

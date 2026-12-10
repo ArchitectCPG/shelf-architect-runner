@@ -1,0 +1,29 @@
+{
+  "block_id": "travla/premium-import@foodland-ic-kapolei-hi",
+  "retailer": "foodland-ic",
+  "zip": "beer",
+  "neighborhood": "premium-import",
+  "pulled_at": "2026-12-10T16:32:35.958Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "96707",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/foodland/s?k=imported%20beer",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "16:32:35 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:32:48 connected to Bright Data Scraping Browser",
+    "16:33:40 goto https://www.instacart.com/store/foodland/s?k=imported beer",
+    "16:33:59 captcha check passed",
+    "16:34:43 dismiss: nothing to close",
+    "16:34:56 js_houses 0 store API zip 96707 shop 499063 location 185153 retailer foodland",
+    "16:35:10 store_set: null",
+    "16:35:10 attempt 2: store not pinned, fresh page",
+    "16:37:28 ERROR TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/foodland/s?k=imported%20beer\", waiting until \"domcontentloaded\"\n"
+  ],
+  "error": "TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/foodland/s?k=imported%20beer\", waiting until \"domcontentloaded\"\n",
+  "js_houses": [],
+  "js_store": "API zip 96707 shop 499063 location 185153 retailer foodland",
+  "js_debug": "DefaultShop 200 1649 | matched foodland | SearchResultsPlacements 200 2239 | shop 499063 loc 185153 zone 839 ids 0 | items0 {\"data\":{\"searchResultsPlacements\":{\"searchId\":\"50aa9dbf-3bc1-4957-a40f-00076f1a09a5\",\"quSignal\":{\"id\":\"4fdcc28e\",\"productCategoryIds\":[\"29\",\"13\",\"30\",\"5276\",\"2108\"],\"__typename\":\"SearchQuSignal\"},\"viewSection\":{\"id\":\"results_placements_response_backed:09149cd8:results_placements:6891c4c4\",\"disableFacetsVariant\":\"true\",\"__typename\":\"ResultsPlacementsResponseBackedResultsPlacementsSection\"},\"placements\":[{\"hidden\":false,\"groupId\":null,\"addFooterDivider\":false,\"content\":{\"viewSection\":{\"actionVariant\":\"navigateToStorefront\",\"actionLabelString\":\"Back to storefront\",\"bodyString\":\"But if your bever"
+}
