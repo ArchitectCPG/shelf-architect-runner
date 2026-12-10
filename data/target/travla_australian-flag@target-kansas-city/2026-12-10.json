@@ -1,0 +1,40 @@
+{
+  "block_id": "travla/australian-flag@target-kansas-city",
+  "retailer": "target",
+  "zip": "beer",
+  "neighborhood": "australian-flag",
+  "pulled_at": "2026-12-10T04:43:53.320Z",
+  "runner": "github-actions+brightdata-dataset-api",
+  "channel": "retail",
+  "temperature": null,
+  "store_requested_zip": "64086",
+  "store_set": "API zip 64086 (dataset gd_ltppk5mx2lp0v1k0vo)",
+  "houses": [
+    {
+      "name": "Men's Fosters Since 1888 Logo Short Sleeve Graphic T-Shirt - Black - LG Big and Tall",
+      "brand": "Foster's",
+      "price": "$22.99",
+      "size": "",
+      "img": "https://target.scene7.com/is/image/Target/GUEST_8d5af437-f0a2-4ecc-950a-922da0a7a9e4",
+      "link": "https://www.target.com/p/men-s-fosters-since-1888-logo-short-sleeve-graphic-t-shirt-black-lg-big-and-tall/-/A-93418276",
+      "upc": "198568246258",
+      "availability": "in_stock",
+      "initial_price": 22.99,
+      "rating": 0,
+      "reviews": 0
+    }
+  ],
+  "steps": [
+    "04:43:53 snapshot sd_mxh2o1w01yzw06i1o2",
+    "04:44:13 poll 0: running",
+    "04:45:13 poll 3: running",
+    "04:46:14 poll 6: running",
+    "04:47:14 poll 9: running",
+    "04:47:34 extracted 1 houses from 1 records"
+  ],
+  "error": null,
+  "api_records": 1,
+  "api_errored": 0,
+  "api_first_error": null,
+  "price_basis": "store"
+}

@@ -1,0 +1,119 @@
+{
+  "block_id": "travla/new-american-lager@costco-ic-oklahoma-city",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T05:05:34.735Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "73099",
+  "store_set": "API zip 73099 shop 14361 location 34759 retailer costco",
+  "url_final": "https://www.instacart.com/store/costco/s?k=garage%20beer",
+  "houses": [
+    {
+      "name": "Kirkland Signature Beef Dinner Franks, 4.3 oz, 15-count",
+      "size": "4.3 oz",
+      "brand": "kirkland signature",
+      "price": "$21.76",
+      "item_id": "items_34759-111016462",
+      "product_id": "111016462",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a7475a74-f6b9-4831-b703-87788d652079.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "15count",
+        "15 x 4.3 oz",
+        "$0.34/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Beef Hot Dogs, 12 Links, 1.5 lbs, 3-count",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$24.12",
+      "item_id": "items_34759-58270",
+      "product_id": "58270",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1330f4c-f57f-4dfc-840a-b3632b1945e2.jpg",
+      "availability": "inStock",
+      "hints": [
+        "3 ct"
+      ]
+    },
+    {
+      "name": "Kirkland Signature St Louis Pork Spare Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$27.80 /pkg (est.)",
+      "item_id": "items_34759-20209779",
+      "product_id": "20209779",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b3553fe2-61db-4787-a377-ce18ce5c6e8c.jpg",
+      "availability": "inStock",
+      "hints": []
+    }
+  ],
+  "raw_text_chars": 1530,
+  "steps": [
+    "05:05:34 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "05:05:35 connected to Bright Data Scraping Browser",
+    "05:05:41 goto https://www.instacart.com/store/costco/s?k=garage beer",
+    "05:05:49 captcha check passed",
+    "05:06:01 dismissed \"Continue\"",
+    "05:06:04 js_houses 3 store API zip 73099 shop 14361 location 34759 retailer costco",
+    "05:06:06 store_set: null",
+    "05:06:06 attempt 2: store not pinned, fresh page",
+    "05:06:11 goto https://www.instacart.com/store/costco/s?k=garage beer",
+    "05:06:19 captcha check passed",
+    "05:06:31 dismissed \"Continue\"",
+    "05:06:37 js_houses 3 store API zip 73099 shop 14361 location 34759 retailer costco",
+    "05:06:38 store_set: null",
+    "05:06:38 few houses, reloading once",
+    "05:06:54 js_houses override: 3",
+    "05:06:55 extracted 3 houses; raw text 1530 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Kirkland Signature Beef Dinner Franks, 4.3 oz, 15-count",
+      "size": "4.3 oz",
+      "brand": "kirkland signature",
+      "price": "$21.76",
+      "item_id": "items_34759-111016462",
+      "product_id": "111016462",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a7475a74-f6b9-4831-b703-87788d652079.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "15count",
+        "15 x 4.3 oz",
+        "$0.34/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Beef Hot Dogs, 12 Links, 1.5 lbs, 3-count",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$24.12",
+      "item_id": "items_34759-58270",
+      "product_id": "58270",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1330f4c-f57f-4dfc-840a-b3632b1945e2.jpg",
+      "availability": "inStock",
+      "hints": [
+        "3 ct"
+      ]
+    },
+    {
+      "name": "Kirkland Signature St Louis Pork Spare Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$27.80 /pkg (est.)",
+      "item_id": "items_34759-20209779",
+      "product_id": "20209779",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b3553fe2-61db-4787-a377-ce18ce5c6e8c.jpg",
+      "availability": "inStock",
+      "hints": []
+    }
+  ],
+  "js_store": "API zip 73099 shop 14361 location 34759 retailer costco",
+  "js_debug": "DefaultShop 200 1641 | matched costco | SearchResultsPlacements 200 36156 | shop 14361 loc 34759 zone 518 ids 3 | Items 200 26952",
+  "reloaded": true,
+  "houses_text": 0,
+  "houses_page": 1
+}

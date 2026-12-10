@@ -1,0 +1,24 @@
+{
+  "block_id": "travla/seltzer-scout@totalwine-ic-minneapolis",
+  "retailer": "totalwine-ic",
+  "zip": "beer",
+  "neighborhood": "seltzer-scout",
+  "pulled_at": "2026-12-10T06:06:00.728Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "55449",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/total-wine-more/s?k=hard%20seltzer",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "06:06:00 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "06:06:01 connected to Bright Data Scraping Browser",
+    "06:08:01 step failed (TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to ), will retry recipe",
+    "06:08:01 store_set: null",
+    "06:08:01 attempt 2: store not pinned, fresh page",
+    "06:08:21 rate limited, retry 1",
+    "06:10:29 ERROR TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/total-wine-more/s?k=hard%20seltzer\", waiting until \"domcontentloaded\"\n"
+  ],
+  "error": "TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/total-wine-more/s?k=hard%20seltzer\", waiting until \"domcontentloaded\"\n"
+}
