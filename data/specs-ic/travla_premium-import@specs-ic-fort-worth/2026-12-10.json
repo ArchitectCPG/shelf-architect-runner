@@ -1,0 +1,24 @@
+{
+  "block_id": "travla/premium-import@specs-ic-fort-worth",
+  "retailer": "specs-ic",
+  "zip": "beer",
+  "neighborhood": "premium-import",
+  "pulled_at": "2026-12-10T01:55:32.854Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "76107",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/specs/s?k=imported%20beer",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "01:55:32 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "01:55:33 connected to Bright Data Scraping Browser",
+    "01:55:46 goto https://www.instacart.com/store/specs/s?k=imported beer",
+    "01:55:55 captcha hook: Error: cdpSession.send: Target page, context or browser has ",
+    "01:55:55 step failed (Error: page.waitForTimeout: Target page, context or browser has been closed), will retry recipe",
+    "01:55:55 store_js failed Error: page.evaluate: Target page, context or browser has be",
+    "01:55:55 ERROR Error: page.evaluate: Target page, context or browser has been closed"
+  ],
+  "error": "Error: page.evaluate: Target page, context or browser has been closed"
+}
