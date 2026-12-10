@@ -1,0 +1,14 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-qfc-seattle",
+ "retailer": "kroger-api-qfc",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "term": "garage beer",
+ "store_zip": "98374",
+ "client_id": "travla",
+ "kroger_api": {
+  "chain": "QFC",
+  "max": 150
+ },
+ "gate_store_expect": "Puyallup|South Hill|Tacoma|Sumner|\\b98[34]\\d{2}\\b"
+}

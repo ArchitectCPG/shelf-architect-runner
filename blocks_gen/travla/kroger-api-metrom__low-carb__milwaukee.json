@@ -1,0 +1,14 @@
+{
+ "block_id": "travla/low-carb@kroger-api-metrom-milwaukee",
+ "retailer": "kroger-api-metrom",
+ "zip": "beer",
+ "neighborhood": "low-carb",
+ "term": "michelob ultra",
+ "store_zip": "53186",
+ "client_id": "travla",
+ "kroger_api": {
+  "chain": "Metro Market",
+  "max": 150
+ },
+ "gate_store_expect": "Waukesha|Brookfield|Pewaukee|\\b53[01]\\d{2}\\b"
+}
