@@ -1,0 +1,25 @@
+{
+  "block_id": "travla/low-carb@costco-ic-charleston-wv",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "low-carb",
+  "pulled_at": "2026-12-10T16:49:29.612Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "25526",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/costco/s?k=michelob%20ultra",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "16:49:29 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:49:30 connected to Bright Data Scraping Browser",
+    "16:51:31 step failed (TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to ), will retry recipe",
+    "16:51:31 store_set: null",
+    "16:51:31 attempt 2: store not pinned, fresh page",
+    "16:51:47 rate limited, retry 1",
+    "16:52:12 rate limited, retry 2",
+    "16:54:28 ERROR TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/costco/s?k=michelob%20ultra\", waiting until \"domcontentloaded\"\n"
+  ],
+  "error": "TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/costco/s?k=michelob%20ultra\", waiting until \"domcontentloaded\"\n"
+}

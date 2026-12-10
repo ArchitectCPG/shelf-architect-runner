@@ -1,0 +1,119 @@
+{
+  "block_id": "travla/new-american-lager@costco-ic-bossier-city-la",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T17:06:23.911Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "71111",
+  "store_set": "API zip 71111 shop 87427 location 74 retailer costco",
+  "url_final": "https://www.instacart.com/store/costco/s?k=garage%20beer",
+  "houses": [
+    {
+      "name": "Kirkland Signature Beef Dinner Franks, 4.3 oz, 15-count",
+      "size": "4.3 oz",
+      "brand": "kirkland signature",
+      "price": "$24.87",
+      "item_id": "items_74-111016462",
+      "product_id": "111016462",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a7475a74-f6b9-4831-b703-87788d652079.jpg",
+      "availability": "inStock",
+      "hints": [
+        "15count",
+        "15 x 4.3 oz",
+        "$0.39/oz"
+      ]
+    },
+    {
+      "name": "Viper 50\" Snow Sled with Handles",
+      "size": "each",
+      "brand": null,
+      "price": "$24.87",
+      "item_id": "items_74-28661113",
+      "product_id": "28661113",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7b5a720c-bda5-42c3-ae53-d0222e7fcb00.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Hot Dogs, 12 Links, 1.5 lbs, 3-count",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$24.87",
+      "item_id": "items_74-58270",
+      "product_id": "58270",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1330f4c-f57f-4dfc-840a-b3632b1945e2.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "3 ct"
+      ]
+    }
+  ],
+  "raw_text_chars": 1491,
+  "steps": [
+    "17:06:23 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "17:06:25 connected to Bright Data Scraping Browser",
+    "17:06:44 goto https://www.instacart.com/store/costco/s?k=garage beer",
+    "17:06:52 captcha check passed",
+    "17:07:04 dismissed \"Continue\"",
+    "17:07:06 js_houses 4 store API zip 71111 shop 87427 location 74 retailer costco",
+    "17:07:07 store_set: null",
+    "17:07:07 attempt 2: store not pinned, fresh page",
+    "17:07:11 goto https://www.instacart.com/store/costco/s?k=garage beer",
+    "17:07:26 captcha check passed",
+    "17:07:37 dismissed \"Continue\"",
+    "17:07:40 js_houses 3 store API zip 71111 shop 87427 location 74 retailer costco",
+    "17:07:41 store_set: null",
+    "17:07:41 few houses, reloading once",
+    "17:07:56 js_houses override: 3",
+    "17:07:56 extracted 3 houses; raw text 1491 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Kirkland Signature Beef Dinner Franks, 4.3 oz, 15-count",
+      "size": "4.3 oz",
+      "brand": "kirkland signature",
+      "price": "$24.87",
+      "item_id": "items_74-111016462",
+      "product_id": "111016462",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a7475a74-f6b9-4831-b703-87788d652079.jpg",
+      "availability": "inStock",
+      "hints": [
+        "15count",
+        "15 x 4.3 oz",
+        "$0.39/oz"
+      ]
+    },
+    {
+      "name": "Viper 50\" Snow Sled with Handles",
+      "size": "each",
+      "brand": null,
+      "price": "$24.87",
+      "item_id": "items_74-28661113",
+      "product_id": "28661113",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7b5a720c-bda5-42c3-ae53-d0222e7fcb00.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Hot Dogs, 12 Links, 1.5 lbs, 3-count",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$24.87",
+      "item_id": "items_74-58270",
+      "product_id": "58270",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1330f4c-f57f-4dfc-840a-b3632b1945e2.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "3 ct"
+      ]
+    }
+  ],
+  "js_store": "API zip 71111 shop 87427 location 74 retailer costco",
+  "js_debug": "DefaultShop 200 1676 | ShopCollectionScoped 200 1892 | collection shops 1 | matched costco | SearchResultsPlacements 200 35265 | shop 87427 loc 74 zone 592 ids 3 | Items 200 26070",
+  "reloaded": true,
+  "houses_text": 0,
+  "houses_page": 1
+}

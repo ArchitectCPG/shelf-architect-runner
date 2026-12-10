@@ -1,0 +1,30 @@
+{
+  "block_id": "travla/low-carb@costco-ic-detroit",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "low-carb",
+  "pulled_at": "2026-12-10T16:59:36.268Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "48044",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/costco/s?k=michelob%20ultra",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "16:59:36 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:59:36 connected to Bright Data Scraping Browser",
+    "17:01:19 goto https://www.instacart.com/store/costco/s?k=michelob ultra",
+    "17:01:27 captcha check passed",
+    "17:01:43 dismiss: nothing to close",
+    "17:02:21 js_houses 0 store API zip 48044 shop 15081 location 6069 retailer costco",
+    "17:02:22 store_set: null",
+    "17:02:22 attempt 2: store not pinned, fresh page",
+    "17:02:45 rate limited, retry 1",
+    "17:03:21 ERROR Error: page.goto: Protocol error (Page.navigate): Connection to destination host www.instacart.com:443 timed out. The target server did not respond within the allocated time. This could indicate the server is down, overloaded, or blocking connections. Please verify the target URL and port are correct and try again. (proxy_error). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy_error-messages\nCall log:\n  - navigating to \"https://www.instacart.com/store/costco/s"
+  ],
+  "error": "Error: page.goto: Protocol error (Page.navigate): Connection to destination host www.instacart.com:443 timed out. The target server did not respond within the allocated time. This could indicate the server is down, overloaded, or blocking connections. Please verify the target URL and port are correct and try again. (proxy_error). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy_error-messages\nCall log:\n  - navigating to \"https://www.instacart.com/store/costco/s",
+  "js_houses": [],
+  "js_store": "API zip 48044 shop 15081 location 6069 retailer costco",
+  "js_debug": "DefaultShop 200 1667 | ShopCollectionScoped 200 1896 | collection shops 1 | matched costco | SearchResultsPlacements 200 2215 | shop 15081 loc 6069 zone null ids 0 | items0 {\"data\":{\"searchResultsPlacements\":{\"searchId\":\"3a13a3c4-da13-47f0-b3b8-3b064388b4be\",\"quSignal\":{\"id\":\"b92bb158\",\"productCategoryIds\":[\"32\"],\"__typename\":\"SearchQuSignal\"},\"viewSection\":{\"id\":\"results_placements_response_backed:76ec30c4:results_placements:935fbb91\",\"disableFacetsVariant\":\"true\",\"__typename\":\"ResultsPlacementsResponseBackedResultsPlacementsSection\"},\"placements\":[{\"hidden\":false,\"groupId\":null,\"addFooterDivider\":false,\"content\":{\"viewSection\":{\"actionVariant\":\"navigateToStorefront\",\"actionLabelString\":\"Back to storefront\",\"bodyString\":\"But if your beverage needs are flexible, "
+}

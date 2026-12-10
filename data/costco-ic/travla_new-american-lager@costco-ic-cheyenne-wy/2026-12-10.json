@@ -1,0 +1,145 @@
+{
+  "block_id": "travla/new-american-lager@costco-ic-cheyenne-wy",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T17:09:53.847Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "82009",
+  "store_set": "API zip 82009 shop 87427 location 74 retailer costco",
+  "url_final": "https://www.instacart.com/store/costco/s?k=garage%20beer",
+  "houses": [
+    {
+      "name": "Kirkland Signature Beef Dinner Franks, 4.3 oz, 15-count",
+      "size": "4.3 oz",
+      "brand": "kirkland signature",
+      "price": "$24.87",
+      "item_id": "items_74-111016462",
+      "product_id": "111016462",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a7475a74-f6b9-4831-b703-87788d652079.jpg",
+      "availability": "inStock",
+      "hints": [
+        "15count",
+        "15 x 4.3 oz",
+        "$0.39/oz"
+      ]
+    },
+    {
+      "name": "Best Day Brewing Non-Alcoholic Crowd Pleaser Variety Pack, 12 fl oz, 15-count",
+      "size": "12 fl oz",
+      "brand": "best day brewing",
+      "price": "$21.74",
+      "item_id": "items_74-114770262",
+      "product_id": "114770262",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_67b94da7-ea51-4850-9af3-3f984ecc0357.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "15count",
+        "15 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Viper 50\" Snow Sled with Handles",
+      "size": "each",
+      "brand": null,
+      "price": "$24.87",
+      "item_id": "items_74-28661113",
+      "product_id": "28661113",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7b5a720c-bda5-42c3-ae53-d0222e7fcb00.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Hot Dogs, 12 Links, 1.5 lbs, 3-count",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$24.87",
+      "item_id": "items_74-58270",
+      "product_id": "58270",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1330f4c-f57f-4dfc-840a-b3632b1945e2.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "3 ct"
+      ]
+    }
+  ],
+  "raw_text_chars": 5217,
+  "steps": [
+    "17:09:53 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "17:09:54 connected to Bright Data Scraping Browser",
+    "17:10:07 goto https://www.instacart.com/store/costco/s?k=garage beer",
+    "17:10:16 captcha check passed",
+    "17:10:27 dismissed \"Continue\"",
+    "17:10:31 js_houses 3 store API zip 82009 shop 87427 location 74 retailer costco",
+    "17:10:32 store_set: null",
+    "17:10:32 attempt 2: store not pinned, fresh page",
+    "17:10:36 goto https://www.instacart.com/store/costco/s?k=garage beer",
+    "17:10:49 captcha check passed",
+    "17:11:02 dismissed \"Continue\"",
+    "17:11:06 js_houses 4 store API zip 82009 shop 87427 location 74 retailer costco",
+    "17:11:07 store_set: null",
+    "17:11:07 js_houses override: 4",
+    "17:11:08 extracted 4 houses; raw text 5217 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Kirkland Signature Beef Dinner Franks, 4.3 oz, 15-count",
+      "size": "4.3 oz",
+      "brand": "kirkland signature",
+      "price": "$24.87",
+      "item_id": "items_74-111016462",
+      "product_id": "111016462",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a7475a74-f6b9-4831-b703-87788d652079.jpg",
+      "availability": "inStock",
+      "hints": [
+        "15count",
+        "15 x 4.3 oz",
+        "$0.39/oz"
+      ]
+    },
+    {
+      "name": "Best Day Brewing Non-Alcoholic Crowd Pleaser Variety Pack, 12 fl oz, 15-count",
+      "size": "12 fl oz",
+      "brand": "best day brewing",
+      "price": "$21.74",
+      "item_id": "items_74-114770262",
+      "product_id": "114770262",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_67b94da7-ea51-4850-9af3-3f984ecc0357.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "15count",
+        "15 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Viper 50\" Snow Sled with Handles",
+      "size": "each",
+      "brand": null,
+      "price": "$24.87",
+      "item_id": "items_74-28661113",
+      "product_id": "28661113",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7b5a720c-bda5-42c3-ae53-d0222e7fcb00.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Hot Dogs, 12 Links, 1.5 lbs, 3-count",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$24.87",
+      "item_id": "items_74-58270",
+      "product_id": "58270",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1330f4c-f57f-4dfc-840a-b3632b1945e2.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "3 ct"
+      ]
+    }
+  ],
+  "js_store": "API zip 82009 shop 87427 location 74 retailer costco",
+  "js_debug": "DefaultShop 200 1669 | ShopCollectionScoped 200 1892 | collection shops 1 | matched costco | SearchResultsPlacements 200 46808 | shop 87427 loc 74 zone 187 ids 4 | Items 200 34934",
+  "houses_text": 0,
+  "houses_page": 33
+}

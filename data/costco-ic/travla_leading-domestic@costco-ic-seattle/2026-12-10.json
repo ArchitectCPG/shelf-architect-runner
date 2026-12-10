@@ -1,0 +1,22 @@
+{
+  "block_id": "travla/leading-domestic@costco-ic-seattle",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "leading-domestic",
+  "pulled_at": "2026-12-10T16:03:23.252Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "98374",
+  "store_set": null,
+  "url_final": "about:blank",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "16:03:23 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:03:23 connected to Bright Data Scraping Browser",
+    "16:03:44 step failed (Error: page.goto: Protocol error (Page.navigate): Proxy Connect Timeout (proxy_t), will retry recipe",
+    "16:08:23 store_js failed Error: page.evaluate: Target page, context or browser has be",
+    "16:08:23 ERROR Error: page.evaluate: Target page, context or browser has been closed"
+  ],
+  "error": "Error: page.evaluate: Target page, context or browser has been closed"
+}

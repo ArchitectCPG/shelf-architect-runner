@@ -1,0 +1,119 @@
+{
+  "block_id": "travla/new-american-lager@costco-ic-albuquerque",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T16:25:42.607Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "87124",
+  "store_set": "API zip 87124 shop 805 location 11782 retailer costco",
+  "url_final": "https://www.instacart.com/store/costco/s?k=garage%20beer",
+  "houses": [
+    {
+      "name": "Kirkland Signature Beef Dinner Franks, 4.3 oz, 15-count",
+      "size": "4.3 oz",
+      "brand": "kirkland signature",
+      "price": "$21.76",
+      "item_id": "items_11782-111016462",
+      "product_id": "111016462",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a7475a74-f6b9-4831-b703-87788d652079.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "15count",
+        "15 x 4.3 oz",
+        "$0.34/oz"
+      ]
+    },
+    {
+      "name": "Viper 50\" Snow Sled with Handles",
+      "size": "each",
+      "brand": null,
+      "price": "$24.87",
+      "item_id": "items_11782-28661113",
+      "product_id": "28661113",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7b5a720c-bda5-42c3-ae53-d0222e7fcb00.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Hot Dogs, 12 Links, 1.5 lbs, 3-count",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$24.12",
+      "item_id": "items_11782-58270",
+      "product_id": "58270",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1330f4c-f57f-4dfc-840a-b3632b1945e2.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "3 ct"
+      ]
+    }
+  ],
+  "raw_text_chars": 210,
+  "steps": [
+    "16:25:42 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:25:48 connected to Bright Data Scraping Browser",
+    "16:25:54 goto https://www.instacart.com/store/costco/s?k=garage beer",
+    "16:26:02 captcha check passed",
+    "16:26:13 dismissed \"Continue\"",
+    "16:26:15 js_houses 3 store API zip 87124 shop 805 location 11782 retailer costco",
+    "16:26:16 store_set: null",
+    "16:26:16 attempt 2: store not pinned, fresh page",
+    "16:27:19 goto https://www.instacart.com/store/costco/s?k=garage beer",
+    "16:27:27 captcha check passed",
+    "16:27:42 dismiss: nothing to close",
+    "16:28:22 js_houses miss Error: page.evaluate: TypeError: Failed to fetch\n    at Object.apply (https://d2",
+    "16:28:23 store_set: null",
+    "16:28:23 few houses, reloading once",
+    "16:28:44 js_houses override: 3",
+    "16:28:44 extracted 3 houses; raw text 210 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Kirkland Signature Beef Dinner Franks, 4.3 oz, 15-count",
+      "size": "4.3 oz",
+      "brand": "kirkland signature",
+      "price": "$21.76",
+      "item_id": "items_11782-111016462",
+      "product_id": "111016462",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a7475a74-f6b9-4831-b703-87788d652079.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "15count",
+        "15 x 4.3 oz",
+        "$0.34/oz"
+      ]
+    },
+    {
+      "name": "Viper 50\" Snow Sled with Handles",
+      "size": "each",
+      "brand": null,
+      "price": "$24.87",
+      "item_id": "items_11782-28661113",
+      "product_id": "28661113",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7b5a720c-bda5-42c3-ae53-d0222e7fcb00.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Hot Dogs, 12 Links, 1.5 lbs, 3-count",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$24.12",
+      "item_id": "items_11782-58270",
+      "product_id": "58270",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1330f4c-f57f-4dfc-840a-b3632b1945e2.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "3 ct"
+      ]
+    }
+  ],
+  "js_store": "API zip 87124 shop 805 location 11782 retailer costco",
+  "js_debug": "Error: page.evaluate: TypeError: Failed to fetch\n    at Object.apply (https://d2guulkeunn7d8.cloudfront.net/assets/rspack/sentry-bundle.min-3a630b51c7341d5a-v3.js:4:9154)\n    at gq (eval at evaluate (:370:30), <anonymous>:5:234)\n    at eval (eval at evaluate (:370:30), <anonymous>:7:14)\n    at eval (eval at evaluate (:370:30), <anonymous>:27:4)\n    at eval (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:370:30)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+  "reloaded": true,
+  "houses_text": 0,
+  "houses_page": 0
+}

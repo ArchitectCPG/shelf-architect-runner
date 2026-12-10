@@ -1,0 +1,27 @@
+{
+  "block_id": "travla/leading-domestic@costco-ic-wichita",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "leading-domestic",
+  "pulled_at": "2026-12-10T16:38:05.167Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "67037",
+  "store_set": null,
+  "url_final": "about:blank",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "16:38:05 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:38:06 connected to Bright Data Scraping Browser",
+    "16:39:04 step failed (Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://www.instacart.com), will retry recipe",
+    "16:39:04 store_js failed Error: page.evaluate: Execution context was destroyed, most ",
+    "16:39:04 store_set: null",
+    "16:39:04 attempt 2: store not pinned, fresh page",
+    "16:39:22 rate limited, retry 1",
+    "16:39:47 rate limited, retry 2",
+    "16:40:21 rate limited, retry 3",
+    "16:42:45 ERROR TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/costco/s?k=light%20beer\", waiting until \"domcontentloaded\"\n"
+  ],
+  "error": "TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/costco/s?k=light%20beer\", waiting until \"domcontentloaded\"\n"
+}
