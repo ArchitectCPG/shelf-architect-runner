@@ -1,0 +1,775 @@
+{
+  "block_id": "travla/new-american-lager@costco-ic-austin",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T04:46:44.650Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "78704",
+  "store_set": "API zip 78704 shop 4707 location 396 retailer costco",
+  "url_final": "https://www.instacart.com/store/costco/s?k=garage%20beer",
+  "houses": [
+    {
+      "name": "Miller Lite, 12 fl oz, 24 count",
+      "size": "12 fl oz",
+      "brand": "miller",
+      "price": "$22.99",
+      "item_id": "items_396-3239298",
+      "product_id": "3239298",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_af41a805-d7db-4a2e-9eee-637dffc1375a.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 count",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Modelo Especial, 12 fl oz, 24 count",
+      "size": "each",
+      "brand": "modelo",
+      "price": "$32.10",
+      "item_id": "items_396-16788156",
+      "product_id": "16788156",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_46e07b09-69b2-4f9e-9f49-634838d2f1ff.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 count",
+        "24 x 12 fl oz ",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Coors Light, 12 fl oz, 24 count",
+      "size": "12 fl oz",
+      "brand": "coors",
+      "price": "$22.99",
+      "item_id": "items_396-16774198",
+      "product_id": "16774198",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bff14fdb-259b-4b0c-a94c-598dccee4a4c.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 count",
+        "12 x 12 fl oz ",
+        "12 x 12 fl oz",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Michelob Ultra Low Carbohydrate Beer, 30 x 12 fl oz",
+      "size": "12 fl oz",
+      "brand": "michelob",
+      "price": "$35.15",
+      "item_id": "items_396-2579724",
+      "product_id": "2579724",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1310159-b07b-43dd-8586-a54007db8e69.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "30 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Shiner Bock Bottles, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "shiner",
+      "price": "$34.56",
+      "item_id": "items_396-2751036",
+      "product_id": "2751036",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_87b815d1-3917-4540-9da2-030131d73bd6.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Yuengling Lager Cans, 12 fl oz, 24-count",
+      "size": "750 ml",
+      "brand": "yuengling",
+      "price": "$29.55",
+      "item_id": "items_396-125873",
+      "product_id": "125873",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_fbabc12b-205f-4edc-92e7-25ffc93d2914.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz",
+        "$1.17/fl oz"
+      ]
+    },
+    {
+      "name": "Sapporo Premium Beer Cans, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "sapporo",
+      "price": "$27.99",
+      "item_id": "items_396-57518",
+      "product_id": "57518",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c8f223ba-2a54-458f-822d-4192b22fe4c7.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz oz",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Cerveza Pacifico Clara Lager, 12 fl oz, 18-count",
+      "size": "12 oz",
+      "brand": "pacifico",
+      "price": "$28.99",
+      "item_id": "items_396-26490260",
+      "product_id": "26490260",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f7154448-5e17-4224-bb35-88fdd8764f1a.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "18 x 12 oz"
+      ]
+    },
+    {
+      "name": "Corona Extra, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "corona",
+      "price": "$39.10",
+      "item_id": "items_396-16752136",
+      "product_id": "16752136",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9ac72041-7f65-40b4-b604-45b24d6996dd.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "New Belgium Belgian Collection Variety Pack, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "new belgium",
+      "price": "$35.99",
+      "item_id": "items_396-35873936",
+      "product_id": "35873936",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a6f650e7-370f-4f41-b30a-96edb12b89e7.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Real Ale Brewing IPA Variety Pack, 12 fl. oz, 12-count",
+      "size": "12 fl oz",
+      "brand": "real ale brewing company",
+      "price": "$15.99",
+      "item_id": "items_396-21412445",
+      "product_id": "21412445",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d3a406a4-4fe0-4d33-a946-49a910fa20b6.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Guinness Draught Stout, Ireland, 14.9 fl oz, 24-count",
+      "size": "750 ml",
+      "brand": "guinness",
+      "price": "$41.99",
+      "item_id": "items_396-16931300",
+      "product_id": "16931300",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_30d58103-2388-4db2-b422-5003af270c79.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$1.66/fl oz"
+      ]
+    },
+    {
+      "name": "Sierra Nevada Celebration Fresh Hop IPA, 12 fl oz, 12-count",
+      "size": "12 fl oz",
+      "brand": "sierra nevada",
+      "price": "$18.99",
+      "item_id": "items_396-16692850",
+      "product_id": "16692850",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2aead797-3fa8-45ae-85ca-31bdfd9ccf52.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Shiner Holiday Cheer Beer Bottles, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "shiner",
+      "price": "$35.99",
+      "item_id": "items_396-26167214",
+      "product_id": "26167214",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_252b07c8-a255-4c8b-b247-91c86fc4cec7.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Warsteiner Premium Lager, 11.2 fl oz, 24-count",
+      "size": "11 fl oz",
+      "brand": "warsteiner",
+      "price": "$30.99",
+      "item_id": "items_396-1365344",
+      "product_id": "1365344",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2a00632c-e73a-4567-8c65-8c9c4c75d975.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 11 fl oz"
+      ]
+    },
+    {
+      "name": "White Claw Hard Seltzer Variety Pack, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "white claw",
+      "price": "$31.87",
+      "item_id": "items_396-20181924",
+      "product_id": "20181924",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8d0e2f73-7b8e-47a8-9346-b9418afed938.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Sauvignon Blanc, New Zealand, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$8.99",
+      "item_id": "items_396-19232507",
+      "product_id": "19232507",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b8f225fc-39cf-4318-b9a9-2dce3f52992d.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Cabernet Sauvignon, 3 L",
+      "size": "3 L",
+      "brand": "kirkland signature",
+      "price": "$16.99",
+      "item_id": "items_396-20537894",
+      "product_id": "20537894",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7597296f-8296-44c8-991a-f1ba53922459.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Mimosa, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$10.09",
+      "item_id": "items_396-34659132",
+      "product_id": "34659132",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f212837-54b6-48cd-8e8f-c4cf1d5eb072.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Irish Country Cream, Ireland, 1.5 L",
+      "size": "1.75 L",
+      "brand": "kirkland signature",
+      "price": "$14.99",
+      "item_id": "items_396-21090441",
+      "product_id": "21090441",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c3290538-bee6-4ca6-adca-81194fb97fa9.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Dinner Franks, 4.3 oz, 15-count",
+      "size": "4.3 oz",
+      "brand": "kirkland signature",
+      "price": "$21.76",
+      "item_id": "items_396-111016462",
+      "product_id": "111016462",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a7475a74-f6b9-4831-b703-87788d652079.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "15count",
+        "15 x 4.3 oz",
+        "$0.34/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Beef Hot Dogs, 12 Links, 1.5 lbs, 3-count",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$24.12",
+      "item_id": "items_396-58270",
+      "product_id": "58270",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1330f4c-f57f-4dfc-840a-b3632b1945e2.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "3 ct"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Cabernet Sauvignon, Sonoma County, CA, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$9.49",
+      "item_id": "items_396-75846085",
+      "product_id": "75846085",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1291e85-e20a-41b2-82e6-177d4a87b9c6.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Russet House Beef Tallow Fries, 2.5 lbs",
+      "size": "2.5 lb",
+      "brand": "russet house",
+      "price": "$14.79",
+      "item_id": "items_396-137330680",
+      "product_id": "137330680",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5d2e3df7-c712-42f7-aa33-ae16cad46a45.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.37/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature St Louis Pork Spare Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$31.08 /pkg (est.)",
+      "item_id": "items_396-20209779",
+      "product_id": "20209779",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b3553fe2-61db-4787-a377-ce18ce5c6e8c.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Chardonnay, 1.5 L",
+      "size": "1.5 L",
+      "brand": "kirkland signature",
+      "price": "$11.09",
+      "item_id": "items_396-19231215",
+      "product_id": "19231215",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_cb9b5e5e-1f16-45d1-b716-99d97c6ece23.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature California Vintage Pinot Grigio, 3 L",
+      "size": "3 L",
+      "brand": "kirkland signature",
+      "price": "$16.99",
+      "item_id": "items_396-21216284",
+      "product_id": "21216284",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7e0b006d-1314-4d27-8e02-db9dab2a8440.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Chardonnay, Sonoma County, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$8.99",
+      "item_id": "items_396-19232553",
+      "product_id": "19232553",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d34dc179-3ba3-4b65-87c2-2d80db543392.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Forged Wedge Set, Right Hand",
+      "size": "1 each",
+      "brand": "kirkland signature",
+      "price": "$202.99",
+      "item_id": "items_396-137252469",
+      "product_id": "137252469",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e5ee8452-ae06-4e86-a86b-1b983af77f2a.jpg",
+      "availability": "inStock",
+      "hints": []
+    }
+  ],
+  "raw_text_chars": 1588,
+  "steps": [
+    "04:46:44 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "04:46:45 connected to Bright Data Scraping Browser",
+    "04:46:54 goto https://www.instacart.com/store/costco/s?k=garage beer",
+    "04:47:02 captcha check passed",
+    "04:47:18 dismiss: nothing to close",
+    "04:47:23 js_houses 29 store API zip 78704 shop 4707 location 396 retailer costco",
+    "04:47:25 store_set: null",
+    "04:47:25 attempt 2: store not pinned, fresh page",
+    "04:47:38 goto https://www.instacart.com/store/costco/s?k=garage beer",
+    "04:47:47 captcha check passed",
+    "04:47:59 dismissed \"Continue\"",
+    "04:48:03 js_houses 29 store API zip 78704 shop 4707 location 396 retailer costco",
+    "04:48:04 store_set: null",
+    "04:48:04 few houses, reloading once",
+    "04:48:21 js_houses override: 29",
+    "04:48:22 extracted 29 houses; raw text 1588 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Miller Lite, 12 fl oz, 24 count",
+      "size": "12 fl oz",
+      "brand": "miller",
+      "price": "$22.99",
+      "item_id": "items_396-3239298",
+      "product_id": "3239298",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_af41a805-d7db-4a2e-9eee-637dffc1375a.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 count",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Modelo Especial, 12 fl oz, 24 count",
+      "size": "each",
+      "brand": "modelo",
+      "price": "$32.10",
+      "item_id": "items_396-16788156",
+      "product_id": "16788156",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_46e07b09-69b2-4f9e-9f49-634838d2f1ff.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 count",
+        "24 x 12 fl oz ",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Coors Light, 12 fl oz, 24 count",
+      "size": "12 fl oz",
+      "brand": "coors",
+      "price": "$22.99",
+      "item_id": "items_396-16774198",
+      "product_id": "16774198",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bff14fdb-259b-4b0c-a94c-598dccee4a4c.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 count",
+        "12 x 12 fl oz ",
+        "12 x 12 fl oz",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Michelob Ultra Low Carbohydrate Beer, 30 x 12 fl oz",
+      "size": "12 fl oz",
+      "brand": "michelob",
+      "price": "$35.15",
+      "item_id": "items_396-2579724",
+      "product_id": "2579724",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1310159-b07b-43dd-8586-a54007db8e69.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "30 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Shiner Bock Bottles, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "shiner",
+      "price": "$34.56",
+      "item_id": "items_396-2751036",
+      "product_id": "2751036",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_87b815d1-3917-4540-9da2-030131d73bd6.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Yuengling Lager Cans, 12 fl oz, 24-count",
+      "size": "750 ml",
+      "brand": "yuengling",
+      "price": "$29.55",
+      "item_id": "items_396-125873",
+      "product_id": "125873",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_fbabc12b-205f-4edc-92e7-25ffc93d2914.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz",
+        "$1.17/fl oz"
+      ]
+    },
+    {
+      "name": "Sapporo Premium Beer Cans, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "sapporo",
+      "price": "$27.99",
+      "item_id": "items_396-57518",
+      "product_id": "57518",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c8f223ba-2a54-458f-822d-4192b22fe4c7.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz oz",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Cerveza Pacifico Clara Lager, 12 fl oz, 18-count",
+      "size": "12 oz",
+      "brand": "pacifico",
+      "price": "$28.99",
+      "item_id": "items_396-26490260",
+      "product_id": "26490260",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f7154448-5e17-4224-bb35-88fdd8764f1a.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "18 x 12 oz"
+      ]
+    },
+    {
+      "name": "Corona Extra, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "corona",
+      "price": "$39.10",
+      "item_id": "items_396-16752136",
+      "product_id": "16752136",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9ac72041-7f65-40b4-b604-45b24d6996dd.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "New Belgium Belgian Collection Variety Pack, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "new belgium",
+      "price": "$35.99",
+      "item_id": "items_396-35873936",
+      "product_id": "35873936",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a6f650e7-370f-4f41-b30a-96edb12b89e7.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Real Ale Brewing IPA Variety Pack, 12 fl. oz, 12-count",
+      "size": "12 fl oz",
+      "brand": "real ale brewing company",
+      "price": "$15.99",
+      "item_id": "items_396-21412445",
+      "product_id": "21412445",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d3a406a4-4fe0-4d33-a946-49a910fa20b6.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Guinness Draught Stout, Ireland, 14.9 fl oz, 24-count",
+      "size": "750 ml",
+      "brand": "guinness",
+      "price": "$41.99",
+      "item_id": "items_396-16931300",
+      "product_id": "16931300",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_30d58103-2388-4db2-b422-5003af270c79.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$1.66/fl oz"
+      ]
+    },
+    {
+      "name": "Sierra Nevada Celebration Fresh Hop IPA, 12 fl oz, 12-count",
+      "size": "12 fl oz",
+      "brand": "sierra nevada",
+      "price": "$18.99",
+      "item_id": "items_396-16692850",
+      "product_id": "16692850",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2aead797-3fa8-45ae-85ca-31bdfd9ccf52.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Shiner Holiday Cheer Beer Bottles, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "shiner",
+      "price": "$35.99",
+      "item_id": "items_396-26167214",
+      "product_id": "26167214",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_252b07c8-a255-4c8b-b247-91c86fc4cec7.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Warsteiner Premium Lager, 11.2 fl oz, 24-count",
+      "size": "11 fl oz",
+      "brand": "warsteiner",
+      "price": "$30.99",
+      "item_id": "items_396-1365344",
+      "product_id": "1365344",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2a00632c-e73a-4567-8c65-8c9c4c75d975.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 11 fl oz"
+      ]
+    },
+    {
+      "name": "White Claw Hard Seltzer Variety Pack, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "white claw",
+      "price": "$31.87",
+      "item_id": "items_396-20181924",
+      "product_id": "20181924",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8d0e2f73-7b8e-47a8-9346-b9418afed938.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Sauvignon Blanc, New Zealand, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$8.99",
+      "item_id": "items_396-19232507",
+      "product_id": "19232507",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b8f225fc-39cf-4318-b9a9-2dce3f52992d.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Cabernet Sauvignon, 3 L",
+      "size": "3 L",
+      "brand": "kirkland signature",
+      "price": "$16.99",
+      "item_id": "items_396-20537894",
+      "product_id": "20537894",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7597296f-8296-44c8-991a-f1ba53922459.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Mimosa, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$10.09",
+      "item_id": "items_396-34659132",
+      "product_id": "34659132",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f212837-54b6-48cd-8e8f-c4cf1d5eb072.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Irish Country Cream, Ireland, 1.5 L",
+      "size": "1.75 L",
+      "brand": "kirkland signature",
+      "price": "$14.99",
+      "item_id": "items_396-21090441",
+      "product_id": "21090441",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c3290538-bee6-4ca6-adca-81194fb97fa9.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Dinner Franks, 4.3 oz, 15-count",
+      "size": "4.3 oz",
+      "brand": "kirkland signature",
+      "price": "$21.76",
+      "item_id": "items_396-111016462",
+      "product_id": "111016462",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a7475a74-f6b9-4831-b703-87788d652079.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "15count",
+        "15 x 4.3 oz",
+        "$0.34/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Beef Hot Dogs, 12 Links, 1.5 lbs, 3-count",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$24.12",
+      "item_id": "items_396-58270",
+      "product_id": "58270",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1330f4c-f57f-4dfc-840a-b3632b1945e2.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "3 ct"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Cabernet Sauvignon, Sonoma County, CA, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$9.49",
+      "item_id": "items_396-75846085",
+      "product_id": "75846085",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1291e85-e20a-41b2-82e6-177d4a87b9c6.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Russet House Beef Tallow Fries, 2.5 lbs",
+      "size": "2.5 lb",
+      "brand": "russet house",
+      "price": "$14.79",
+      "item_id": "items_396-137330680",
+      "product_id": "137330680",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5d2e3df7-c712-42f7-aa33-ae16cad46a45.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.37/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature St Louis Pork Spare Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$31.08 /pkg (est.)",
+      "item_id": "items_396-20209779",
+      "product_id": "20209779",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b3553fe2-61db-4787-a377-ce18ce5c6e8c.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Chardonnay, 1.5 L",
+      "size": "1.5 L",
+      "brand": "kirkland signature",
+      "price": "$11.09",
+      "item_id": "items_396-19231215",
+      "product_id": "19231215",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_cb9b5e5e-1f16-45d1-b716-99d97c6ece23.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature California Vintage Pinot Grigio, 3 L",
+      "size": "3 L",
+      "brand": "kirkland signature",
+      "price": "$16.99",
+      "item_id": "items_396-21216284",
+      "product_id": "21216284",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7e0b006d-1314-4d27-8e02-db9dab2a8440.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Chardonnay, Sonoma County, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$8.99",
+      "item_id": "items_396-19232553",
+      "product_id": "19232553",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d34dc179-3ba3-4b65-87c2-2d80db543392.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Forged Wedge Set, Right Hand",
+      "size": "1 each",
+      "brand": "kirkland signature",
+      "price": "$202.99",
+      "item_id": "items_396-137252469",
+      "product_id": "137252469",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e5ee8452-ae06-4e86-a86b-1b983af77f2a.jpg",
+      "availability": "inStock",
+      "hints": []
+    }
+  ],
+  "js_store": "API zip 78704 shop 4707 location 396 retailer costco",
+  "js_debug": "DefaultShop 200 1635 | matched costco | SearchResultsPlacements 200 131290 | shop 4707 loc 396 zone 413 ids 29 | Items 200 261584",
+  "reloaded": true,
+  "houses_text": 0,
+  "houses_page": 2
+}
