@@ -1,0 +1,14 @@
+{
+ "block_id": "travla/leading-domestic@kroger-api-boise",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "leading-domestic",
+ "term": "light beer",
+ "store_zip": "83642",
+ "client_id": "travla",
+ "kroger_api": {
+  "chain": "Fred Meyer",
+  "max": 150
+ },
+ "gate_store_expect": "Meridian|Boise|Nampa|\\b83[67]\\d{2}\\b"
+}

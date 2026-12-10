@@ -310,6 +310,150 @@
    "state": "FL",
    "setting": "rural-suburban",
    "note": "Small-town / outer-suburb pin, per Steve 12/9: rural and suburban over urban"
+  },
+  "huntsville": {
+   "zip": "35758",
+   "store_expect": "Madison|Huntsville|\\b35[78]\\d{2}\\b",
+   "lat": 34.7,
+   "lng": -86.75,
+   "state": "AL",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Madison AL"
+  },
+  "birmingham": {
+   "zip": "35244",
+   "store_expect": "Hoover|Birmingham|Pelham|\\b35[0-2]\\d{2}\\b",
+   "lat": 33.36,
+   "lng": -86.81,
+   "state": "AL",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Hoover AL"
+  },
+  "greenville": {
+   "zip": "29681",
+   "store_expect": "Simpsonville|Greenville|Mauldin|\\b296\\d{2}\\b",
+   "lat": 34.74,
+   "lng": -82.25,
+   "state": "SC",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Simpsonville SC"
+  },
+  "richmond": {
+   "zip": "23112",
+   "store_expect": "Midlothian|Richmond|Chesterfield|\\b23[0-2]\\d{2}\\b|\\b238\\d{2}\\b",
+   "lat": 37.43,
+   "lng": -77.65,
+   "state": "VA",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Midlothian VA"
+  },
+  "milwaukee": {
+   "zip": "53186",
+   "store_expect": "Waukesha|Brookfield|Pewaukee|\\b53[01]\\d{2}\\b",
+   "lat": 43.01,
+   "lng": -88.23,
+   "state": "WI",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Waukesha WI"
+  },
+  "seattle": {
+   "zip": "98374",
+   "store_expect": "Puyallup|South Hill|Tacoma|Sumner|\\b98[34]\\d{2}\\b",
+   "lat": 47.13,
+   "lng": -122.27,
+   "state": "WA",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Puyallup WA"
+  },
+  "portland": {
+   "zip": "97124",
+   "store_expect": "Hillsboro|Beaverton|Forest Grove|\\b97[01]\\d{2}\\b",
+   "lat": 45.54,
+   "lng": -122.94,
+   "state": "OR",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Hillsboro OR"
+  },
+  "salt-lake-city": {
+   "zip": "84095",
+   "store_expect": "South Jordan|West Jordan|Riverton|\\b84[01]\\d{2}\\b",
+   "lat": 40.56,
+   "lng": -111.95,
+   "state": "UT",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to South Jordan UT"
+  },
+  "albuquerque": {
+   "zip": "87124",
+   "store_expect": "Rio Rancho|Albuquerque|\\b87[01]\\d{2}\\b",
+   "lat": 35.25,
+   "lng": -106.69,
+   "state": "NM",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Rio Rancho NM"
+  },
+  "little-rock": {
+   "zip": "72019",
+   "store_expect": "Benton|Bryant|Little Rock|\\b72[0-2]\\d{2}\\b",
+   "lat": 34.58,
+   "lng": -92.57,
+   "state": "AR",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Benton AR"
+  },
+  "jackson-ms": {
+   "zip": "39047",
+   "store_expect": "Brandon|Flowood|Pearl|Jackson|\\b39[0-2]\\d{2}\\b",
+   "lat": 32.34,
+   "lng": -89.95,
+   "state": "MS",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Brandon MS"
+  },
+  "wichita": {
+   "zip": "67037",
+   "store_expect": "Derby|Wichita|\\b67[02]\\d{2}\\b",
+   "lat": 37.55,
+   "lng": -97.26,
+   "state": "KS",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Derby KS"
+  },
+  "omaha": {
+   "zip": "68046",
+   "store_expect": "Papillion|La Vista|Bellevue|Omaha|\\b68[01]\\d{2}\\b",
+   "lat": 41.15,
+   "lng": -96.04,
+   "state": "NE",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Papillion NE"
+  },
+  "charleston-wv": {
+   "zip": "25526",
+   "store_expect": "Hurricane|Teays|Scott Depot|Charleston|\\b25[0-5]\\d{2}\\b",
+   "lat": 38.43,
+   "lng": -82.02,
+   "state": "WV",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Hurricane WV"
+  },
+  "boise": {
+   "zip": "83642",
+   "store_expect": "Meridian|Boise|Nampa|\\b83[67]\\d{2}\\b",
+   "lat": 43.61,
+   "lng": -116.39,
+   "state": "ID",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Meridian ID"
+  },
+  "detroit": {
+   "zip": "48044",
+   "store_expect": "Macomb|Clinton|Shelby|Chesterfield|Sterling Heights|\\b48[0-3]\\d{2}\\b",
+   "lat": 42.65,
+   "lng": -82.93,
+   "state": "MI",
+   "setting": "suburban",
+   "note": "National wave 3, pinned to Macomb MI"
   }
  },
  "department": "beer",
@@ -1489,6 +1633,231 @@
    "lane": "instacart",
    "slug": "total-wine-more",
    "market": "st-augustine",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Kroger",
+   "market": "huntsville",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "publix",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "publix",
+   "market": "huntsville",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "publix",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "publix",
+   "market": "birmingham",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "publix",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "publix",
+   "market": "greenville",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Harris Teeter",
+   "market": "greenville",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "market": "greenville",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Kroger",
+   "market": "richmond",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "publix",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "publix",
+   "market": "richmond",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "market": "richmond",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Pick",
+   "market": "milwaukee",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "market": "milwaukee",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Fred Meyer",
+   "market": "seattle",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "market": "seattle",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Fred Meyer",
+   "market": "portland",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Smith",
+   "market": "salt-lake-city",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Smith",
+   "market": "albuquerque",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "market": "albuquerque",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Kroger",
+   "market": "little-rock",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Kroger",
+   "market": "jackson-ms",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Dillons",
+   "market": "wichita",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Baker",
+   "market": "omaha",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Kroger",
+   "market": "charleston-wv",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Fred Meyer",
+   "market": "boise",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Kroger",
+   "market": "detroit",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "market": "detroit",
    "brand_check": false,
    "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
   }

@@ -1,0 +1,14 @@
+{
+ "block_id": "travla/seltzer-scout@kroger-api-omaha",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "seltzer-scout",
+ "term": "hard seltzer",
+ "store_zip": "68046",
+ "client_id": "travla",
+ "kroger_api": {
+  "chain": "Baker",
+  "max": 150
+ },
+ "gate_store_expect": "Papillion|La Vista|Bellevue|Omaha|\\b68[01]\\d{2}\\b"
+}

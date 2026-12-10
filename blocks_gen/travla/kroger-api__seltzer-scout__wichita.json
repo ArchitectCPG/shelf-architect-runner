@@ -1,0 +1,14 @@
+{
+ "block_id": "travla/seltzer-scout@kroger-api-wichita",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "seltzer-scout",
+ "term": "hard seltzer",
+ "store_zip": "67037",
+ "client_id": "travla",
+ "kroger_api": {
+  "chain": "Dillons",
+  "max": 150
+ },
+ "gate_store_expect": "Derby|Wichita|\\b67[02]\\d{2}\\b"
+}

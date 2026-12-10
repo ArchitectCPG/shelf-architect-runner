@@ -1,0 +1,14 @@
+{
+ "block_id": "travla/australian-flag@kroger-api-richmond",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "australian-flag",
+ "term": "fosters beer",
+ "store_zip": "23112",
+ "client_id": "travla",
+ "kroger_api": {
+  "chain": "Kroger",
+  "max": 150
+ },
+ "gate_store_expect": "Midlothian|Richmond|Chesterfield|\\b23[0-2]\\d{2}\\b|\\b238\\d{2}\\b"
+}
