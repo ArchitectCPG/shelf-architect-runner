@@ -3,27 +3,1034 @@
   "retailer": "totalwine-ic",
   "zip": "beer",
   "neighborhood": "low-carb",
-  "pulled_at": "2026-12-10T07:56:31.414Z",
+  "pulled_at": "2026-12-10T08:23:30.552Z",
   "runner": "github-actions+brightdata-scraping-browser",
   "country": "us",
   "store_requested_zip": "53186",
   "store_set": null,
   "url_final": "https://www.instacart.com/store/total-wine-more/s?k=michelob%20ultra",
-  "houses": [],
-  "raw_text_chars": 0,
-  "steps": [
-    "07:56:31 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
-    "07:56:32 connected to Bright Data Scraping Browser",
-    "07:56:48 goto https://www.instacart.com/store/total-wine-more/s?k=michelob ultra",
-    "07:56:57 captcha check passed",
-    "07:57:10 dismissed \"Continue\"",
-    "07:57:13 js_houses 0 store API zip 53186 shop 100691 location 1689 retailer total-wine-more",
-    "07:57:14 store_set: null",
-    "07:57:14 attempt 2: store not pinned, fresh page",
-    "07:59:16 ERROR TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/total-wine-more/s?k=michelob%20ultra\", waiting until \"domcontentloaded\"\n"
+  "houses": [
+    {
+      "name": "Michelob ULTRA Superior Light Beer Slim Cans",
+      "brand": "650+ bought yesterday",
+      "price": "$23.49",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d6329af2-061b-4e93-b529-368d8de6a7f9.jpg",
+      "link": "https://www.instacart.com/products/125863-michelob-ultra-light-beer-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Best seller",
+        "650+ bought yesterday",
+        "Current price: $23.49",
+        "$2349",
+        "Original Price: $26.99",
+        "$26.99",
+        "13% off",
+        "Michelob ULTRA Superior Light Beer Slim Cans"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light Beer Slim Cans",
+      "brand": "650+ bought yesterday",
+      "price": "$23.49",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d6329af2-061b-4e93-b529-368d8de6a7f9.jpg",
+      "link": "https://www.instacart.com/products/125863-michelob-ultra-light-beer-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Best seller",
+        "650+ bought yesterday",
+        "Current price: $23.49",
+        "$2349",
+        "Original Price: $26.99",
+        "$26.99",
+        "13% off",
+        "Michelob ULTRA Superior Light Beer Slim Cans"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light American Lager Beer 12 Pack, 12 Fl Oz Cans",
+      "brand": null,
+      "price": "$16.49",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ded6edda-b0e8-4b5b-adf1-430505eeb8e6.jpg",
+      "link": "https://www.instacart.com/products/2823860-michelob-ultra-light-beer-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Best seller",
+        "Current price: $16.49",
+        "$1649",
+        "Michelob ULTRA Superior Light American Lager Beer 12 Pack, 12 Fl Oz Cans",
+        "12 x 12 fl oz",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light Beer",
+      "brand": "90+ bought yesterday",
+      "price": "$26.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a040c71b-60a6-49bb-b0b1-89afcc06ad10.jpg",
+      "link": "https://www.instacart.com/products/16763674-michelob-ultra-light-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "90+ bought yesterday",
+        "Current price: $26.99",
+        "$2699",
+        "Michelob ULTRA Superior Light Beer",
+        "24 x 12 fl oz",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light American Lager Beer 12 Pack, 12 Fl Oz Bottles",
+      "brand": null,
+      "price": "$14.49",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_103cf4f8-29f3-40ae-ab1b-37131492b324.jpg",
+      "link": "https://www.instacart.com/products/16699115-michelob-ultra-light-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $14.49",
+        "$1449",
+        "Original Price: $15.99",
+        "$15.99",
+        "9% off",
+        "Michelob ULTRA Superior Light American Lager Beer 12 Pack, 12 Fl Oz Bottles",
+        "12 x 12 fl oz",
+        "Many in stock"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light Beer",
+      "brand": "110+ bought yesterday",
+      "price": "$21.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2cfb7817-9f3a-4745-8eff-b22464c3e2b4.jpg",
+      "link": "https://www.instacart.com/products/125866-michelob-ultra-light-beer-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "110+ bought yesterday",
+        "Current price: $21.99",
+        "$2199",
+        "Michelob ULTRA Superior Light Beer",
+        "18 x 12 fl oz",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light Beer Bottles",
+      "brand": "80+ bought yesterday",
+      "price": "$9.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_544b2add-8b02-437e-83c2-4dc9417fdce1.jpg",
+      "link": "https://www.instacart.com/products/16880695-michelob-ultra-light-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "80+ bought yesterday",
+        "Current price: $9.99",
+        "$999",
+        "Michelob ULTRA Superior Light Beer Bottles",
+        "6 x 12 fl oz",
+        "• 3 sizes",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Veuve Clicquot La Grande Dame Rose Wine",
+      "brand": null,
+      "price": "$369.99",
+      "size": "750 ml",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_cc4e1456-cf93-4e05-815d-0d9f0d6b3572.jpg",
+      "link": "https://www.instacart.com/products/87035512-veuve-clicquot-la-grande-dame-rose?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $369.99",
+        "$36999",
+        "Veuve Clicquot La Grande Dame Rose Wine",
+        "750 ml",
+        "Sp",
+        "​onsored",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light Beer",
+      "brand": "110+ bought yesterday",
+      "price": "$21.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2cfb7817-9f3a-4745-8eff-b22464c3e2b4.jpg",
+      "link": "https://www.instacart.com/products/125866-michelob-ultra-light-beer-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "110+ bought yesterday",
+        "Current price: $21.99",
+        "$2199",
+        "Michelob ULTRA Superior Light Beer",
+        "18 x 12 fl oz",
+        "Many in stock",
+        "Sp",
+        "​onsored"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light Beer",
+      "brand": null,
+      "price": "$21.49",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_05fed406-2515-42cd-949f-2f739dfbad94.jpg",
+      "link": "https://www.instacart.com/products/16715161-michelob-ultra-light-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $21.49",
+        "$2149",
+        "Michelob ULTRA Superior Light Beer",
+        "18 x 12 fl oz",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Pure Gold Organic Light Lager",
+      "brand": null,
+      "price": "$28.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b89c01c9-ec1b-4f8b-a4d5-d9bcb2bd805a.jpg",
+      "link": "https://www.instacart.com/products/22118919-michelob-organic-light-lager-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Organic",
+        "Current price: $28.99",
+        "$2899",
+        "Michelob ULTRA Pure Gold Organic Light Lager",
+        "18 x 12 fl oz",
+        "• 3 sizes",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Organic Seltzer Signature Collection Variety Pack",
+      "brand": "Sugar-free",
+      "price": "$23.49",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40c5c000-550b-44ff-aee7-0f1b87c94b88.jpg",
+      "link": "https://www.instacart.com/products/23222572-michelob-ultra-organic-hard-seltzer-variety-pack-slim-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Sugar-free",
+        "Current price: $23.49",
+        "$2349",
+        "Michelob ULTRA Organic Seltzer Signature Collection Variety Pack",
+        "12 x 12 fl oz",
+        "Many in stock",
+        "Sp",
+        "​onsored"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Pure Gold Organic Light Lager",
+      "brand": null,
+      "price": "$28.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b89c01c9-ec1b-4f8b-a4d5-d9bcb2bd805a.jpg",
+      "link": "https://www.instacart.com/products/22118919-michelob-organic-light-lager-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Organic",
+        "Current price: $28.99",
+        "$2899",
+        "Michelob ULTRA Pure Gold Organic Light Lager",
+        "18 x 12 fl oz",
+        "• 3 sizes",
+        "Many in stock",
+        "Sp"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Lime Cactus Light Beer Slim Cans",
+      "brand": null,
+      "price": "$20.49",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8d40c190-9dd9-4891-894f-df6390e6d436.jpg",
+      "link": "https://www.instacart.com/products/17313776-michelob-ultra-infusions-lime-prickly-pear-cactus-light-beer-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Organic",
+        "Current price: $20.49",
+        "$2049",
+        "Michelob ULTRA Lime Cactus Light Beer Slim Cans",
+        "12 x 12 fl oz",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Pure Gold Organic Light Lager Beer Cans",
+      "brand": null,
+      "price": "$18.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b44fed6c-5848-42d1-9345-48d6f9da591c.jpg",
+      "link": "https://www.instacart.com/products/19668356-michelob-ultra-pure-gold-organic-light-lager-beer-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Organic",
+        "Current price: $18.99",
+        "$1899",
+        "Michelob ULTRA Pure Gold Organic Light Lager Beer Cans",
+        "12 x 12 fl oz",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Pure Gold Organic Light Lager Beer Bottles",
+      "brand": null,
+      "price": "$18.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_84e1fb32-d3ad-4395-b8b1-67adfce2d5c3.jpg",
+      "link": "https://www.instacart.com/products/18259707-michelob-ultra-pure-gold-organic-light-lager-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Organic",
+        "Current price: $18.99",
+        "$1899",
+        "Michelob ULTRA Pure Gold Organic Light Lager Beer Bottles",
+        "12 x 12 fl oz",
+        "• 3 sizes",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 25 Fl Oz Can",
+      "brand": null,
+      "price": "$3.49",
+      "size": "25 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_260f8f83-3c54-486e-a672-abfad1d3121c.jpg",
+      "link": "https://www.instacart.com/products/193353-bud-light-beer-can-25-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $3.49",
+        "$349",
+        "Bud Light American Lager Beer 25 Fl Oz Can",
+        "25 fl oz",
+        "Add"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 24 Pack, 12 Fl Oz Bottles",
+      "brand": null,
+      "price": "$22.99",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2f19d8c8-f9a7-4623-8e61-330419e6bfc8.jpg",
+      "link": "https://www.instacart.com/products/16697329-bud-light-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $22.99",
+        "$2299",
+        "Bud Light American Lager Beer 24 Pack, 12 Fl Oz Bottles",
+        "24 x 12 fl oz",
+        "• 2 sizes",
+        "Add"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 18 Pack, 12 Fl Oz Bottles",
+      "brand": null,
+      "price": "$19.49",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_85991e45-b0c0-4225-982d-358b8f80974a.jpg",
+      "link": "https://www.instacart.com/products/95167-bud-light-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $19.49",
+        "$1949",
+        "Bud Light American Lager Beer 18 Pack, 12 Fl Oz Bottles",
+        "18 x 12 fl oz",
+        "• 2 sizes",
+        "Add"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 12 Pack, 12 Fl Oz Bottles",
+      "brand": null,
+      "price": "$13.99",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_70651f82-4e6c-443d-9495-731c52526fc6.jpg",
+      "link": "https://www.instacart.com/products/45063-bud-light-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $13.99",
+        "$1399",
+        "Bud Light American Lager Beer 12 Pack, 12 Fl Oz Bottles",
+        "12 x 12 fl oz",
+        "• 2 sizes",
+        "Add"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 12 Pack, 12 Fl Oz Cans",
+      "brand": null,
+      "price": "$13.99",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a5ba6be8-00b8-4ca3-ae13-61d7d7568f09.jpg",
+      "link": "https://www.instacart.com/products/16547972-bud-light-beer-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $13.99",
+        "$1399",
+        "Bud Light American Lager Beer 12 Pack, 12 Fl Oz Cans",
+        "12 x 12 fl oz",
+        "• 3 sizes",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob Ultra Superior Light Beer",
+      "brand": null,
+      "price": "$18.49",
+      "size": "8 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_1b221855-18c3-4c41-816f-3f04252708b9.jpg",
+      "link": "https://www.instacart.com/products/1366191-michelob-ultra-light-beer-cans-8-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Organic",
+        "Current price: $18.49",
+        "$1849",
+        "Michelob Ultra Superior Light Beer",
+        "24 x 8 fl oz",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Pure Gold Organic Light Lager Beer Bottles",
+      "brand": null,
+      "price": "$12.49",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_64148c2f-a9b6-49d5-85aa-a9e459243d5c.jpg",
+      "link": "https://www.instacart.com/products/18259686-michelob-ultra-pure-gold-organic-light-lager-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Organic",
+        "Current price: $12.49",
+        "$1249",
+        "Michelob ULTRA Pure Gold Organic Light Lager Beer Bottles",
+        "6 x 12 fl oz",
+        "• 3 sizes",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Pure Gold Organic Light Lager Beer Bottles",
+      "brand": null,
+      "price": "$12.49",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_64148c2f-a9b6-49d5-85aa-a9e459243d5c.jpg",
+      "link": "https://www.instacart.com/products/18259686-michelob-ultra-pure-gold-organic-light-lager-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Organic",
+        "Current price: $12.49",
+        "$1249",
+        "Michelob ULTRA Pure Gold Organic Light Lager Beer Bottles",
+        "6 x 12 fl oz",
+        "• 3 sizes",
+        "Sp",
+        "​onsored"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light American Lager Beer 12 Pack, 12 Fl Oz Cans",
+      "brand": null,
+      "price": "$16.49",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ded6edda-b0e8-4b5b-adf1-430505eeb8e6.jpg",
+      "link": "https://www.instacart.com/products/2823860-michelob-ultra-light-beer-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Best seller",
+        "Current price: $16.49",
+        "$1649",
+        "Michelob ULTRA Superior Light American Lager Beer 12 Pack, 12 Fl Oz Cans",
+        "12 x 12 fl oz",
+        "Many in stock",
+        "Sp",
+        "​onsored"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Superior Light American Lager Beer 12 Pack, 12 Fl Oz Bottles",
+      "brand": null,
+      "price": "$14.49",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_103cf4f8-29f3-40ae-ab1b-37131492b324.jpg",
+      "link": "https://www.instacart.com/products/16699115-michelob-ultra-light-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $14.49",
+        "$1449",
+        "Original Price: $15.99",
+        "$15.99",
+        "9% off",
+        "Michelob ULTRA Superior Light American Lager Beer 12 Pack, 12 Fl Oz Bottles",
+        "12 x 12 fl oz",
+        "Many in stock"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 30 Pack, 12 Fl Oz Cans",
+      "brand": null,
+      "price": "$28.49",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b68cc281-e4d4-4e36-82f0-f8aef657feb5.jpg",
+      "link": "https://www.instacart.com/products/3247159-bud-light-beer-can-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $28.49",
+        "$2849",
+        "Bud Light American Lager Beer 30 Pack, 12 Fl Oz Cans",
+        "30 x 12 fl oz",
+        "• 2 sizes",
+        "Many in stock",
+        "Sp",
+        "​onsored"
+      ]
+    },
+    {
+      "name": "Michelob Ultra Light Beer",
+      "brand": null,
+      "price": "$3.49",
+      "size": "24 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8994dfac-2cdd-43b7-9430-f80759186c20.jpg",
+      "link": "https://www.instacart.com/products/50109274-michelob-ultra-light-beer-24-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $3.49",
+        "$349",
+        "Michelob Ultra Light Beer",
+        "24 fl oz",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Organic Seltzer Signature Collection Variety Pack",
+      "brand": "Sugar-free",
+      "price": "$23.49",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40c5c000-550b-44ff-aee7-0f1b87c94b88.jpg",
+      "link": "https://www.instacart.com/products/23222572-michelob-ultra-organic-hard-seltzer-variety-pack-slim-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Sugar-free",
+        "Current price: $23.49",
+        "$2349",
+        "Michelob ULTRA Organic Seltzer Signature Collection Variety Pack",
+        "12 x 12 fl oz",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 12 Pack, 12 Fl Oz Cans",
+      "brand": "100+ bought yesterday",
+      "price": "$15.49",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f056e64-3c72-4c9e-910d-61bfea24593d.jpg",
+      "link": "https://www.instacart.com/products/62254274-michelob-ultra-zero-12-cans?retailerSlug=total-wine-more",
+      "card_text": [
+        "100+ bought yesterday",
+        "Current price: $15.49",
+        "$1549",
+        "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 12 Pack, 12 Fl Oz Cans",
+        "12 x 144 fl oz",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 6 Pack 12 Fl Oz Glass Bottles",
+      "brand": null,
+      "price": "$10.99",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7642f4dd-f434-461d-a4fc-4f39aae99792.jpg",
+      "link": "https://www.instacart.com/products/69419071-michelob-ultra-zero-non-alcoholic-lager-beer-6-pack-12-fl-oz-bottles?retailerSlug=total-wine-more",
+      "card_text": [
+        "Low calorie",
+        "Current price: $10.99",
+        "$1099",
+        "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 6 Pack 12 Fl Oz Glass Bottles",
+        "6 x 12 fl oz",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob Ultra Zero Lime Zero Lime Non-Alcoholic American Lager Beer, 6 Pack, 12 Fl Oz Bottles",
+      "brand": null,
+      "price": "$10.99",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b6de0931-a5f6-4cf9-a2ff-beb40eff1d40.jpg",
+      "link": "https://www.instacart.com/products/91268121-michelob-zero-lime-non-alcoholic-beer-6-ct?retailerSlug=total-wine-more",
+      "card_text": [
+        "Low calorie",
+        "Current price: $10.99",
+        "$1099",
+        "Michelob Ultra Zero Lime Zero Lime Non-Alcoholic American Lager Beer, 6 Pack, 12 Fl Oz Bottles",
+        "6 x 12 fl oz",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob Amber Bock Dark Lager, 12 Pack 12 Fl. Oz. Bottles, 5.2% Abv",
+      "brand": null,
+      "price": "$17.99",
+      "size": "12 Fl. Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e3532479-8167-4d73-8fc1-7326a5ff61dc.jpg",
+      "link": "https://www.instacart.com/products/3185883-michelob-amberbock-dark-lager-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $17.99",
+        "$1799",
+        "Michelob Amber Bock Dark Lager, 12 Pack 12 Fl. Oz. Bottles, 5.2% Abv",
+        "12 x 12 fl oz",
+        "• 3 sizes",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 36 Pack, 12 Fl Oz Cans",
+      "brand": null,
+      "price": "$29.99",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5db2c28a-4b7f-4835-b633-c34afd091c26.jpg",
+      "link": "https://www.instacart.com/products/150752-bud-light-beer-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $29.99",
+        "$2999",
+        "Bud Light American Lager Beer 36 Pack, 12 Fl Oz Cans",
+        "36 x 12 fl oz",
+        "• 3 sizes",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Stella Artois Premium Lager Beer, 24 Pack, 11.2 Fl Oz Glass Bottles, 5% Abv",
+      "brand": null,
+      "price": "$29.49",
+      "size": "11.2 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_49fb7493-89c0-48e6-b715-55ad8f80b413.jpg",
+      "link": "https://www.instacart.com/products/3321993-stella-artois-premium-lager-beer-11-2-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $29.49",
+        "$2949",
+        "Original Price: $33.99",
+        "$33.99",
+        "13% off",
+        "Stella Artois Premium Lager Beer, 24 Pack, 11.2 Fl Oz Glass Bottles, 5% Abv",
+        "24 x 11.2 fl oz",
+        "• 4 sizes"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 24 Pack, 12 Fl Oz Bottles",
+      "brand": null,
+      "price": "$22.99",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2f19d8c8-f9a7-4623-8e61-330419e6bfc8.jpg",
+      "link": "https://www.instacart.com/products/16697329-bud-light-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $22.99",
+        "$2299",
+        "Bud Light American Lager Beer 24 Pack, 12 Fl Oz Bottles",
+        "24 x 12 fl oz",
+        "• 2 sizes",
+        "Many in stock",
+        "Sp",
+        "​onsored"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Pure Gold Organic Light Lager Beer Cans",
+      "brand": null,
+      "price": "$18.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b44fed6c-5848-42d1-9345-48d6f9da591c.jpg",
+      "link": "https://www.instacart.com/products/19668356-michelob-ultra-pure-gold-organic-light-lager-beer-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Organic",
+        "Current price: $18.99",
+        "$1899",
+        "Michelob ULTRA Pure Gold Organic Light Lager Beer Cans",
+        "12 x 12 fl oz",
+        "Many in stock",
+        "Sp",
+        "​onsored"
+      ]
+    },
+    {
+      "name": "Dos Equis Mexican Lager Beer, 12 Pack, 12 fl oz Bottles",
+      "brand": null,
+      "price": "$19.49",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_126d2fa7-bce4-4e8d-bf59-d335d0e52cf5.jpg",
+      "link": "https://www.instacart.com/products/244285-dos-equis-mexican-lager-beer-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $19.49",
+        "$1949",
+        "Dos Equis Mexican Lager Beer, 12 Pack, 12 fl oz Bottles",
+        "12 x 12 fl oz",
+        "Add"
+      ]
+    },
+    {
+      "name": "Dos Equis Mexican Lager Beer, 24 Pack, 12 fl oz Bottles",
+      "brand": null,
+      "price": "$33.49",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6cbed319-02bf-4b24-9b20-081af4c0c86a.jpg",
+      "link": "https://www.instacart.com/products/16484870-dos-equis-mexican-lager-beer-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $33.49",
+        "$3349",
+        "Dos Equis Mexican Lager Beer, 24 Pack, 12 fl oz Bottles",
+        "24 x 12 oz",
+        "• 2 sizes",
+        "Add"
+      ]
+    },
+    {
+      "name": "Dos Equis Mexican Lager Beer, 6 Pack, 12 fl oz Bottles",
+      "brand": null,
+      "price": "$10.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c5a9023a-f14d-4992-a86f-9554da50a9ee.jpg",
+      "link": "https://www.instacart.com/products/16566748-dos-equis-mexican-lager-beer-12-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $10.99",
+        "$1099",
+        "Dos Equis Mexican Lager Beer, 6 Pack, 12 fl oz Bottles",
+        "6 x 12 oz",
+        "• 2 sizes",
+        "Add"
+      ]
+    },
+    {
+      "name": "Dos Equis Ambar Mexican Lager Beer, 12 Pack, 12 fl oz Bottles",
+      "brand": null,
+      "price": "$17.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9498bc87-eefd-47d8-9ddc-575b5f839eed.jpg",
+      "link": "https://www.instacart.com/products/45057-dos-equis-ambar-mexican-lager-beer-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $17.99",
+        "$1799",
+        "Dos Equis Ambar Mexican Lager Beer, 12 Pack, 12 fl oz Bottles",
+        "12 x 12 oz",
+        "Add"
+      ]
+    },
+    {
+      "name": "Dos Equis Mexican Lager Beer, 12 Pack, 12 fl oz Cans",
+      "brand": null,
+      "price": "$17.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_cf18adc0-88a2-46eb-9cfa-3e4a330efa74.jpg",
+      "link": "https://www.instacart.com/products/95255-dos-equis-mexican-lager-beer-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $17.99",
+        "$1799",
+        "Dos Equis Mexican Lager Beer, 12 Pack, 12 fl oz Cans",
+        "12 x 12 oz",
+        "• 2 sizes",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Pure Gold Organic Light Lager Beer Bottles",
+      "brand": null,
+      "price": "$18.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_84e1fb32-d3ad-4395-b8b1-67adfce2d5c3.jpg",
+      "link": "https://www.instacart.com/products/18259707-michelob-ultra-pure-gold-organic-light-lager-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Organic",
+        "Current price: $18.99",
+        "$1899",
+        "Michelob ULTRA Pure Gold Organic Light Lager Beer Bottles",
+        "12 x 12 fl oz",
+        "• 3 sizes",
+        "Many in stock",
+        "Sp"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 36 Pack, 12 Fl Oz Cans",
+      "brand": null,
+      "price": "$29.99",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5db2c28a-4b7f-4835-b633-c34afd091c26.jpg",
+      "link": "https://www.instacart.com/products/150752-bud-light-beer-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $29.99",
+        "$2999",
+        "Bud Light American Lager Beer 36 Pack, 12 Fl Oz Cans",
+        "36 x 12 fl oz",
+        "• 3 sizes",
+        "Many in stock",
+        "Sp",
+        "​onsored"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 12 Pack, 12 Fl Oz Cans",
+      "brand": "100+ bought yesterday",
+      "price": "$15.49",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f056e64-3c72-4c9e-910d-61bfea24593d.jpg",
+      "link": "https://www.instacart.com/products/62254274-michelob-ultra-zero-12-cans?retailerSlug=total-wine-more",
+      "card_text": [
+        "100+ bought yesterday",
+        "Current price: $15.49",
+        "$1549",
+        "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 12 Pack, 12 Fl Oz Cans",
+        "12 x 144 fl oz",
+        "Many in stock",
+        "Sp",
+        "​onsored"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 18 Pack, 12 Fl Oz Cans",
+      "brand": null,
+      "price": "$19.49",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_1621dc44-447d-4818-8c43-a2fdac34214e.jpg",
+      "link": "https://www.instacart.com/products/100312-bud-light-beer-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $19.49",
+        "$1949",
+        "Bud Light American Lager Beer 18 Pack, 12 Fl Oz Cans",
+        "18 x 12 fl oz",
+        "• 2 sizes",
+        "Many in stock",
+        "Sp",
+        "​onsored"
+      ]
+    },
+    {
+      "name": "More Labs Morning Recovery, Pre Alcohol Drink, Orange Mango",
+      "brand": null,
+      "price": "$6.99",
+      "size": "3.4 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b193a1b1-1844-4aff-afff-5075d63794ea.png",
+      "link": "https://www.instacart.com/products/29032697-more-labs-morning-recovery-mango-flavor-beverage-each?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $6.99",
+        "$699",
+        "More Labs Morning Recovery, Pre Alcohol Drink, Orange Mango",
+        "3.4 fl oz",
+        "Add"
+      ]
+    },
+    {
+      "name": "More Labs Morning Recovery, Pre Alcohol Drink, Lemon",
+      "brand": null,
+      "price": "$6.99",
+      "size": "3.4 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4516d978-38eb-46de-af5d-dfc9205a68c5.png",
+      "link": "https://www.instacart.com/products/20137745-more-labs-morning-recovery-natural-lemon-flavor-3-4-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $6.99",
+        "$699",
+        "More Labs Morning Recovery, Pre Alcohol Drink, Lemon",
+        "3.4 fl oz",
+        "Add"
+      ]
+    },
+    {
+      "name": "More Labs Morning Recovery, Pre Alcohol Drink, Sugar Free Lemon",
+      "brand": null,
+      "price": "$6.99",
+      "size": "3.4 oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8873f0f0-5a0f-447d-8776-b3f96aa364f9.png",
+      "link": "https://www.instacart.com/products/20201742-more-labs-morning-recovery-sugar-free-natural-lemon-flavor-3-4-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $6.99",
+        "$699",
+        "More Labs Morning Recovery, Pre Alcohol Drink, Sugar Free Lemon",
+        "3.4 oz",
+        "Add"
+      ]
+    },
+    {
+      "name": "More Labs Morning Recovery, Pre Alcohol Drink, Berry Energy",
+      "brand": null,
+      "price": "$6.99",
+      "size": "3.4 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_22e44d41-af14-4b20-9ef0-370c02e5e5a3.png",
+      "link": "https://www.instacart.com/products/27758114-more-labs-morning-recovery-dietary-supplement-energy-drink-3-4-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $6.99",
+        "$699",
+        "More Labs Morning Recovery, Pre Alcohol Drink, Berry Energy",
+        "3.4 fl oz",
+        "Add"
+      ]
+    },
+    {
+      "name": "Coors Banquet American Lager Beer, 5% ABV, 12-pack, 12-oz. beer bottles",
+      "brand": null,
+      "price": "$14.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_00931d27-7c1a-4df1-814b-aa7fa1108fe5.jpg",
+      "link": "https://www.instacart.com/products/2726618-coors-banquet-lager-beer-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $14.99",
+        "$1499",
+        "Coors Banquet American Lager Beer, 5% ABV, 12-pack, 12-oz. beer bottles",
+        "12 x 12 fl oz",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Rolling Rock Extra Pale Beer Btl",
+      "brand": null,
+      "price": "$9.49",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_3fcecad4-b36a-4bc4-9606-3e306675fefc.jpg",
+      "link": "https://www.instacart.com/products/78209-rolling-rock-extra-pale-beer-btl-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $9.49",
+        "$949",
+        "Rolling Rock Extra Pale Beer Btl",
+        "12 x 12 fl oz",
+        "• 2 sizes",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Natural Ice Beer, 30 Pack 12 Fl. Oz. Cans, 5.9% Abv",
+      "brand": null,
+      "price": "$21.99",
+      "size": "12 Fl. Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b63420c3-a4a7-4cf8-a91f-f6abe980f294.jpg",
+      "link": "https://www.instacart.com/products/45001-natural-ice-beer-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $21.99",
+        "$2199",
+        "Natural Ice Beer, 30 Pack 12 Fl. Oz. Cans, 5.9% Abv",
+        "30 x 12 fl oz",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Hamm's American-Style Lager Beer, 24 Pack, 12 fl oz Cans, 4.7% ABV",
+      "brand": null,
+      "price": "$18.99",
+      "size": "12 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_28127a6e-53d6-4502-8d1b-83135c80a2fd.jpg",
+      "link": "https://www.instacart.com/products/17314051-hamm-s-america-s-classic-premium-lager-beer-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $18.99",
+        "$1899",
+        "Hamm's American-Style Lager Beer, 24 Pack, 12 fl oz Cans, 4.7% ABV",
+        "24 x 12 oz",
+        "Many in stock",
+        "Add"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 6 Pack 12 Fl Oz Glass Bottles",
+      "brand": null,
+      "price": "$10.99",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7642f4dd-f434-461d-a4fc-4f39aae99792.jpg",
+      "link": "https://www.instacart.com/products/69419071-michelob-ultra-zero-non-alcoholic-lager-beer-6-pack-12-fl-oz-bottles?retailerSlug=total-wine-more",
+      "card_text": [
+        "Low calorie",
+        "Current price: $10.99",
+        "$1099",
+        "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 6 Pack 12 Fl Oz Glass Bottles",
+        "6 x 12 fl oz",
+        "Many in stock",
+        "Sp",
+        "​onsored"
+      ]
+    },
+    {
+      "name": "Heineken 0.0 Non-Alcoholic Beer, 12 Pack, 11.2 fl oz Cans",
+      "brand": null,
+      "price": "$20.99",
+      "size": "11.2 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8636b2f9-e90c-410b-8492-f3d96cc4277c.jpg",
+      "link": "https://www.instacart.com/products/21570203-heineken-beer-alcohol-free-12-pack-11-2-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $20.99",
+        "$2099",
+        "Heineken 0.0 Non-Alcoholic Beer, 12 Pack, 11.2 fl oz Cans",
+        "12 x 11.2 fl oz",
+        "• 2 sizes",
+        "Many in stock",
+        "Sp",
+        "​onsored"
+      ]
+    },
+    {
+      "name": "Heineken 0.0 Non-Alcoholic Beer, 12 Pack, 11.2 fl oz Bottles",
+      "brand": null,
+      "price": "$20.99",
+      "size": "11.2 fl oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_10ef9057-4707-41f4-add2-f3fc9ab1967a.jpg",
+      "link": "https://www.instacart.com/products/36067271-heineken-0-0-non-alcoholic-beer-11-2-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $20.99",
+        "$2099",
+        "Heineken 0.0 Non-Alcoholic Beer, 12 Pack, 11.2 fl oz Bottles",
+        "12 x 11.2 fl oz",
+        "• 2 sizes",
+        "Many in stock",
+        "Sp",
+        "​onsored"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 12 Pack, 12 Fl Oz Bottles",
+      "brand": null,
+      "price": "$13.99",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_70651f82-4e6c-443d-9495-731c52526fc6.jpg",
+      "link": "https://www.instacart.com/products/45063-bud-light-beer-bottles-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $13.99",
+        "$1399",
+        "Bud Light American Lager Beer 12 Pack, 12 Fl Oz Bottles",
+        "12 x 12 fl oz",
+        "• 2 sizes",
+        "Many in stock",
+        "Sp",
+        "​onsored"
+      ]
+    },
+    {
+      "name": "Bud Light American Lager Beer 12 Pack, 12 Fl Oz Cans",
+      "brand": null,
+      "price": "$13.99",
+      "size": "12 Fl Oz",
+      "img": "https://www.instacart.com/image-server/257x257/filters:fill(FFFFFF,true):format(jpg)/d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a5ba6be8-00b8-4ca3-ae13-61d7d7568f09.jpg",
+      "link": "https://www.instacart.com/products/16547972-bud-light-beer-cans-12-fl-oz?retailerSlug=total-wine-more",
+      "card_text": [
+        "Current price: $13.99",
+        "$1399",
+        "Bud Light American Lager Beer 12 Pack, 12 Fl Oz Cans",
+        "12 x 12 fl oz",
+        "• 3 sizes",
+        "Many in stock",
+        "Add"
+      ]
+    }
   ],
-  "error": "TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/total-wine-more/s?k=michelob%20ultra\", waiting until \"domcontentloaded\"\n",
+  "raw_text_chars": 8697,
+  "steps": [
+    "08:23:30 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "08:23:31 connected to Bright Data Scraping Browser",
+    "08:23:36 goto https://www.instacart.com/store/total-wine-more/s?k=michelob ultra",
+    "08:23:44 captcha check passed",
+    "08:23:55 dismissed \"Continue\"",
+    "08:23:56 js_houses 0 store API zip 53186 shop 100691 location 1689 retailer total-wine-more",
+    "08:23:57 store_set: null",
+    "08:23:57 attempt 2: store not pinned, fresh page",
+    "08:24:02 goto https://www.instacart.com/store/total-wine-more/s?k=michelob ultra",
+    "08:24:10 captcha check passed",
+    "08:24:21 dismissed \"Continue\"",
+    "08:24:25 js_houses 0 store API zip 53186 shop 100691 location 1689 retailer total-wine-more",
+    "08:24:26 store_set: null",
+    "08:24:26 extracted 59 houses; raw text 8697 chars"
+  ],
+  "error": null,
   "js_houses": [],
   "js_store": "API zip 53186 shop 100691 location 1689 retailer total-wine-more",
-  "js_debug": "DefaultShop 200 1675 | ShopCollectionScoped 200 1943 | collection shops 1 | matched total-wine-more | SearchResultsPlacements 200 2215 | shop 100691 loc 1689 zone 1827 ids 0 | items0 {\"data\":{\"searchResultsPlacements\":{\"searchId\":\"45a16d41-2d62-4728-b2e8-1705dc0d08ff\",\"quSignal\":{\"id\":\"fa684826\",\"productCategoryIds\":[\"32\"],\"__typename\":\"SearchQuSignal\"},\"viewSection\":{\"id\":\"results_placements_response_backed:eb792cd9:results_placements:f60e3d17\",\"disableFacetsVariant\":\"true\",\"__typename\":\"ResultsPlacementsResponseBackedResultsPlacementsSection\"},\"placements\":[{\"hidden\":false,\"groupId\":null,\"addFooterDivider\":false,\"content\":{\"viewSection\":{\"actionVariant\":\"navigateToStorefront\",\"actionLabelString\":\"Back to storefront\",\"bodyString\":\"But if your beverage needs are flexible, "
+  "js_debug": "DefaultShop 200 1675 | ShopCollectionScoped 200 1943 | collection shops 1 | matched total-wine-more | SearchResultsPlacements 200 2215 | shop 100691 loc 1689 zone 439 ids 0 | items0 {\"data\":{\"searchResultsPlacements\":{\"searchId\":\"ad7b0e3a-736a-4428-a8b1-a783be8b777b\",\"quSignal\":{\"id\":\"9d40e1e3\",\"productCategoryIds\":[\"32\"],\"__typename\":\"SearchQuSignal\"},\"viewSection\":{\"id\":\"results_placements_response_backed:378cdae0:results_placements:88284dd6\",\"disableFacetsVariant\":\"true\",\"__typename\":\"ResultsPlacementsResponseBackedResultsPlacementsSection\"},\"placements\":[{\"hidden\":false,\"groupId\":null,\"addFooterDivider\":false,\"content\":{\"viewSection\":{\"actionVariant\":\"navigateToStorefront\",\"actionLabelString\":\"Back to storefront\",\"bodyString\":\"But if your beverage needs are flexible, ",
+  "houses_text": 3
 }
