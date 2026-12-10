@@ -1,0 +1,53 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-fort-worth",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-09T23:48:16.181Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "76107",
+ "store_set": "KROGER Kroger Fresh Fare - TCU Store (03500520) 3120 S University Dr Fort Worth 76109",
+ "houses": [
+  {
+   "name": "Garage Beer®-B-Q Classic BBQ Sauce",
+   "brand": "Garage Beer-B-Q",
+   "upc": "0081915301197",
+   "product_id": "0081915301197",
+   "size": "15 oz",
+   "price": "$5.99",
+   "regular_price": 5.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Baking Goods"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081915301197",
+   "link": "https://www.kroger.com/p/garage-beer-b-q-classic-bbq-sauce/0081915301197?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer®-B-Q Amped Up BBQ Sauce",
+   "brand": "Garage Beer-B-Q",
+   "upc": "0081915301198",
+   "product_id": "0081915301198",
+   "size": "15 oz",
+   "price": "$5.99",
+   "regular_price": 5.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "HIGH",
+   "categories": [
+    "Baking Goods"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081915301198",
+   "link": "https://www.kroger.com/p/garage-beer-b-q-amped-up-bbq-sauce/0081915301198?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "23:48:16 locations near 76107: 50 chains=KROGER",
+  "23:48:16 store KROGER Kroger Fresh Fare - TCU Store (03500520) 3120 S University Dr Fort Worth 76109",
+  "23:48:17 products start=0: 2",
+  "23:48:17 extracted 2 houses"
+ ],
+ "error": null
+}
