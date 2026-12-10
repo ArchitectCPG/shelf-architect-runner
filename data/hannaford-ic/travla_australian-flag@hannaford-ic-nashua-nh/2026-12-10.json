@@ -1,0 +1,24 @@
+{
+  "block_id": "travla/australian-flag@hannaford-ic-nashua-nh",
+  "retailer": "hannaford-ic",
+  "zip": "beer",
+  "neighborhood": "australian-flag",
+  "pulled_at": "2026-12-10T15:44:08.134Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "03060",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/hannaford/s?k=fosters%20beer",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "15:44:08 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "15:44:08 connected to Bright Data Scraping Browser",
+    "15:44:15 rate limited, retry 1",
+    "15:46:23 step failed (TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to ), will retry recipe",
+    "15:46:24 store_set: null",
+    "15:46:24 attempt 2: store not pinned, fresh page",
+    "15:48:24 ERROR TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/hannaford/s?k=fosters%20beer\", waiting until \"domcontentloaded\"\n"
+  ],
+  "error": "TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/hannaford/s?k=fosters%20beer\", waiting until \"domcontentloaded\"\n"
+}

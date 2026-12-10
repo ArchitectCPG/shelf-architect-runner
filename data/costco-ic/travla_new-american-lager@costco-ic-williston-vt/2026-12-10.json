@@ -1,0 +1,140 @@
+{
+  "block_id": "travla/new-american-lager@costco-ic-williston-vt",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T17:02:45.737Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "05495",
+  "store_set": "API zip 05495 shop 27400 location 19925 retailer costco",
+  "url_final": "https://www.instacart.com/store/costco/s?k=garage%20beer",
+  "houses": [
+    {
+      "name": "Kirkland Signature Beef Dinner Franks, 4.3 oz, 15-count",
+      "size": "4.3 oz",
+      "brand": "kirkland signature",
+      "price": "$24.87",
+      "item_id": "items_19925-111016462",
+      "product_id": "111016462",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a7475a74-f6b9-4831-b703-87788d652079.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "15count",
+        "15 x 4.3 oz",
+        "$0.39/oz"
+      ]
+    },
+    {
+      "name": "Viper 50\" Snow Sled with Handles",
+      "size": "each",
+      "brand": null,
+      "price": "$24.87",
+      "item_id": "items_19925-28661113",
+      "product_id": "28661113",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7b5a720c-bda5-42c3-ae53-d0222e7fcb00.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Hot Dogs, 12 Links, 1.5 lbs, 3-count",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$24.87",
+      "item_id": "items_19925-58270",
+      "product_id": "58270",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1330f4c-f57f-4dfc-840a-b3632b1945e2.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "3 ct"
+      ]
+    },
+    {
+      "name": "Kirkland Signature St Louis Pork Spare Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$32.43 /pkg (est.)",
+      "item_id": "items_19925-20209779",
+      "product_id": "20209779",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b3553fe2-61db-4787-a377-ce18ce5c6e8c.jpg",
+      "availability": "inStock",
+      "hints": []
+    }
+  ],
+  "raw_text_chars": 3841,
+  "steps": [
+    "17:02:45 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "17:02:46 connected to Bright Data Scraping Browser",
+    "17:02:51 rate limited, retry 1",
+    "17:03:08 goto https://www.instacart.com/store/costco/s?k=garage beer",
+    "17:03:16 captcha check passed",
+    "17:03:27 dismissed \"Continue\"",
+    "17:03:30 js_houses 4 store API zip 05495 shop 27400 location 19925 retailer costco",
+    "17:03:31 store_set: null",
+    "17:03:31 attempt 2: store not pinned, fresh page",
+    "17:03:35 goto https://www.instacart.com/store/costco/s?k=garage beer",
+    "17:03:46 captcha check passed",
+    "17:03:58 dismissed \"Continue\"",
+    "17:04:01 js_houses 4 store API zip 05495 shop 27400 location 19925 retailer costco",
+    "17:04:02 store_set: null",
+    "17:04:02 js_houses override: 4",
+    "17:04:02 extracted 4 houses; raw text 3841 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Kirkland Signature Beef Dinner Franks, 4.3 oz, 15-count",
+      "size": "4.3 oz",
+      "brand": "kirkland signature",
+      "price": "$24.87",
+      "item_id": "items_19925-111016462",
+      "product_id": "111016462",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a7475a74-f6b9-4831-b703-87788d652079.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "15count",
+        "15 x 4.3 oz",
+        "$0.39/oz"
+      ]
+    },
+    {
+      "name": "Viper 50\" Snow Sled with Handles",
+      "size": "each",
+      "brand": null,
+      "price": "$24.87",
+      "item_id": "items_19925-28661113",
+      "product_id": "28661113",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7b5a720c-bda5-42c3-ae53-d0222e7fcb00.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Hot Dogs, 12 Links, 1.5 lbs, 3-count",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$24.87",
+      "item_id": "items_19925-58270",
+      "product_id": "58270",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1330f4c-f57f-4dfc-840a-b3632b1945e2.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "3 ct"
+      ]
+    },
+    {
+      "name": "Kirkland Signature St Louis Pork Spare Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$32.43 /pkg (est.)",
+      "item_id": "items_19925-20209779",
+      "product_id": "20209779",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b3553fe2-61db-4787-a377-ce18ce5c6e8c.jpg",
+      "availability": "inStock",
+      "hints": []
+    }
+  ],
+  "js_store": "API zip 05495 shop 27400 location 19925 retailer costco",
+  "js_debug": "DefaultShop 200 1641 | matched costco | SearchResultsPlacements 200 45659 | shop 27400 loc 19925 zone 116 ids 4 | Items 200 35822",
+  "houses_text": 0,
+  "houses_page": 21
+}

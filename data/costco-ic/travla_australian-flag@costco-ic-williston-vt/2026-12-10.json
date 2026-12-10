@@ -1,0 +1,29 @@
+{
+  "block_id": "travla/australian-flag@costco-ic-williston-vt",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "australian-flag",
+  "pulled_at": "2026-12-10T16:59:33.972Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "05495",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/costco/s?k=fosters%20beer",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "16:59:33 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:59:34 connected to Bright Data Scraping Browser",
+    "16:59:39 goto https://www.instacart.com/store/costco/s?k=fosters beer",
+    "17:00:02 captcha check passed",
+    "17:00:14 dismissed \"Continue\"",
+    "17:00:16 js_houses 0 store API zip 05495 shop 27400 location 19925 retailer costco",
+    "17:00:17 store_set: null",
+    "17:00:17 attempt 2: store not pinned, fresh page",
+    "17:02:18 ERROR TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/costco/s?k=fosters%20beer\", waiting until \"domcontentloaded\"\n"
+  ],
+  "error": "TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/costco/s?k=fosters%20beer\", waiting until \"domcontentloaded\"\n",
+  "js_houses": [],
+  "js_store": "API zip 05495 shop 27400 location 19925 retailer costco",
+  "js_debug": "DefaultShop 200 1641 | matched costco | SearchResultsPlacements 200 2220 | shop 27400 loc 19925 zone 274 ids 0 | items0 {\"data\":{\"searchResultsPlacements\":{\"searchId\":\"a1efb644-d8d3-4c96-b4b2-7bbf2149be7f\",\"quSignal\":{\"id\":\"2c1234e8\",\"productCategoryIds\":[\"29\",\"16\"],\"__typename\":\"SearchQuSignal\"},\"viewSection\":{\"id\":\"results_placements_response_backed:61b6c430:results_placements:5fb27e1b\",\"disableFacetsVariant\":\"true\",\"__typename\":\"ResultsPlacementsResponseBackedResultsPlacementsSection\"},\"placements\":[{\"hidden\":false,\"groupId\":null,\"addFooterDivider\":false,\"content\":{\"viewSection\":{\"actionVariant\":\"navigateToStorefront\",\"actionLabelString\":\"Back to storefront\",\"bodyString\":\"But if your beverage needs are flexi"
+}
