@@ -1,0 +1,195 @@
+{
+  "block_id": "travla/australian-flag@costco-ic-shrewsbury-ma",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "australian-flag",
+  "pulled_at": "2026-12-10T17:19:55.114Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "01545",
+  "store_set": "API zip 01545 shop 78674 location 226 retailer costco",
+  "url_final": "https://www.instacart.com/store/costco/s?k=fosters%20beer",
+  "houses": [
+    {
+      "name": "Fever Tree Ginger Beer, 9.3 fl oz, 12 count",
+      "size": "9.3 fl oz",
+      "brand": "fever-tree",
+      "price": "$14.42",
+      "item_id": "items_226-18164112",
+      "product_id": "18164112",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5c938937-76b4-4b9d-bbad-499614e9930f.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 count",
+        "12 x 9.3 fl oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Crispy Wings with Classic Buffalo Sauce, 64 oz",
+      "size": "64 oz",
+      "brand": "kirkland signature",
+      "price": "$18.65",
+      "item_id": "items_226-100343782",
+      "product_id": "100343782",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e063d678-9b3d-4305-be4a-ec5308b0cadb.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.29/oz"
+      ]
+    },
+    {
+      "name": "Foster Farms Take Out Crispy Chicken Wings, Sweet Chipotle BBQ, 4 lbs",
+      "size": "each",
+      "brand": "foster farms",
+      "price": "$21.14",
+      "item_id": "items_226-20240735",
+      "product_id": "20240735",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6f9d6973-8758-46fb-b016-a3a47a967c7b.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Dinner Franks, 4.3 oz, 15-count",
+      "size": "4.3 oz",
+      "brand": "kirkland signature",
+      "price": "$24.87",
+      "item_id": "items_226-111016462",
+      "product_id": "111016462",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a7475a74-f6b9-4831-b703-87788d652079.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "15count",
+        "15 x 4.3 oz",
+        "$0.39/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Extra Crispy French Fries, 5 lbs",
+      "size": "80 oz",
+      "brand": "kirkland signature",
+      "price": "$8.70",
+      "item_id": "items_226-64414849",
+      "product_id": "64414849",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_af985c42-bf34-4c07-8b77-a966139f76f3.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.11/oz"
+      ]
+    },
+    {
+      "name": "Kerrygold Dubliner Imported Irish Cheese",
+      "size": "each",
+      "brand": "kerrygold",
+      "price": "$16.31 /pkg (est.)",
+      "item_id": "items_226-565069",
+      "product_id": "565069",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4301f9ce-66de-417e-a9c7-a88757c43634.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    }
+  ],
+  "raw_text_chars": 1253,
+  "steps": [
+    "17:19:55 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "17:19:56 connected to Bright Data Scraping Browser",
+    "17:20:20 goto https://www.instacart.com/store/costco/s?k=fosters beer",
+    "17:20:28 captcha check passed",
+    "17:20:40 dismissed \"Continue\"",
+    "17:20:42 js_houses 6 store API zip 01545 shop 78674 location 226 retailer costco",
+    "17:20:43 store_set: null",
+    "17:20:43 attempt 2: store not pinned, fresh page",
+    "17:20:48 goto https://www.instacart.com/store/costco/s?k=fosters beer",
+    "17:20:56 captcha check passed",
+    "17:21:07 dismissed \"Continue\"",
+    "17:21:09 js_houses 6 store API zip 01545 shop 78674 location 226 retailer costco",
+    "17:21:11 store_set: null",
+    "17:21:11 few houses, reloading once",
+    "17:21:28 js_houses override: 6",
+    "17:21:28 extracted 6 houses; raw text 1253 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Fever Tree Ginger Beer, 9.3 fl oz, 12 count",
+      "size": "9.3 fl oz",
+      "brand": "fever-tree",
+      "price": "$14.42",
+      "item_id": "items_226-18164112",
+      "product_id": "18164112",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5c938937-76b4-4b9d-bbad-499614e9930f.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 count",
+        "12 x 9.3 fl oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Crispy Wings with Classic Buffalo Sauce, 64 oz",
+      "size": "64 oz",
+      "brand": "kirkland signature",
+      "price": "$18.65",
+      "item_id": "items_226-100343782",
+      "product_id": "100343782",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e063d678-9b3d-4305-be4a-ec5308b0cadb.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.29/oz"
+      ]
+    },
+    {
+      "name": "Foster Farms Take Out Crispy Chicken Wings, Sweet Chipotle BBQ, 4 lbs",
+      "size": "each",
+      "brand": "foster farms",
+      "price": "$21.14",
+      "item_id": "items_226-20240735",
+      "product_id": "20240735",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6f9d6973-8758-46fb-b016-a3a47a967c7b.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Dinner Franks, 4.3 oz, 15-count",
+      "size": "4.3 oz",
+      "brand": "kirkland signature",
+      "price": "$24.87",
+      "item_id": "items_226-111016462",
+      "product_id": "111016462",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a7475a74-f6b9-4831-b703-87788d652079.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "15count",
+        "15 x 4.3 oz",
+        "$0.39/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Extra Crispy French Fries, 5 lbs",
+      "size": "80 oz",
+      "brand": "kirkland signature",
+      "price": "$8.70",
+      "item_id": "items_226-64414849",
+      "product_id": "64414849",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_af985c42-bf34-4c07-8b77-a966139f76f3.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.11/oz"
+      ]
+    },
+    {
+      "name": "Kerrygold Dubliner Imported Irish Cheese",
+      "size": "each",
+      "brand": "kerrygold",
+      "price": "$16.31 /pkg (est.)",
+      "item_id": "items_226-565069",
+      "product_id": "565069",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4301f9ce-66de-417e-a9c7-a88757c43634.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    }
+  ],
+  "js_store": "API zip 01545 shop 78674 location 226 retailer costco",
+  "js_debug": "DefaultShop 200 1637 | matched costco | SearchResultsPlacements 200 69853 | shop 78674 loc 226 zone 2592 ids 6 | Items 200 57133",
+  "reloaded": true,
+  "houses_text": 0,
+  "houses_page": 0
+}

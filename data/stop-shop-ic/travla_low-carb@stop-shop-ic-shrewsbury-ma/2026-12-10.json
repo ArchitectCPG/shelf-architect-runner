@@ -1,0 +1,997 @@
+{
+  "block_id": "travla/low-carb@stop-shop-ic-shrewsbury-ma",
+  "retailer": "stop-shop-ic",
+  "zip": "beer",
+  "neighborhood": "low-carb",
+  "pulled_at": "2026-12-10T16:49:13.174Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "01545",
+  "store_set": "API zip 01545 shop 243152 location 14434 retailer stop-shop",
+  "url_final": "https://www.instacart.com/store/stop-shop/s?k=michelob%20ultra",
+  "houses": [
+    {
+      "name": "Heineken 0.0 Non-Alcoholic Beer, 12 Pack, 11.2 fl oz Cans",
+      "size": "11.2 fl oz",
+      "brand": "heineken",
+      "price": "$22.99",
+      "item_id": "items_14434-21570203",
+      "product_id": "21570203",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8636b2f9-e90c-410b-8492-f3d96cc4277c.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack, 11.2 fl oz Cans",
+        "12 x 11.2 fl oz ",
+        "12 x 11.2 fl oz",
+        "$0.17/fl oz"
+      ]
+    },
+    {
+      "name": "Heineken 0.0 Non-Alcoholic Beer",
+      "size": "67.2 fl oz",
+      "brand": "heineken",
+      "price": "$13.99",
+      "item_id": "items_14434-19506915",
+      "product_id": "19506915",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_fde6a86e-b2d5-465a-ac3d-e4ecc6b5cce7.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 11.2 oz",
+        "6 x 67.2 fl oz",
+        "$0.21/fl oz"
+      ]
+    },
+    {
+      "name": "Samuel Adams Just the Haze Non-Alcoholic IPA Beer",
+      "size": "72 fl oz",
+      "brand": "samuel adams",
+      "price": "$13.99",
+      "item_id": "items_14434-23812118",
+      "product_id": "23812118",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_fcfc5cc6-6d72-4b53-9ea2-8e07382b88b0.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Polar Sparkling Werewolf Howls Mini Seltzer Water",
+      "size": "7.5 fl oz",
+      "brand": "polar",
+      "price": "$5.89",
+      "item_id": "items_14434-68960039",
+      "product_id": "68960039",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_19b8995d-d9d9-41e0-ad71-d42d39bb8991.png",
+      "availability": "inStock",
+      "hints": [
+        "10 x 7.5 fl oz"
+      ]
+    },
+    {
+      "name": "Mr & Mrs T Bloody Mary Original Bloody Mary Mix",
+      "size": "1.75 L",
+      "brand": "mr & mrs t bloody mary",
+      "price": "$11.99",
+      "item_id": "items_14434-45600",
+      "product_id": "45600",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_173aab26-154a-4fb2-971a-25dd7ef3a271.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Mr & Mrs T Lavender Lemon Drop Mix",
+      "size": "1 L",
+      "brand": "mr & mrs t",
+      "price": "$6.99",
+      "item_id": "items_14434-55407308",
+      "product_id": "55407308",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f61f206e-a126-49dc-9b03-5088f4732d9f.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Polar Sparkling Mermaid Songs Mini Seltzer Water",
+      "size": "7.5 fl oz",
+      "brand": "polar",
+      "price": "$5.89",
+      "item_id": "items_14434-68980793",
+      "product_id": "68980793",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_51f1ea81-c473-4cf2-b674-8a2759b55166.png",
+      "availability": "inStock",
+      "hints": [
+        "10 x 7.5 fl oz"
+      ]
+    },
+    {
+      "name": "Polar Yeti Mischief Sparkling Seltzer Water",
+      "size": "7.5 fl oz",
+      "brand": "polar",
+      "price": "$5.89",
+      "item_id": "items_14434-68963542",
+      "product_id": "68963542",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5a8e1ec4-abe9-431f-a402-899212433188.png",
+      "availability": "inStock",
+      "hints": [
+        "10 x 7.5 fl oz"
+      ]
+    },
+    {
+      "name": "Pilgrim's Pride Brand Chicken Wing Sections With Bbq Seasoned Rub Colored And Seasoned With Paprika And Annatto Smoke Flavor Added",
+      "size": "1.2 lb",
+      "brand": "pilgrim's pride brand",
+      "price": "$11.99",
+      "item_id": "items_14434-79579234",
+      "product_id": "79579234",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7bea7dc0-9231-436e-9f9e-7c8646f2891f.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.62/oz"
+      ]
+    },
+    {
+      "name": "Polar Premium Lime Seltzer",
+      "size": "7.5 fl oz",
+      "brand": "polar",
+      "price": "$5.89",
+      "item_id": "items_14434-68950430",
+      "product_id": "68950430",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_13eef285-9f0e-4d63-b4a5-74a2dce9cecb.png",
+      "availability": "inStock",
+      "hints": [
+        "10 x 7.5 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Run Wild Non-Alcoholic IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_14434-19052357",
+      "product_id": "19052357",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40ef7168-a6c7-45a3-88b5-cef6ecb2343e.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 72 fl oz"
+      ]
+    },
+    {
+      "name": "Mr & Mrs T Bloody Mary Bold & Spicy Bloody Mary Mix",
+      "size": "10.5 fl oz",
+      "brand": "mr & mrs t bloody mary",
+      "price": "$11.99",
+      "item_id": "items_14434-78250",
+      "product_id": "78250",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_81f7fe75-6a65-4b9f-945a-3153d3964f15.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Mr & Mrs T Bloody Mary Original Bloody Mary Mix",
+      "size": "1 L",
+      "brand": "mr & mrs t bloody mary",
+      "price": "$7.99",
+      "item_id": "items_14434-45599",
+      "product_id": "45599",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_26c95b94-3e9a-4759-93d6-f89967b6741c.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Mr & Mrs T Bloody Mary Bold & Spicy Bloody Mary Mix",
+      "size": "33.8 fl oz",
+      "brand": "mr & mrs t bloody mary",
+      "price": "$7.99",
+      "item_id": "items_14434-74314",
+      "product_id": "74314",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d57edd91-7813-4426-af5e-776a296a5e67.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Athletic Brewing Co. Beer, Golden, Upside Dawn, 6 Pack",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_14434-19050582",
+      "product_id": "19050582",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f50466d0-793c-4f6e-82c2-b46869bb2a83.png",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack",
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Store Brand White American Reduced Fat Cheese",
+      "size": "10.66 oz",
+      "brand": "store brand",
+      "price": "$2.99",
+      "item_id": "items_14434-16967381",
+      "product_id": "16967381",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_3672ff99-83cc-4868-b29b-6cd48a5dd7aa.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.28/oz"
+      ]
+    },
+    {
+      "name": "GE Light Bulbs, LED, Soft White, 9 Watt",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$19.99",
+      "item_id": "items_14434-27902650",
+      "product_id": "27902650",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_aef96d0b-36ac-4314-a547-aed688e7be9c.png",
+      "availability": "inStock",
+      "hints": [
+        "2 ct"
+      ]
+    },
+    {
+      "name": "Smart Living 8 Watts Soft White LED Light Bulbs",
+      "size": "4 each",
+      "brand": "smart living",
+      "price": "$9.99",
+      "item_id": "items_14434-21819979",
+      "product_id": "21819979",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_14623fcc-d5dd-4745-8e67-755b1cf978a0.png",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulb, LED, Decorative, Soft White, Clear Finish, 5 Watts",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$16.99",
+      "item_id": "items_14434-24107587",
+      "product_id": "24107587",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e2c7a0ef-054d-44a3-bffa-6cd6fbe37554.png",
+      "availability": "inStock",
+      "hints": [
+        "2 ct"
+      ]
+    },
+    {
+      "name": "GE Cool Bluish White Light LED 10.5 Watts A19 Daylight Bulbs",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$8.99",
+      "item_id": "items_14434-62092291",
+      "product_id": "62092291",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b707c2eb-ad66-4047-a462-69722157b464.png",
+      "availability": "inStock",
+      "hints": [
+        "2 ct"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Free Wave Hazy IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_14434-24048459",
+      "product_id": "24048459",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_254cc6a8-e1f6-4ed0-a7ac-fe44bab21987.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "GE Light Bulb, LED, Soft White, 4 Watts, Classic Shape, 2 Pack",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$14.99",
+      "item_id": "items_14434-27747446",
+      "product_id": "27747446",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1a1fc76-7d41-4a00-9228-033e3d1706be.png",
+      "availability": "inStock",
+      "hints": [
+        "2 Pack",
+        "2 ct"
+      ]
+    },
+    {
+      "name": "GE Light Bulb, LED A19, 3-Way, HD Light, Soft White, 5/11/16 Watts",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$19.99",
+      "item_id": "items_14434-18673862",
+      "product_id": "18673862",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4774bd2f-3b6e-4f6f-bc1d-60a0c0e41df7.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulbs, LED, Soft White, 4 Watts, Classic Shape, 2 Pack",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$14.99",
+      "item_id": "items_14434-27757216",
+      "product_id": "27757216",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b515c249-dd42-47b6-8e14-02dda84cc197.png",
+      "availability": "lowStock",
+      "hints": [
+        "2 Pack",
+        "2 ct"
+      ]
+    },
+    {
+      "name": "GE Light Bulbs, LED A19, HD Light, 13.5 Watts",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$19.99",
+      "item_id": "items_14434-27927584",
+      "product_id": "27927584",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_88e67486-1c82-4792-8f77-14149773d1e8.png",
+      "availability": "inStock",
+      "hints": [
+        "2 ct"
+      ]
+    },
+    {
+      "name": "GE Light Bulb, LED, Soft White, 12 Watts",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$18.99",
+      "item_id": "items_14434-19296115",
+      "product_id": "19296115",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a0a315ca-a029-48f8-9003-d08e4e77572a.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulb, LED A21, Soft White, 22 Watts",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$15.99",
+      "item_id": "items_14434-25178218",
+      "product_id": "25178218",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5c05b802-4ce5-4a43-af8c-be9185e35ee5.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulbs, LED, HD+ Light, 13.5 Watts",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$19.99",
+      "item_id": "items_14434-19074653",
+      "product_id": "19074653",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a081b1e5-4df5-413c-901a-af62399048b2.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulb, LED, Soft White, 60 Watts",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$19.99",
+      "item_id": "items_14434-25202183",
+      "product_id": "25202183",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6d20733e-326d-4b15-9228-73641d6d3039.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Master of Mixes Handcrafted Sweet 'n Sour Cocktail Mixer",
+      "size": "33.8 fl oz",
+      "brand": "master of mixes",
+      "price": "$5.59",
+      "item_id": "items_14434-186716",
+      "product_id": "186716",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_cfcb6b0a-a9d9-4a55-82d2-c1022b3241a6.png",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulb, LED A19, HD Light, Daylight, 3-Way, 5/11/16 Watts",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$19.99",
+      "item_id": "items_14434-18673827",
+      "product_id": "18673827",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e0ddf7c5-21c4-4b1a-ac7e-15f6b1387c37.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulb, LED, Decorative, Soft White, Clear Finish, 5 Watts",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$16.99",
+      "item_id": "items_14434-23756046",
+      "product_id": "23756046",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e9e24a9d-532f-4bf8-8cc4-e467c62b240f.png",
+      "availability": "inStock",
+      "hints": [
+        "2 ct"
+      ]
+    },
+    {
+      "name": "GE Light Bulb, LED A21, Daylight, 22 Watts",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$15.99",
+      "item_id": "items_14434-25217208",
+      "product_id": "25217208",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_930a24b9-606b-4b2c-ab35-041f485d234b.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "GE 10 Watt R30 LED Light Bulb",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$9.99",
+      "item_id": "items_14434-19007429",
+      "product_id": "19007429",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d5a9c84b-6f5a-4678-b8d2-a34e527c4362.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulbs, LED, Soft White, Classic Shape, 5.5 Watts, 2 Pack",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$11.99",
+      "item_id": "items_14434-27839701",
+      "product_id": "27839701",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8cd1e3cc-578d-4d52-937d-e416533b436c.png",
+      "availability": "inStock",
+      "hints": [
+        "2 Pack",
+        "2 ct"
+      ]
+    },
+    {
+      "name": "GE Light Bulbs, LED, Clear, 0.5 Watts",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$8.99",
+      "item_id": "items_14434-25221785",
+      "product_id": "25221785",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_723f68eb-9b75-4f73-9847-f2b9185a74bb.png",
+      "availability": "inStock",
+      "hints": [
+        "2 ct"
+      ]
+    },
+    {
+      "name": "GE Light Bulbs, LED, Classic Shape, Soft White, 5.5 Watts, 2 Pack",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$11.99",
+      "item_id": "items_14434-27799169",
+      "product_id": "27799169",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0ec32166-00e3-4b19-80e6-83751581eed1.png",
+      "availability": "inStock",
+      "hints": [
+        "2 Pack",
+        "2 ct"
+      ]
+    },
+    {
+      "name": "Smart Living 5 Watts Soft White LED Light Bulbs",
+      "size": "4 each",
+      "brand": "smart living",
+      "price": "$9.99",
+      "item_id": "items_14434-21819975",
+      "product_id": "21819975",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_596951e4-4340-4002-8240-2cd0540db427.png",
+      "availability": "highlyInStock",
+      "hints": []
+    }
+  ],
+  "raw_text_chars": 1221,
+  "steps": [
+    "16:49:13 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:49:13 connected to Bright Data Scraping Browser",
+    "16:49:32 goto https://www.instacart.com/store/stop-shop/s?k=michelob ultra",
+    "16:49:40 captcha check passed",
+    "16:49:53 dismissed \"Continue\"",
+    "16:49:57 js_houses 38 store API zip 01545 shop 243152 location 14434 retailer stop-shop",
+    "16:49:59 store_set: null",
+    "16:49:59 attempt 2: store not pinned, fresh page",
+    "16:50:11 goto https://www.instacart.com/store/stop-shop/s?k=michelob ultra",
+    "16:50:19 captcha check passed",
+    "16:50:31 dismissed \"Continue\"",
+    "16:50:36 js_houses 38 store API zip 01545 shop 243152 location 14434 retailer stop-shop",
+    "16:50:37 store_set: null",
+    "16:50:37 few houses, reloading once",
+    "16:50:54 js_houses override: 38",
+    "16:50:55 extracted 38 houses; raw text 1221 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Heineken 0.0 Non-Alcoholic Beer, 12 Pack, 11.2 fl oz Cans",
+      "size": "11.2 fl oz",
+      "brand": "heineken",
+      "price": "$22.99",
+      "item_id": "items_14434-21570203",
+      "product_id": "21570203",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8636b2f9-e90c-410b-8492-f3d96cc4277c.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack, 11.2 fl oz Cans",
+        "12 x 11.2 fl oz ",
+        "12 x 11.2 fl oz",
+        "$0.17/fl oz"
+      ]
+    },
+    {
+      "name": "Heineken 0.0 Non-Alcoholic Beer",
+      "size": "67.2 fl oz",
+      "brand": "heineken",
+      "price": "$13.99",
+      "item_id": "items_14434-19506915",
+      "product_id": "19506915",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_fde6a86e-b2d5-465a-ac3d-e4ecc6b5cce7.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 11.2 oz",
+        "6 x 67.2 fl oz",
+        "$0.21/fl oz"
+      ]
+    },
+    {
+      "name": "Samuel Adams Just the Haze Non-Alcoholic IPA Beer",
+      "size": "72 fl oz",
+      "brand": "samuel adams",
+      "price": "$13.99",
+      "item_id": "items_14434-23812118",
+      "product_id": "23812118",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_fcfc5cc6-6d72-4b53-9ea2-8e07382b88b0.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Polar Sparkling Werewolf Howls Mini Seltzer Water",
+      "size": "7.5 fl oz",
+      "brand": "polar",
+      "price": "$5.89",
+      "item_id": "items_14434-68960039",
+      "product_id": "68960039",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_19b8995d-d9d9-41e0-ad71-d42d39bb8991.png",
+      "availability": "inStock",
+      "hints": [
+        "10 x 7.5 fl oz"
+      ]
+    },
+    {
+      "name": "Mr & Mrs T Bloody Mary Original Bloody Mary Mix",
+      "size": "1.75 L",
+      "brand": "mr & mrs t bloody mary",
+      "price": "$11.99",
+      "item_id": "items_14434-45600",
+      "product_id": "45600",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_173aab26-154a-4fb2-971a-25dd7ef3a271.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Mr & Mrs T Lavender Lemon Drop Mix",
+      "size": "1 L",
+      "brand": "mr & mrs t",
+      "price": "$6.99",
+      "item_id": "items_14434-55407308",
+      "product_id": "55407308",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f61f206e-a126-49dc-9b03-5088f4732d9f.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Polar Sparkling Mermaid Songs Mini Seltzer Water",
+      "size": "7.5 fl oz",
+      "brand": "polar",
+      "price": "$5.89",
+      "item_id": "items_14434-68980793",
+      "product_id": "68980793",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_51f1ea81-c473-4cf2-b674-8a2759b55166.png",
+      "availability": "inStock",
+      "hints": [
+        "10 x 7.5 fl oz"
+      ]
+    },
+    {
+      "name": "Polar Yeti Mischief Sparkling Seltzer Water",
+      "size": "7.5 fl oz",
+      "brand": "polar",
+      "price": "$5.89",
+      "item_id": "items_14434-68963542",
+      "product_id": "68963542",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5a8e1ec4-abe9-431f-a402-899212433188.png",
+      "availability": "inStock",
+      "hints": [
+        "10 x 7.5 fl oz"
+      ]
+    },
+    {
+      "name": "Pilgrim's Pride Brand Chicken Wing Sections With Bbq Seasoned Rub Colored And Seasoned With Paprika And Annatto Smoke Flavor Added",
+      "size": "1.2 lb",
+      "brand": "pilgrim's pride brand",
+      "price": "$11.99",
+      "item_id": "items_14434-79579234",
+      "product_id": "79579234",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7bea7dc0-9231-436e-9f9e-7c8646f2891f.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.62/oz"
+      ]
+    },
+    {
+      "name": "Polar Premium Lime Seltzer",
+      "size": "7.5 fl oz",
+      "brand": "polar",
+      "price": "$5.89",
+      "item_id": "items_14434-68950430",
+      "product_id": "68950430",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_13eef285-9f0e-4d63-b4a5-74a2dce9cecb.png",
+      "availability": "inStock",
+      "hints": [
+        "10 x 7.5 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Run Wild Non-Alcoholic IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_14434-19052357",
+      "product_id": "19052357",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40ef7168-a6c7-45a3-88b5-cef6ecb2343e.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 72 fl oz"
+      ]
+    },
+    {
+      "name": "Mr & Mrs T Bloody Mary Bold & Spicy Bloody Mary Mix",
+      "size": "10.5 fl oz",
+      "brand": "mr & mrs t bloody mary",
+      "price": "$11.99",
+      "item_id": "items_14434-78250",
+      "product_id": "78250",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_81f7fe75-6a65-4b9f-945a-3153d3964f15.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Mr & Mrs T Bloody Mary Original Bloody Mary Mix",
+      "size": "1 L",
+      "brand": "mr & mrs t bloody mary",
+      "price": "$7.99",
+      "item_id": "items_14434-45599",
+      "product_id": "45599",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_26c95b94-3e9a-4759-93d6-f89967b6741c.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Mr & Mrs T Bloody Mary Bold & Spicy Bloody Mary Mix",
+      "size": "33.8 fl oz",
+      "brand": "mr & mrs t bloody mary",
+      "price": "$7.99",
+      "item_id": "items_14434-74314",
+      "product_id": "74314",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d57edd91-7813-4426-af5e-776a296a5e67.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Athletic Brewing Co. Beer, Golden, Upside Dawn, 6 Pack",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_14434-19050582",
+      "product_id": "19050582",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f50466d0-793c-4f6e-82c2-b46869bb2a83.png",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack",
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Store Brand White American Reduced Fat Cheese",
+      "size": "10.66 oz",
+      "brand": "store brand",
+      "price": "$2.99",
+      "item_id": "items_14434-16967381",
+      "product_id": "16967381",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_3672ff99-83cc-4868-b29b-6cd48a5dd7aa.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.28/oz"
+      ]
+    },
+    {
+      "name": "GE Light Bulbs, LED, Soft White, 9 Watt",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$19.99",
+      "item_id": "items_14434-27902650",
+      "product_id": "27902650",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_aef96d0b-36ac-4314-a547-aed688e7be9c.png",
+      "availability": "inStock",
+      "hints": [
+        "2 ct"
+      ]
+    },
+    {
+      "name": "Smart Living 8 Watts Soft White LED Light Bulbs",
+      "size": "4 each",
+      "brand": "smart living",
+      "price": "$9.99",
+      "item_id": "items_14434-21819979",
+      "product_id": "21819979",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_14623fcc-d5dd-4745-8e67-755b1cf978a0.png",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulb, LED, Decorative, Soft White, Clear Finish, 5 Watts",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$16.99",
+      "item_id": "items_14434-24107587",
+      "product_id": "24107587",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e2c7a0ef-054d-44a3-bffa-6cd6fbe37554.png",
+      "availability": "inStock",
+      "hints": [
+        "2 ct"
+      ]
+    },
+    {
+      "name": "GE Cool Bluish White Light LED 10.5 Watts A19 Daylight Bulbs",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$8.99",
+      "item_id": "items_14434-62092291",
+      "product_id": "62092291",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b707c2eb-ad66-4047-a462-69722157b464.png",
+      "availability": "inStock",
+      "hints": [
+        "2 ct"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Free Wave Hazy IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_14434-24048459",
+      "product_id": "24048459",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_254cc6a8-e1f6-4ed0-a7ac-fe44bab21987.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "GE Light Bulb, LED, Soft White, 4 Watts, Classic Shape, 2 Pack",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$14.99",
+      "item_id": "items_14434-27747446",
+      "product_id": "27747446",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1a1fc76-7d41-4a00-9228-033e3d1706be.png",
+      "availability": "inStock",
+      "hints": [
+        "2 Pack",
+        "2 ct"
+      ]
+    },
+    {
+      "name": "GE Light Bulb, LED A19, 3-Way, HD Light, Soft White, 5/11/16 Watts",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$19.99",
+      "item_id": "items_14434-18673862",
+      "product_id": "18673862",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4774bd2f-3b6e-4f6f-bc1d-60a0c0e41df7.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulbs, LED, Soft White, 4 Watts, Classic Shape, 2 Pack",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$14.99",
+      "item_id": "items_14434-27757216",
+      "product_id": "27757216",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b515c249-dd42-47b6-8e14-02dda84cc197.png",
+      "availability": "lowStock",
+      "hints": [
+        "2 Pack",
+        "2 ct"
+      ]
+    },
+    {
+      "name": "GE Light Bulbs, LED A19, HD Light, 13.5 Watts",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$19.99",
+      "item_id": "items_14434-27927584",
+      "product_id": "27927584",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_88e67486-1c82-4792-8f77-14149773d1e8.png",
+      "availability": "inStock",
+      "hints": [
+        "2 ct"
+      ]
+    },
+    {
+      "name": "GE Light Bulb, LED, Soft White, 12 Watts",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$18.99",
+      "item_id": "items_14434-19296115",
+      "product_id": "19296115",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a0a315ca-a029-48f8-9003-d08e4e77572a.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulb, LED A21, Soft White, 22 Watts",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$15.99",
+      "item_id": "items_14434-25178218",
+      "product_id": "25178218",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5c05b802-4ce5-4a43-af8c-be9185e35ee5.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulbs, LED, HD+ Light, 13.5 Watts",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$19.99",
+      "item_id": "items_14434-19074653",
+      "product_id": "19074653",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a081b1e5-4df5-413c-901a-af62399048b2.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulb, LED, Soft White, 60 Watts",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$19.99",
+      "item_id": "items_14434-25202183",
+      "product_id": "25202183",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6d20733e-326d-4b15-9228-73641d6d3039.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Master of Mixes Handcrafted Sweet 'n Sour Cocktail Mixer",
+      "size": "33.8 fl oz",
+      "brand": "master of mixes",
+      "price": "$5.59",
+      "item_id": "items_14434-186716",
+      "product_id": "186716",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_cfcb6b0a-a9d9-4a55-82d2-c1022b3241a6.png",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulb, LED A19, HD Light, Daylight, 3-Way, 5/11/16 Watts",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$19.99",
+      "item_id": "items_14434-18673827",
+      "product_id": "18673827",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e0ddf7c5-21c4-4b1a-ac7e-15f6b1387c37.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulb, LED, Decorative, Soft White, Clear Finish, 5 Watts",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$16.99",
+      "item_id": "items_14434-23756046",
+      "product_id": "23756046",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e9e24a9d-532f-4bf8-8cc4-e467c62b240f.png",
+      "availability": "inStock",
+      "hints": [
+        "2 ct"
+      ]
+    },
+    {
+      "name": "GE Light Bulb, LED A21, Daylight, 22 Watts",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$15.99",
+      "item_id": "items_14434-25217208",
+      "product_id": "25217208",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_930a24b9-606b-4b2c-ab35-041f485d234b.png",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "GE 10 Watt R30 LED Light Bulb",
+      "size": "1 each",
+      "brand": "ge",
+      "price": "$9.99",
+      "item_id": "items_14434-19007429",
+      "product_id": "19007429",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d5a9c84b-6f5a-4678-b8d2-a34e527c4362.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "GE Light Bulbs, LED, Soft White, Classic Shape, 5.5 Watts, 2 Pack",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$11.99",
+      "item_id": "items_14434-27839701",
+      "product_id": "27839701",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8cd1e3cc-578d-4d52-937d-e416533b436c.png",
+      "availability": "inStock",
+      "hints": [
+        "2 Pack",
+        "2 ct"
+      ]
+    },
+    {
+      "name": "GE Light Bulbs, LED, Clear, 0.5 Watts",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$8.99",
+      "item_id": "items_14434-25221785",
+      "product_id": "25221785",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_723f68eb-9b75-4f73-9847-f2b9185a74bb.png",
+      "availability": "inStock",
+      "hints": [
+        "2 ct"
+      ]
+    },
+    {
+      "name": "GE Light Bulbs, LED, Classic Shape, Soft White, 5.5 Watts, 2 Pack",
+      "size": "2 ct",
+      "brand": "ge",
+      "price": "$11.99",
+      "item_id": "items_14434-27799169",
+      "product_id": "27799169",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0ec32166-00e3-4b19-80e6-83751581eed1.png",
+      "availability": "inStock",
+      "hints": [
+        "2 Pack",
+        "2 ct"
+      ]
+    },
+    {
+      "name": "Smart Living 5 Watts Soft White LED Light Bulbs",
+      "size": "4 each",
+      "brand": "smart living",
+      "price": "$9.99",
+      "item_id": "items_14434-21819975",
+      "product_id": "21819975",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_596951e4-4340-4002-8240-2cd0540db427.png",
+      "availability": "highlyInStock",
+      "hints": []
+    }
+  ],
+  "js_store": "API zip 01545 shop 243152 location 14434 retailer stop-shop",
+  "js_debug": "DefaultShop 200 1693 | matched stop-shop | SearchResultsPlacements 200 184255 | shop 243152 loc 14434 zone 1061 ids 38 | Items 200 279692 | Items 200 68322",
+  "reloaded": true,
+  "houses_text": 0,
+  "houses_page": 0
+}

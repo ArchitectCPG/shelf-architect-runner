@@ -1,0 +1,21 @@
+{
+  "block_id": "travla/leading-domestic@costco-ic-warwick-ri",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "leading-domestic",
+  "pulled_at": "2026-12-10T18:08:23.528Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "02886",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/costco/s?k=light%20beer",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "18:08:23 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "18:08:24 connected to Bright Data Scraping Browser",
+    "18:10:25 step failed (TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to ), will retry recipe",
+    "18:10:25 ERROR Error: page.evaluate: TypeError: Cannot read properties of null (reading 'innerText')\n    at eval (eval at evaluate (:370:30), <anonymous>:1:21)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  ],
+  "error": "Error: page.evaluate: TypeError: Cannot read properties of null (reading 'innerText')\n    at eval (eval at evaluate (:370:30), <anonymous>:1:21)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+}

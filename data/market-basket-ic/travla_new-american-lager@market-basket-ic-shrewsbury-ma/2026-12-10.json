@@ -1,0 +1,145 @@
+{
+  "block_id": "travla/new-american-lager@market-basket-ic-shrewsbury-ma",
+  "retailer": "market-basket-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T16:33:23.069Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "01545",
+  "store_set": "API zip 01545 shop 415655 location 172808 retailer market-basket",
+  "url_final": "https://www.instacart.com/store/market-basket/s?k=garage%20beer",
+  "houses": [
+    {
+      "name": "Alexia Wedges, Homestyle, Seasoned",
+      "size": "22 oz",
+      "brand": "alexia",
+      "price": "$6.59",
+      "item_id": "items_172808-95946",
+      "product_id": "95946",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e6fff683-3b38-4c47-ad09-6bee3a48b46d.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.30/oz"
+      ]
+    },
+    {
+      "name": "Polar Soda, Diet, Birch Beer",
+      "size": "1 L",
+      "brand": "polar",
+      "price": "$1.29",
+      "item_id": "items_172808-98158",
+      "product_id": "98158",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9a75b7a7-ea2a-4010-97ff-e072288ae337.png",
+      "availability": "inStock",
+      "hints": [
+        "$0.04/fl oz"
+      ]
+    },
+    {
+      "name": "Pringles BBQ Potato Crisps",
+      "size": "5.96 oz",
+      "brand": "pringles",
+      "price": "$2.49",
+      "item_id": "items_172808-16409745",
+      "product_id": "16409745",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f772c246-ec4b-439a-9439-51e6f4df8f70.JPG",
+      "availability": "inStock",
+      "hints": [
+        "$0.42/oz"
+      ]
+    },
+    {
+      "name": "Pringles Original Potato Crisps",
+      "size": "5.68 oz",
+      "brand": "pringles",
+      "price": "$2.49",
+      "item_id": "items_172808-2691286",
+      "product_id": "2691286",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4bb3b9a8-b7c2-4fbb-a412-4dabd5c48346.JPG",
+      "availability": "inStock",
+      "hints": [
+        "$0.44/oz"
+      ]
+    }
+  ],
+  "raw_text_chars": 1454,
+  "steps": [
+    "16:33:23 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:34:14 connected to Bright Data Scraping Browser",
+    "16:34:20 goto https://www.instacart.com/store/market-basket/s?k=garage beer",
+    "16:34:28 captcha check passed",
+    "16:34:41 dismissed \"Continue\"",
+    "16:34:44 js_houses 4 store API zip 01545 shop 415655 location 172808 retailer market-basket",
+    "16:34:45 store_set: null",
+    "16:34:45 attempt 2: store not pinned, fresh page",
+    "16:34:52 goto https://www.instacart.com/store/market-basket/s?k=garage beer",
+    "16:35:00 captcha check passed",
+    "16:35:13 dismissed \"Continue\"",
+    "16:35:18 js_houses 4 store API zip 01545 shop 415655 location 172808 retailer market-basket",
+    "16:35:19 store_set: null",
+    "16:35:19 few houses, reloading once",
+    "16:35:35 js_houses override: 4",
+    "16:35:36 extracted 4 houses; raw text 1454 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Alexia Wedges, Homestyle, Seasoned",
+      "size": "22 oz",
+      "brand": "alexia",
+      "price": "$6.59",
+      "item_id": "items_172808-95946",
+      "product_id": "95946",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e6fff683-3b38-4c47-ad09-6bee3a48b46d.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.30/oz"
+      ]
+    },
+    {
+      "name": "Polar Soda, Diet, Birch Beer",
+      "size": "1 L",
+      "brand": "polar",
+      "price": "$1.29",
+      "item_id": "items_172808-98158",
+      "product_id": "98158",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9a75b7a7-ea2a-4010-97ff-e072288ae337.png",
+      "availability": "inStock",
+      "hints": [
+        "$0.04/fl oz"
+      ]
+    },
+    {
+      "name": "Pringles BBQ Potato Crisps",
+      "size": "5.96 oz",
+      "brand": "pringles",
+      "price": "$2.49",
+      "item_id": "items_172808-16409745",
+      "product_id": "16409745",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f772c246-ec4b-439a-9439-51e6f4df8f70.JPG",
+      "availability": "inStock",
+      "hints": [
+        "$0.42/oz"
+      ]
+    },
+    {
+      "name": "Pringles Original Potato Crisps",
+      "size": "5.68 oz",
+      "brand": "pringles",
+      "price": "$2.49",
+      "item_id": "items_172808-2691286",
+      "product_id": "2691286",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4bb3b9a8-b7c2-4fbb-a412-4dabd5c48346.JPG",
+      "availability": "inStock",
+      "hints": [
+        "$0.44/oz"
+      ]
+    }
+  ],
+  "js_store": "API zip 01545 shop 415655 location 172808 retailer market-basket",
+  "js_debug": "DefaultShop 200 1669 | matched market-basket | SearchResultsPlacements 200 50663 | shop 415655 loc 172808 zone 783 ids 4 | Items 200 40116",
+  "reloaded": true,
+  "houses_text": 0,
+  "houses_page": 4
+}

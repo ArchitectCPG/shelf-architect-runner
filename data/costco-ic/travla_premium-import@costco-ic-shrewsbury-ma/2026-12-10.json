@@ -1,0 +1,535 @@
+{
+  "block_id": "travla/premium-import@costco-ic-shrewsbury-ma",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "premium-import",
+  "pulled_at": "2026-12-10T17:24:26.559Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "01545",
+  "store_set": "API zip 01545 shop 78674 location 226 retailer costco",
+  "url_final": "https://www.instacart.com/store/costco/s?k=imported%20beer",
+  "houses": [
+    {
+      "name": "Winter Tales Chocolate Cream Cookie Tin, 24.55 oz, Assorted Colors",
+      "size": "24.55 oz",
+      "brand": "royal dutchies",
+      "price": "$15.91",
+      "item_id": "items_226-130077255",
+      "product_id": "130077255",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_87c997dd-4e2a-41bc-9156-bd3637e1643c.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.65/oz"
+      ]
+    },
+    {
+      "name": "Fever Tree Ginger Beer, 9.3 fl oz, 12 count",
+      "size": "9.3 fl oz",
+      "brand": "fever-tree",
+      "price": "$14.42",
+      "item_id": "items_226-18164112",
+      "product_id": "18164112",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5c938937-76b4-4b9d-bbad-499614e9930f.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 count",
+        "12 x 9.3 fl oz"
+      ]
+    },
+    {
+      "name": "Kerrygold Dubliner Imported Irish Cheese",
+      "size": "each",
+      "brand": "kerrygold",
+      "price": "$16.31 /pkg (est.)",
+      "item_id": "items_226-565069",
+      "product_id": "565069",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4301f9ce-66de-417e-a9c7-a88757c43634.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Marques de Concordia MM Especial Brut, Spain, 750 ml",
+      "size": "750 ml",
+      "brand": "marques de concordia",
+      "price": "$12.89",
+      "item_id": "items_226-64409278",
+      "product_id": "64409278",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b8b8f8a7-8315-4d0f-a341-2748cc805d73.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kerrygold Aged Cheddar Snack Sticks, 0.75 oz, 20-count",
+      "size": "each",
+      "brand": "kerrygold",
+      "price": "$12.43",
+      "item_id": "items_226-52506937",
+      "product_id": "52506937",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c9391fa2-2260-4640-b382-7f96d2c08257.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "20 x 0.75 oz"
+      ]
+    },
+    {
+      "name": "A La Carte Pomegranate Fig Lamb Shanks, 2-count",
+      "size": "each",
+      "brand": "a la carte",
+      "price": "$32.90 /pkg (est.)",
+      "item_id": "items_226-20713070",
+      "product_id": "20713070",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_574539c9-7401-4ed9-b9dc-9539539555dd.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Ox Tail",
+      "size": "each",
+      "brand": "kérastase",
+      "price": "$52.10 /pkg (est.)",
+      "item_id": "items_226-606171",
+      "product_id": "606171",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b1f4889e-a0fb-4b0d-9e0f-5907f886cdc2.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Imported French Brie, 21.16 oz",
+      "size": "21.16 oz",
+      "brand": "kirkland signature",
+      "price": "$12.43",
+      "item_id": "items_226-107482443",
+      "product_id": "107482443",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40d3a991-aaa8-4308-9646-5850c7f18277.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.59/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Spanish Manchego",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$24.20 /pkg (est.)",
+      "item_id": "items_226-381957",
+      "product_id": "381957",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7c9e911b-0f71-4424-9953-84b94404b5d8.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature USDA Choice Beef Back Ribs",
+      "size": "1 each",
+      "brand": "kirkland signature",
+      "price": "$45.50 /pkg (est.)",
+      "item_id": "items_226-78070378",
+      "product_id": "78070378",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0abf6e4f-63f1-4bc5-8327-bec4064b566c.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Gouda Cheese",
+      "size": "1 each",
+      "brand": "kirkland signature",
+      "price": "$13.26 /pkg (est.)",
+      "item_id": "items_226-66914340",
+      "product_id": "66914340",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e6339316-2193-42b5-9476-85ed5b391984.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Emmi Le Gruyere AOP Cheese, 1 lb",
+      "size": "each",
+      "brand": "emmi",
+      "price": "$12.93",
+      "item_id": "items_226-18164496",
+      "product_id": "18164496",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_80297169-dc0c-417c-a26b-0b1c381dbc48.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature St Louis Pork Spare Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$47.86 /pkg (est.)",
+      "item_id": "items_226-20209779",
+      "product_id": "20209779",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b3553fe2-61db-4787-a377-ce18ce5c6e8c.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Cuisine Innovations Beef Wellington, 9 oz, 8-count",
+      "size": "9 oz",
+      "brand": "cuisine innovations",
+      "price": "$102.99",
+      "item_id": "items_226-136707852",
+      "product_id": "136707852",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_53e40c0c-8b3b-40cf-ab80-44fc1029f347.jpg",
+      "availability": "lowStock",
+      "hints": [
+        "8 x 9 oz",
+        "$1.43/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature USDA Choice Beef Back Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$38.26 /pkg (est.)",
+      "item_id": "items_226-24620166",
+      "product_id": "24620166",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7e98caa5-b56d-4a29-9c53-cb513d8abd05.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Premium Pork St. Louis Spare Ribs",
+      "size": "each",
+      "brand": "swift",
+      "price": "$50.30 /pkg (est.)",
+      "item_id": "items_226-31944",
+      "product_id": "31944",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_78169cd1-20c2-45ca-bacc-9c4a97123204.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Jarlsberg Semi Soft Part-Skim Cheese",
+      "size": "each",
+      "brand": "jarlsberg",
+      "price": "$21.90 /pkg (est.)",
+      "item_id": "items_226-152588",
+      "product_id": "152588",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2ebd1cff-e162-4249-a506-5bfecf453b3f.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kerrygold Reserve Cheddar, Aged 24 Months",
+      "size": "each",
+      "brand": "kerrygold",
+      "price": "$12.68 /pkg (est.)",
+      "item_id": "items_226-16462026",
+      "product_id": "16462026",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_416c8a57-199b-42f7-bee4-291a6366fa65.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "King Cheese Spirella Minis Variety Pack, 3-count",
+      "size": "3 ct",
+      "brand": "king cheese",
+      "price": "$19.89",
+      "item_id": "items_226-16790067",
+      "product_id": "16790067",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8fb49b07-9d05-4c30-809b-64a5e5c8ce38.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "3 ct"
+      ]
+    },
+    {
+      "name": "Emmi Switzerland Cheese Selection Traditions Tête de Moine, 14.81 oz",
+      "size": "14.81 oz",
+      "brand": "emmi roth usa inc",
+      "price": "$24.87",
+      "item_id": "items_226-59195026",
+      "product_id": "59195026",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_1cb1fe3a-3146-4233-bea2-40b5214175d9.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$1.68/oz"
+      ]
+    },
+    {
+      "name": "Pork St. Louis Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$48.60 /pkg (est.)",
+      "item_id": "items_226-33216968",
+      "product_id": "33216968",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b3ffbd4c-dc30-4af7-b1e4-b39d1a62f8aa.jpg",
+      "availability": "lowStock",
+      "hints": []
+    }
+  ],
+  "raw_text_chars": 1277,
+  "steps": [
+    "17:24:26 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "17:24:27 connected to Bright Data Scraping Browser",
+    "17:24:50 goto https://www.instacart.com/store/costco/s?k=imported beer",
+    "17:25:14 captcha check passed",
+    "17:25:26 dismissed \"Continue\"",
+    "17:25:29 js_houses 21 store API zip 01545 shop 78674 location 226 retailer costco",
+    "17:25:30 store_set: null",
+    "17:25:30 attempt 2: store not pinned, fresh page",
+    "17:25:35 goto https://www.instacart.com/store/costco/s?k=imported beer",
+    "17:25:53 captcha check passed",
+    "17:26:05 dismissed \"Continue\"",
+    "17:26:10 js_houses 21 store API zip 01545 shop 78674 location 226 retailer costco",
+    "17:26:11 store_set: null",
+    "17:26:11 few houses, reloading once",
+    "17:26:26 js_houses override: 21",
+    "17:26:27 extracted 21 houses; raw text 1277 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Winter Tales Chocolate Cream Cookie Tin, 24.55 oz, Assorted Colors",
+      "size": "24.55 oz",
+      "brand": "royal dutchies",
+      "price": "$15.91",
+      "item_id": "items_226-130077255",
+      "product_id": "130077255",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_87c997dd-4e2a-41bc-9156-bd3637e1643c.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.65/oz"
+      ]
+    },
+    {
+      "name": "Fever Tree Ginger Beer, 9.3 fl oz, 12 count",
+      "size": "9.3 fl oz",
+      "brand": "fever-tree",
+      "price": "$14.42",
+      "item_id": "items_226-18164112",
+      "product_id": "18164112",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5c938937-76b4-4b9d-bbad-499614e9930f.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 count",
+        "12 x 9.3 fl oz"
+      ]
+    },
+    {
+      "name": "Kerrygold Dubliner Imported Irish Cheese",
+      "size": "each",
+      "brand": "kerrygold",
+      "price": "$16.31 /pkg (est.)",
+      "item_id": "items_226-565069",
+      "product_id": "565069",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4301f9ce-66de-417e-a9c7-a88757c43634.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Marques de Concordia MM Especial Brut, Spain, 750 ml",
+      "size": "750 ml",
+      "brand": "marques de concordia",
+      "price": "$12.89",
+      "item_id": "items_226-64409278",
+      "product_id": "64409278",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b8b8f8a7-8315-4d0f-a341-2748cc805d73.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kerrygold Aged Cheddar Snack Sticks, 0.75 oz, 20-count",
+      "size": "each",
+      "brand": "kerrygold",
+      "price": "$12.43",
+      "item_id": "items_226-52506937",
+      "product_id": "52506937",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c9391fa2-2260-4640-b382-7f96d2c08257.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "20 x 0.75 oz"
+      ]
+    },
+    {
+      "name": "A La Carte Pomegranate Fig Lamb Shanks, 2-count",
+      "size": "each",
+      "brand": "a la carte",
+      "price": "$32.90 /pkg (est.)",
+      "item_id": "items_226-20713070",
+      "product_id": "20713070",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_574539c9-7401-4ed9-b9dc-9539539555dd.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Ox Tail",
+      "size": "each",
+      "brand": "kérastase",
+      "price": "$52.10 /pkg (est.)",
+      "item_id": "items_226-606171",
+      "product_id": "606171",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b1f4889e-a0fb-4b0d-9e0f-5907f886cdc2.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Imported French Brie, 21.16 oz",
+      "size": "21.16 oz",
+      "brand": "kirkland signature",
+      "price": "$12.43",
+      "item_id": "items_226-107482443",
+      "product_id": "107482443",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40d3a991-aaa8-4308-9646-5850c7f18277.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.59/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Spanish Manchego",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$24.20 /pkg (est.)",
+      "item_id": "items_226-381957",
+      "product_id": "381957",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7c9e911b-0f71-4424-9953-84b94404b5d8.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature USDA Choice Beef Back Ribs",
+      "size": "1 each",
+      "brand": "kirkland signature",
+      "price": "$45.50 /pkg (est.)",
+      "item_id": "items_226-78070378",
+      "product_id": "78070378",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0abf6e4f-63f1-4bc5-8327-bec4064b566c.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Gouda Cheese",
+      "size": "1 each",
+      "brand": "kirkland signature",
+      "price": "$13.26 /pkg (est.)",
+      "item_id": "items_226-66914340",
+      "product_id": "66914340",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e6339316-2193-42b5-9476-85ed5b391984.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Emmi Le Gruyere AOP Cheese, 1 lb",
+      "size": "each",
+      "brand": "emmi",
+      "price": "$12.93",
+      "item_id": "items_226-18164496",
+      "product_id": "18164496",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_80297169-dc0c-417c-a26b-0b1c381dbc48.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature St Louis Pork Spare Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$47.86 /pkg (est.)",
+      "item_id": "items_226-20209779",
+      "product_id": "20209779",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b3553fe2-61db-4787-a377-ce18ce5c6e8c.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Cuisine Innovations Beef Wellington, 9 oz, 8-count",
+      "size": "9 oz",
+      "brand": "cuisine innovations",
+      "price": "$102.99",
+      "item_id": "items_226-136707852",
+      "product_id": "136707852",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_53e40c0c-8b3b-40cf-ab80-44fc1029f347.jpg",
+      "availability": "lowStock",
+      "hints": [
+        "8 x 9 oz",
+        "$1.43/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature USDA Choice Beef Back Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$38.26 /pkg (est.)",
+      "item_id": "items_226-24620166",
+      "product_id": "24620166",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7e98caa5-b56d-4a29-9c53-cb513d8abd05.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Premium Pork St. Louis Spare Ribs",
+      "size": "each",
+      "brand": "swift",
+      "price": "$50.30 /pkg (est.)",
+      "item_id": "items_226-31944",
+      "product_id": "31944",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_78169cd1-20c2-45ca-bacc-9c4a97123204.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Jarlsberg Semi Soft Part-Skim Cheese",
+      "size": "each",
+      "brand": "jarlsberg",
+      "price": "$21.90 /pkg (est.)",
+      "item_id": "items_226-152588",
+      "product_id": "152588",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2ebd1cff-e162-4249-a506-5bfecf453b3f.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kerrygold Reserve Cheddar, Aged 24 Months",
+      "size": "each",
+      "brand": "kerrygold",
+      "price": "$12.68 /pkg (est.)",
+      "item_id": "items_226-16462026",
+      "product_id": "16462026",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_416c8a57-199b-42f7-bee4-291a6366fa65.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "King Cheese Spirella Minis Variety Pack, 3-count",
+      "size": "3 ct",
+      "brand": "king cheese",
+      "price": "$19.89",
+      "item_id": "items_226-16790067",
+      "product_id": "16790067",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8fb49b07-9d05-4c30-809b-64a5e5c8ce38.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "3 ct"
+      ]
+    },
+    {
+      "name": "Emmi Switzerland Cheese Selection Traditions Tête de Moine, 14.81 oz",
+      "size": "14.81 oz",
+      "brand": "emmi roth usa inc",
+      "price": "$24.87",
+      "item_id": "items_226-59195026",
+      "product_id": "59195026",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_1cb1fe3a-3146-4233-bea2-40b5214175d9.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$1.68/oz"
+      ]
+    },
+    {
+      "name": "Pork St. Louis Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$48.60 /pkg (est.)",
+      "item_id": "items_226-33216968",
+      "product_id": "33216968",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b3ffbd4c-dc30-4af7-b1e4-b39d1a62f8aa.jpg",
+      "availability": "lowStock",
+      "hints": []
+    }
+  ],
+  "js_store": "API zip 01545 shop 78674 location 226 retailer costco",
+  "js_debug": "DefaultShop 200 1637 | matched costco | SearchResultsPlacements 200 124957 | shop 78674 loc 226 zone 1652 ids 21 | Items 200 202018",
+  "reloaded": true,
+  "houses_text": 0,
+  "houses_page": 0
+}
