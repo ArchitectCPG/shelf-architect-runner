@@ -1,0 +1,36 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-charlotte",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T06:01:51.604Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "28027",
+ "store_set": "HART Harris Teeter - Coddle Creek Market (09700068) 358 George W Liles Pkwy NW Concord 28027",
+ "houses": [
+  {
+   "name": "Garage Beer™ Classic Lime Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400861",
+   "product_id": "0085183400861",
+   "size": "12 cans / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 15.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400861",
+   "link": "https://www.kroger.com/p/garage-beer-classic-lime-beer/0085183400861?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "06:01:52 locations near 28027: 50 chains=HART|KROGER",
+  "06:01:52 store HART Harris Teeter - Coddle Creek Market (09700068) 358 George W Liles Pkwy NW Concord 28027",
+  "06:01:52 products start=0: 1",
+  "06:01:52 extracted 1 houses"
+ ],
+ "error": null
+}

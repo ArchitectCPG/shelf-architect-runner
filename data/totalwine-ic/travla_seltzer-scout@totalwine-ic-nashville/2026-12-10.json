@@ -1,0 +1,22 @@
+{
+  "block_id": "travla/seltzer-scout@totalwine-ic-nashville",
+  "retailer": "totalwine-ic",
+  "zip": "beer",
+  "neighborhood": "seltzer-scout",
+  "pulled_at": "2026-12-10T05:50:59.552Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "37129",
+  "store_set": null,
+  "url_final": "about:blank",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "05:50:59 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "05:50:59 connected to Bright Data Scraping Browser",
+    "05:51:20 step failed (Error: page.goto: Protocol error (Page.navigate): Proxy Connect Timeout (proxy_t), will retry recipe",
+    "05:55:59 store_js failed Error: page.evaluate: Target page, context or browser has be",
+    "05:55:59 ERROR Error: page.evaluate: Target page, context or browser has been closed"
+  ],
+  "error": "Error: page.evaluate: Target page, context or browser has been closed"
+}

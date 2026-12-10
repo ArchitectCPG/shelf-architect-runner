@@ -1,0 +1,1125 @@
+{
+ "block_id": "travla/leading-domestic@kroger-api-charlotte",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "leading-domestic",
+ "pulled_at": "2026-12-10T06:01:34.682Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "28027",
+ "store_set": "HART Harris Teeter - Coddle Creek Market (09700068) 358 George W Liles Pkwy NW Concord 28027",
+ "houses": [
+  {
+   "name": "Modelo Oro Mexican Lager Import Light Beer",
+   "brand": "Modelo",
+   "upc": "0003354400162",
+   "product_id": "0003354400162",
+   "size": "12 cans / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 15.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400162",
+   "link": "https://www.kroger.com/p/modelo-oro-mexican-lager-import-light-beer/0003354400162?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Corona Premier Mexican Lager Import Light Beer",
+   "brand": "Corona",
+   "upc": "0003354400156",
+   "product_id": "0003354400156",
+   "size": "24 cans / 12 fl oz",
+   "price": "$21.99",
+   "regular_price": 21.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400156",
+   "link": "https://www.kroger.com/p/corona-premier-mexican-lager-import-light-beer/0003354400156?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Modelo Oro Mexican Lager Import Light Beer",
+   "brand": "Modelo",
+   "upc": "0003354400248",
+   "product_id": "0003354400248",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 15.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400248",
+   "link": "https://www.kroger.com/p/modelo-oro-mexican-lager-import-light-beer/0003354400248?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Heineken Light Import Lager Beer",
+   "brand": "Heineken",
+   "upc": "0007289000159",
+   "product_id": "0007289000159",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007289000159",
+   "link": "https://www.kroger.com/p/heineken-light-import-lager-beer/0007289000159?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Bud Light American Light Lager Beer",
+   "brand": "Bud Light",
+   "upc": "0001820053168",
+   "product_id": "0001820053168",
+   "size": "24 cans / 12 fl oz",
+   "price": "$19.99",
+   "regular_price": 19.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820053168",
+   "link": "https://www.kroger.com/p/bud-light-american-light-lager-beer/0001820053168?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Bud Light American Light Lager Beer",
+   "brand": "Bud Light",
+   "upc": "0001820053047",
+   "product_id": "0001820053047",
+   "size": "12 cans / 12 fl oz",
+   "price": "$12.99",
+   "regular_price": 12.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820053047",
+   "link": "https://www.kroger.com/p/bud-light-american-light-lager-beer/0001820053047?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Bud Light American Light Lager Beer",
+   "brand": "Bud Light",
+   "upc": "0001820000769",
+   "product_id": "0001820000769",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$12.99",
+   "regular_price": 12.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820000769",
+   "link": "https://www.kroger.com/p/bud-light-american-light-lager-beer/0001820000769?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Bud Light American Light Lager Beer",
+   "brand": "Bud Light",
+   "upc": "0001820053349",
+   "product_id": "0001820053349",
+   "size": "24 bottles / 12 fl oz",
+   "price": "$19.99",
+   "regular_price": 19.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820053349",
+   "link": "https://www.kroger.com/p/bud-light-american-light-lager-beer/0001820053349?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Bud Light American Lager Beer",
+   "brand": "Bud Light",
+   "upc": "0001820000833",
+   "product_id": "0001820000833",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820000833",
+   "link": "https://www.kroger.com/p/bud-light-american-lager-beer/0001820000833?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Natural Light American Lager Beer",
+   "brand": "Natural Light",
+   "upc": "0001820015047",
+   "product_id": "0001820015047",
+   "size": "12 cans / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820015047",
+   "link": "https://www.kroger.com/p/natural-light-american-lager-beer/0001820015047?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Natural Light American Lager Beer",
+   "brand": "Natural Light",
+   "upc": "0001820015168",
+   "product_id": "0001820015168",
+   "size": "24 cans / 12 fl oz",
+   "price": "$16.99",
+   "regular_price": 16.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820015168",
+   "link": "https://www.kroger.com/p/natural-light-american-lager-beer/0001820015168?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Bud Light American Light Lager Beer",
+   "brand": "Bud Light",
+   "upc": "0001820096538",
+   "product_id": "0001820096538",
+   "size": "15 bottles / 16 fl oz",
+   "price": "$18.99",
+   "regular_price": 18.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820096538",
+   "link": "https://www.kroger.com/p/bud-light-american-light-lager-beer/0001820096538?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Bud Light Platinum American Lager Beer",
+   "brand": "Bud Light",
+   "upc": "0001820020994",
+   "product_id": "0001820020994",
+   "size": "12 cans / 12 fl oz",
+   "price": "$16.99",
+   "regular_price": 16.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820020994",
+   "link": "https://www.kroger.com/p/bud-light-platinum-american-lager-beer/0001820020994?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Amstel Light Import Lager Beer",
+   "brand": "Amstel Light",
+   "upc": "0007289010016",
+   "product_id": "0007289010016",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007289010016",
+   "link": "https://www.kroger.com/p/amstel-light-import-lager-beer/0007289010016?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Michelob ULTRA Superior Light American Lager Beer",
+   "brand": "Michelob",
+   "upc": "0001820096715",
+   "product_id": "0001820096715",
+   "size": "24 cans / 12 fl oz",
+   "price": "$21.99",
+   "regular_price": 21.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820096715",
+   "link": "https://www.kroger.com/p/michelob-ultra-superior-light-american-lager-beer/0001820096715?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Michelob ULTRA Superior Light American Lager Beer",
+   "brand": "Michelob",
+   "upc": "0001820006991",
+   "product_id": "0001820006991",
+   "size": "12 cans / 12 fl oz",
+   "price": "$14.99",
+   "regular_price": 14.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820006991",
+   "link": "https://www.kroger.com/p/michelob-ultra-superior-light-american-lager-beer/0001820006991?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Michelob ULTRA Superior Light American Lager Beer",
+   "brand": "Michelob",
+   "upc": "0001820025010",
+   "product_id": "0001820025010",
+   "size": "25 fl oz",
+   "price": "$3",
+   "regular_price": 3,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820025010",
+   "link": "https://www.kroger.com/p/michelob-ultra-superior-light-american-lager-beer/0001820025010?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Michelob ULTRA Superior Light American Lager Beer",
+   "brand": "Michelob",
+   "upc": "0001820005989",
+   "product_id": "0001820005989",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$8.99",
+   "regular_price": 8.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820005989",
+   "link": "https://www.kroger.com/p/michelob-ultra-superior-light-american-lager-beer/0001820005989?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Michelob ULTRA Superior Light American Lager Beer",
+   "brand": "Michelob",
+   "upc": "0001820096721",
+   "product_id": "0001820096721",
+   "size": "18 cans / 12 fl oz",
+   "price": "$23.99",
+   "regular_price": 23.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820096721",
+   "link": "https://www.kroger.com/p/michelob-ultra-superior-light-american-lager-beer/0001820096721?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Michelob ULTRA Superior Light American Lager Beer",
+   "brand": "Michelob",
+   "upc": "0001820005990",
+   "product_id": "0001820005990",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$14.99",
+   "regular_price": 14.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820005990",
+   "link": "https://www.kroger.com/p/michelob-ultra-superior-light-american-lager-beer/0001820005990?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Michelob ULTRA Superior Light American Lager Beer",
+   "brand": "Michelob",
+   "upc": "0001820096728",
+   "product_id": "0001820096728",
+   "size": "24 bottles / 12 fl oz",
+   "price": "$21.99",
+   "regular_price": 21.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820096728",
+   "link": "https://www.kroger.com/p/michelob-ultra-superior-light-american-lager-beer/0001820096728?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Michelob ULTRA Superior Light American Lager Beer",
+   "brand": "Michelob",
+   "upc": "0001820020059",
+   "product_id": "0001820020059",
+   "size": "12 bottles / 16 fl oz",
+   "price": "$20.99",
+   "regular_price": 20.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820020059",
+   "link": "https://www.kroger.com/p/michelob-ultra-superior-light-american-lager-beer/0001820020059?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Busch Light American Light Lager Beer",
+   "brand": "Busch",
+   "upc": "0001820000801",
+   "product_id": "0001820000801",
+   "size": "12 cans / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820000801",
+   "link": "https://www.kroger.com/p/busch-light-american-light-lager-beer/0001820000801?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Michelob ULTRA Superior Light American Lager Beer",
+   "brand": "Michelob",
+   "upc": "0001820096624",
+   "product_id": "0001820096624",
+   "size": "18 bottles / 12 fl oz",
+   "price": "$23.99",
+   "regular_price": 23.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820096624",
+   "link": "https://www.kroger.com/p/michelob-ultra-superior-light-american-lager-beer/0001820096624?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Keystone Light American Lager Light Beer",
+   "brand": "Keystone",
+   "upc": "0007199048045",
+   "product_id": "0007199048045",
+   "size": "15 cans / 12 fl oz",
+   "price": "$8.99",
+   "regular_price": 8.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007199048045",
+   "link": "https://www.kroger.com/p/keystone-light-american-lager-light-beer/0007199048045?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Michelob ULTRA Pure Gold Organic American Light Lager Beer",
+   "brand": "Michelob",
+   "upc": "0001820020083",
+   "product_id": "0001820020083",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$18.99",
+   "regular_price": 18.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820020083",
+   "link": "https://www.kroger.com/p/michelob-ultra-pure-gold-organic-american-light-lager-beer/0001820020083?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Busch Light American Light Lager Beer",
+   "brand": "Busch",
+   "upc": "0001820086167",
+   "product_id": "0001820086167",
+   "size": "24 cans / 12 fl oz",
+   "price": "$16.99",
+   "regular_price": 16.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820086167",
+   "link": "https://www.kroger.com/p/busch-light-american-light-lager-beer/0001820086167?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Michelob ULTRA Superior Light American Lager Beer",
+   "brand": "Michelob",
+   "upc": "0001820020396",
+   "product_id": "0001820020396",
+   "size": "12 cans / 7.5 fl oz",
+   "price": "$11.99",
+   "regular_price": 11.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820020396",
+   "link": "https://www.kroger.com/p/michelob-ultra-superior-light-american-lager-beer/0001820020396?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Busch Light American Light Lager Beer",
+   "brand": "Busch",
+   "upc": "0001820000989",
+   "product_id": "0001820000989",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820000989",
+   "link": "https://www.kroger.com/p/busch-light-american-light-lager-beer/0001820000989?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Budweiser® Select 55™ Light Beer",
+   "brand": "Budweiser",
+   "upc": "0001820096226",
+   "product_id": "0001820096226",
+   "size": "24 cans / 12 fl oz",
+   "price": "$19.99",
+   "regular_price": 19.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820096226",
+   "link": "https://www.kroger.com/p/budweiser-select-55-light-beer/0001820096226?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Michael Waltrip Brewing Co. Talladega Light Craft Beer",
+   "brand": "Michael Waltrip Brewing Co.",
+   "upc": "0085510800896",
+   "product_id": "0085510800896",
+   "size": "6 cans / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085510800896",
+   "link": "https://www.kroger.com/p/michael-waltrip-brewing-co-talladega-light-craft-beer/0085510800896?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Blue Moon Light Citrus Wheat Craft Beer",
+   "brand": "Blue Moon",
+   "upc": "0007199009592",
+   "product_id": "0007199009592",
+   "size": "12 cans / 12 fl oz",
+   "price": "$14.99",
+   "regular_price": 14.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007199009592",
+   "link": "https://www.kroger.com/p/blue-moon-light-citrus-wheat-craft-beer/0007199009592?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Dogfish Head 30 Minute Light IPA Beer",
+   "brand": "Dogfish Head",
+   "upc": "0063848900809",
+   "product_id": "0063848900809",
+   "size": "6 cans / 12 fl oz",
+   "price": "$11.99",
+   "regular_price": 11.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0063848900809",
+   "link": "https://www.kroger.com/p/dogfish-head-30-minute-light-ipa-beer/0063848900809?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Outlaw Light Case",
+   "brand": "Outlaw",
+   "upc": "0085407600699",
+   "product_id": "0085407600699",
+   "size": "24 pk / 12 fl oz",
+   "price": "$12.99",
+   "regular_price": 12.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085407600699",
+   "link": "https://www.kroger.com/p/outlaw-light-case/0085407600699?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Fever-Tree Refreshingly Light Ginger Beer Mixer Soda",
+   "brand": "Fever-Tree",
+   "upc": "0081213603313",
+   "product_id": "0081213603313",
+   "size": "8 cans / 5.07 fl oz",
+   "price": "$7.99",
+   "regular_price": 9.99,
+   "promo_price": 7.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081213603313",
+   "link": "https://www.kroger.com/p/fever-tree-refreshingly-light-ginger-beer-mixer-soda/0081213603313?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Fever-Tree Refreshingly Light Ginger Beer Mixer Soda",
+   "brand": "Fever-Tree",
+   "upc": "0089819500168",
+   "product_id": "0089819500168",
+   "size": "4 bottles / 6.76 fl oz",
+   "price": "$6.99",
+   "regular_price": 6.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0089819500168",
+   "link": "https://www.kroger.com/p/fever-tree-refreshingly-light-ginger-beer-mixer-soda/0089819500168?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Q Mixers Light Ginger Beer, Premium Cocktail Mixer Made with Real Ingredients, 7.5 Fl Oz Pack of 4",
+   "brand": "Q Mixers",
+   "upc": "0085654400833",
+   "product_id": "0085654400833",
+   "size": "4 ct / 7.5 fl oz",
+   "price": "$4.99",
+   "regular_price": 4.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085654400833",
+   "link": "https://www.kroger.com/p/q-mixers-light-ginger-beer-premium-cocktail-mixer-made-with-real-ingredients-7-5-fl-oz-pack-of-4/0085654400833?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Liquid Light Sauvignon Blanc Washington Low Calorie Low Sugar Low Carb White Wine",
+   "brand": "Liquid Light",
+   "upc": "0008858601014",
+   "product_id": "0008858601014",
+   "size": "750 ml",
+   "price": "$13.99",
+   "regular_price": 13.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008858601014",
+   "link": "https://www.kroger.com/p/liquid-light-sauvignon-blanc-washington-low-calorie-low-sugar-low-carb-white-wine/0008858601014?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Liquid Light Pinot Grigio Washington White Wine",
+   "brand": "Liquid Light",
+   "upc": "0008858601315",
+   "product_id": "0008858601315",
+   "size": "750 ml",
+   "price": "$13.99",
+   "regular_price": 13.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008858601315",
+   "link": "https://www.kroger.com/p/liquid-light-pinot-grigio-washington-white-wine/0008858601315?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Liquid Light Blend Washington Rose Wine",
+   "brand": "Liquid Light",
+   "upc": "0008858601195",
+   "product_id": "0008858601195",
+   "size": "750 ml",
+   "price": "$13.99",
+   "regular_price": 13.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008858601195",
+   "link": "https://www.kroger.com/p/liquid-light-blend-washington-rose-wine/0008858601195?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Fever-Tree Premium Tonic Water Light 8x150ml",
+   "brand": "Fever-Tree",
+   "upc": "0089819500176",
+   "product_id": "0089819500176",
+   "size": "8 cans / 5.7 fl oz",
+   "price": "$7.99",
+   "regular_price": 9.99,
+   "promo_price": 7.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0089819500176",
+   "link": "https://www.kroger.com/p/fever-tree-premium-tonic-water-light-8x150ml/0089819500176?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Twisted Tea Light Lemon Hard Iced Tea",
+   "brand": "Twisted Tea",
+   "upc": "0008769200670",
+   "product_id": "0008769200670",
+   "size": "12 cans / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008769200670",
+   "link": "https://www.kroger.com/p/twisted-tea-light-lemon-hard-iced-tea/0008769200670?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Q Mixers Light Tonic Water, Premium Cocktail Mixer Made with Real Ingredients",
+   "brand": "Q Mixers",
+   "upc": "0085654400825",
+   "product_id": "0085654400825",
+   "size": "4 ct / 7.5 fl oz",
+   "price": "$4.99",
+   "regular_price": 4.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085654400825",
+   "link": "https://www.kroger.com/p/q-mixers-light-tonic-water-premium-cocktail-mixer-made-with-real-ingredients/0085654400825?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Chateau Ste. Michelle Light Sauvignon Blanc Washington White Wine",
+   "brand": "Chateau Ste Michelle",
+   "upc": "0008858601335",
+   "product_id": "0008858601335",
+   "size": "750 ml",
+   "price": "$10.99",
+   "regular_price": 10.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008858601335",
+   "link": "https://www.kroger.com/p/chateau-ste-michelle-light-sauvignon-blanc-washington-white-wine/0008858601335?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Woodbridge Light Oak Chardonnay California White Wine",
+   "brand": "Woodbridge by Robert Mondavi",
+   "upc": "0008600390392",
+   "product_id": "0008600390392",
+   "size": "1.5 l",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008600390392",
+   "link": "https://www.kroger.com/p/woodbridge-light-oak-chardonnay-california-white-wine/0008600390392?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Jose Cuervo Margarita Mix Classic Lime Light",
+   "brand": "Jose Cuervo",
+   "upc": "0081153801118",
+   "product_id": "0081153801118",
+   "size": "1.75 l",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081153801118",
+   "link": "https://www.kroger.com/p/jose-cuervo-margarita-mix-classic-lime-light/0081153801118?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Chateau Ste. Michelle Light Chardonnay Washington White Wine",
+   "brand": "Chateau Ste Michelle",
+   "upc": "0008858601334",
+   "product_id": "0008858601334",
+   "size": "750 ml",
+   "price": "$10.99",
+   "regular_price": 10.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008858601334",
+   "link": "https://www.kroger.com/p/chateau-ste-michelle-light-chardonnay-washington-white-wine/0008858601334?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Kendall-Jackson Light Chardonnay White",
+   "brand": "Kendall-Jackson",
+   "upc": "0008158401429",
+   "product_id": "0008158401429",
+   "size": "750 ml",
+   "price": "$10.99",
+   "regular_price": 10.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008158401429",
+   "link": "https://www.kroger.com/p/kendall-jackson-light-chardonnay-white/0008158401429?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Kendall-Jackson Light Sauvignon Blanc White Wine",
+   "brand": "Kendall-Jackson",
+   "upc": "0008158401464",
+   "product_id": "0008158401464",
+   "size": "750 ml",
+   "price": "$10.99",
+   "regular_price": 10.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008158401464",
+   "link": "https://www.kroger.com/p/kendall-jackson-light-sauvignon-blanc-white-wine/0008158401464?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Fever-Tree Light Margarita 750ml",
+   "brand": "Fever-Tree",
+   "upc": "0081213603190",
+   "product_id": "0081213603190",
+   "size": "750 ml",
+   "price": "$7.99",
+   "regular_price": 9.99,
+   "promo_price": 7.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081213603190",
+   "link": "https://www.kroger.com/p/fever-tree-light-margarita-750ml/0081213603190?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Butter Light Chardonnay California White Wine",
+   "brand": "Jam Cellars Wine",
+   "upc": "0085370600271",
+   "product_id": "0085370600271",
+   "size": "750 ml",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085370600271",
+   "link": "https://www.kroger.com/p/butter-light-chardonnay-california-white-wine/0085370600271?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Cupcake Light Hearted 80 Calories per 5 Oz Sauvignon Blanc California White Wine",
+   "brand": "Cupcake Vineyards",
+   "upc": "0008130801221",
+   "product_id": "0008130801221",
+   "size": "750 ml",
+   "price": "$7.99",
+   "regular_price": 7.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008130801221",
+   "link": "https://www.kroger.com/p/cupcake-light-hearted-80-calories-per-5-oz-sauvignon-blanc-california-white-wine/0008130801221?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Fever-Tree Light Premium Tonic Mixer Soda",
+   "brand": "Fever-Tree",
+   "upc": "0089819500140",
+   "product_id": "0089819500140",
+   "size": "500 ml",
+   "price": "$2.5",
+   "regular_price": 3.29,
+   "promo_price": 2.5,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0089819500140",
+   "link": "https://www.kroger.com/p/fever-tree-light-premium-tonic-mixer-soda/0089819500140?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Menage a Trois Light Red Blend",
+   "brand": "Menage a Trois",
+   "upc": "0019638300610",
+   "product_id": "0019638300610",
+   "size": "750 ml",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0019638300610",
+   "link": "https://www.kroger.com/p/menage-a-trois-light-red-blend/0019638300610?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Seaglass Light Sauvignon Blanc California White Wine",
+   "brand": "SeaGlass Wines",
+   "upc": "0008520000788",
+   "product_id": "0008520000788",
+   "size": "750 ml",
+   "price": "$12.99",
+   "regular_price": 12.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008520000788",
+   "link": "https://www.kroger.com/p/seaglass-light-sauvignon-blanc-california-white-wine/0008520000788?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Menage a Trois Light Pinot Grigio",
+   "brand": "Menage a Trois",
+   "upc": "0019638300844",
+   "product_id": "0019638300844",
+   "size": "750 ml",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0019638300844",
+   "link": "https://www.kroger.com/p/menage-a-trois-light-pinot-grigio/0019638300844?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "The Crossings Light Wave Sauvignon Blanc New Zealand White Wine",
+   "brand": "The Crossings",
+   "upc": "0083186999097",
+   "product_id": "0083186999097",
+   "size": "750 ml",
+   "price": "$13.99",
+   "regular_price": 13.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0083186999097",
+   "link": "https://www.kroger.com/p/the-crossings-light-wave-sauvignon-blanc-new-zealand-white-wine/0083186999097?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Master of Mixes® Lite Simple Syrup Cocktail Mixer",
+   "brand": "Master of Mixes",
+   "upc": "0007049136407",
+   "product_id": "0007049136407",
+   "size": "12.7 oz",
+   "price": "$3.29",
+   "regular_price": 3.99,
+   "promo_price": 3.29,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007049136407",
+   "link": "https://www.kroger.com/p/master-of-mixes-lite-simple-syrup-cocktail-mixer/0007049136407?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Michelob ULTRA Lime Cactus American Beer 12 Pack 12 fl oz Cans",
+   "brand": "Michelob",
+   "upc": "0001820016984",
+   "product_id": "0001820016984",
+   "size": "12 cans / 12 fl oz",
+   "price": "$18.99",
+   "regular_price": 18.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820016984",
+   "link": "https://www.kroger.com/p/michelob-ultra-lime-cactus-american-beer-12-pack-12-fl-oz-cans/0001820016984?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Yuengling Flight Beer 24 - 12 fl oz Cans",
+   "brand": "Yuengling",
+   "upc": "0008992477023",
+   "product_id": "0008992477023",
+   "size": "24 pack / 12 fl oz",
+   "price": "$21.99",
+   "regular_price": 21.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008992477023",
+   "link": "https://www.kroger.com/p/yuengling-flight-beer-24-12-fl-oz-cans/0008992477023?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Yuengling Flight Beer 6 Cans",
+   "brand": "Yuengling",
+   "upc": "0008992477020",
+   "product_id": "0008992477020",
+   "size": "6 cans / 16 fl oz",
+   "price": "$7.99",
+   "regular_price": 7.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008992477020",
+   "link": "https://www.kroger.com/p/yuengling-flight-beer-6-cans/0008992477020?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Resident Culture Brewing Lightning Drops Hazy IPA",
+   "brand": "Resident Culture Brewing",
+   "upc": "0067297534417",
+   "product_id": "0067297534417",
+   "size": "4 pk",
+   "price": "$13.99",
+   "regular_price": 13.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0067297534417",
+   "link": "https://www.kroger.com/p/resident-culture-brewing-lightning-drops-hazy-ipa/0067297534417?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Matua Lighter Sauvignon Blanc New Zealand White Wine",
+   "brand": "Matua",
+   "upc": "0008981900292",
+   "product_id": "0008981900292",
+   "size": "750 ml",
+   "price": "$11.99",
+   "regular_price": 11.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008981900292",
+   "link": "https://www.kroger.com/p/matua-lighter-sauvignon-blanc-new-zealand-white-wine/0008981900292?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Cupcake Lighthearted Pinot Grigio California White Wine",
+   "brand": "Cupcake Vineyards",
+   "upc": "0008130801165",
+   "product_id": "0008130801165",
+   "size": "750 ml",
+   "price": "$7.99",
+   "regular_price": 7.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008130801165",
+   "link": "https://www.kroger.com/p/cupcake-lighthearted-pinot-grigio-california-white-wine/0008130801165?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Cupcake Lighthearted Pinot Noir California Red Wine",
+   "brand": "Cupcake Vineyards",
+   "upc": "0008130801168",
+   "product_id": "0008130801168",
+   "size": "750 ml",
+   "price": "$7.99",
+   "regular_price": 7.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008130801168",
+   "link": "https://www.kroger.com/p/cupcake-lighthearted-pinot-noir-california-red-wine/0008130801168?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "06:01:35 locations near 28027: 50 chains=HART|KROGER",
+  "06:01:35 store HART Harris Teeter - Coddle Creek Market (09700068) 358 George W Liles Pkwy NW Concord 28027",
+  "06:01:35 products start=0: 50",
+  "06:01:36 products start=50: 15",
+  "06:01:36 extracted 65 houses"
+ ],
+ "error": null
+}

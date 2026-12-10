@@ -1,0 +1,24 @@
+{
+  "block_id": "travla/australian-flag@publix-charlotte",
+  "retailer": "publix",
+  "zip": "beer",
+  "neighborhood": "australian-flag",
+  "pulled_at": "2026-12-10T06:02:27.868Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "28027",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/publix/s?k=fosters%20beer",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "06:02:27 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "06:02:29 connected to Bright Data Scraping Browser",
+    "06:04:29 step failed (TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to ), will retry recipe",
+    "06:04:29 store_set: null",
+    "06:04:29 attempt 2: store not pinned, fresh page",
+    "06:04:47 rate limited, retry 1",
+    "06:05:40 ERROR Error: page.goto: Protocol error (Page.navigate): Connection to destination host www.instacart.com:443 timed out. The target server did not respond within the allocated time. This could indicate the server is down, overloaded, or blocking connections. Please verify the target URL and port are correct and try again. (proxy_error). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy_error-messages\nCall log:\n  - navigating to \"https://www.instacart.com/store/publix/s"
+  ],
+  "error": "Error: page.goto: Protocol error (Page.navigate): Connection to destination host www.instacart.com:443 timed out. The target server did not respond within the allocated time. This could indicate the server is down, overloaded, or blocking connections. Please verify the target URL and port are correct and try again. (proxy_error). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy_error-messages\nCall log:\n  - navigating to \"https://www.instacart.com/store/publix/s"
+}

@@ -1,0 +1,1437 @@
+{
+  "block_id": "travla/premium-import@costco-ic-nashville",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "premium-import",
+  "pulled_at": "2026-12-10T05:19:00.850Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "37129",
+  "store_set": "API zip 37129 shop 37267 location 124301 retailer costco",
+  "url_final": "https://www.instacart.com/store/costco/s?k=imported%20beer",
+  "houses": [
+    {
+      "name": "Sapporo Premium Beer Cans, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "sapporo",
+      "price": "$31.69",
+      "item_id": "items_124301-57518",
+      "product_id": "57518",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c8f223ba-2a54-458f-822d-4192b22fe4c7.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz oz",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Modelo Especial, 12 fl oz, 24 count",
+      "size": "each",
+      "brand": "modelo",
+      "price": "$44.49",
+      "item_id": "items_124301-16788156",
+      "product_id": "16788156",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_46e07b09-69b2-4f9e-9f49-634838d2f1ff.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 count",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Corona Extra, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "corona",
+      "price": "$46.09",
+      "item_id": "items_124301-16752136",
+      "product_id": "16752136",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9ac72041-7f65-40b4-b604-45b24d6996dd.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Sam Adams Primetime Beers Variety Pack, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "samuel adams",
+      "price": "$48.99",
+      "item_id": "items_124301-62971598",
+      "product_id": "62971598",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4c413006-7cf4-4029-932b-4bf3d302d253.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Bearded Iris Homestyle IPA, 12 fl oz, 12-count",
+      "size": "12 fl oz",
+      "brand": "bearded iris",
+      "price": "$30.99",
+      "item_id": "items_124301-28077200",
+      "product_id": "28077200",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_fbc874f2-ceb7-4d6e-8447-f4eed39f1dc1.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Miller Lite, 12 fl oz, 24 count",
+      "size": "12 fl oz",
+      "brand": "miller",
+      "price": "$33.69",
+      "item_id": "items_124301-3239298",
+      "product_id": "3239298",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_af41a805-d7db-4a2e-9eee-637dffc1375a.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 count",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Coors Light, 12 fl oz, 24 count",
+      "size": "12 fl oz",
+      "brand": "coors",
+      "price": "$33.69",
+      "item_id": "items_124301-16774198",
+      "product_id": "16774198",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bff14fdb-259b-4b0c-a94c-598dccee4a4c.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 count",
+        "12 x 12 fl oz",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Michelob Ultra, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "michelob",
+      "price": "$40.99",
+      "item_id": "items_124301-125863",
+      "product_id": "125863",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_3e66f4fc-8ecb-40fd-86c5-f83431e00020.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Duckhorn Decoy Cabernet Sauvignon, Napa Valley, 750 ml",
+      "size": "750 ml",
+      "brand": "duckhorn vineyards",
+      "price": "$22.39",
+      "item_id": "items_124301-56610",
+      "product_id": "56610",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9dfdb77d-ef42-4146-a7bb-3b8964e00e60.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Decoy Limited Cabernet Sauvignon, Paso Robles, California, 750 ml",
+      "size": "750 ml",
+      "brand": "decoy",
+      "price": "$22.99",
+      "item_id": "items_124301-51673445",
+      "product_id": "51673445",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_57c81f3b-9217-4609-b7db-af65be2576a0.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Duckhorn Decoy Sauvignon Blanc, California, 750 ml",
+      "size": "750 ml",
+      "brand": "decoy",
+      "price": "$18.49",
+      "item_id": "items_124301-46255",
+      "product_id": "46255",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4249a5a1-a648-4528-b3b9-0f57a5b7f62c.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Hard Seltzer Variety, 12 fl oz, 24-count",
+      "size": "12 oz",
+      "brand": "kirkland signature",
+      "price": "$30.69",
+      "item_id": "items_124301-65276373",
+      "product_id": "65276373",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2059ec83-117a-492b-b6f1-af8937c2ad85.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24count",
+        "24 x 12 fl oz ",
+        "24 x 12 fl oz",
+        "24 x 12 oz"
+      ]
+    },
+    {
+      "name": "Winter Tales Chocolate Cream Cookie Tin, 24.55 oz, Assorted Colors",
+      "size": "24.55 oz",
+      "brand": "royal dutchies",
+      "price": "$14.82",
+      "item_id": "items_124301-130077255",
+      "product_id": "130077255",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_87c997dd-4e2a-41bc-9156-bd3637e1643c.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.60/oz"
+      ]
+    },
+    {
+      "name": "Fever Tree Ginger Beer, 9.3 fl oz, 12 count",
+      "size": "9.3 fl oz",
+      "brand": "fever-tree",
+      "price": "$13.33",
+      "item_id": "items_124301-18164112",
+      "product_id": "18164112",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5c938937-76b4-4b9d-bbad-499614e9930f.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 count",
+        "12 x 9.3 fl oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Mimosa, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$10.89",
+      "item_id": "items_124301-34659132",
+      "product_id": "34659132",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f212837-54b6-48cd-8e8f-c4cf1d5eb072.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Irish Country Cream, Ireland, 1.5 L",
+      "size": "1.75 L",
+      "brand": "kirkland signature",
+      "price": "$14.99",
+      "item_id": "items_124301-21090441",
+      "product_id": "21090441",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c3290538-bee6-4ca6-adca-81194fb97fa9.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Marin French Cheese Petite Variety Pack, 4 oz, 4-count",
+      "size": "each",
+      "brand": "marin french cheese co.",
+      "price": "$11.49",
+      "item_id": "items_124301-2764755",
+      "product_id": "2764755",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ea7ac42f-8c8e-4060-9deb-b782dd5659be.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "4 x 16 oz",
+        "4 ct",
+        "$0.72/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Prosecco Rose Wine, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$9.89",
+      "item_id": "items_124301-25324690",
+      "product_id": "25324690",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d98f202f-a216-44c4-9000-e55c74ff6587.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "A La Carte Pomegranate Fig Lamb Shanks, 2-count",
+      "size": "each",
+      "brand": "a la carte",
+      "price": "$30.43 /pkg (est.)",
+      "item_id": "items_124301-20713070",
+      "product_id": "20713070",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_574539c9-7401-4ed9-b9dc-9539539555dd.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Original Bratwurst, 14-count, 3.5 lbs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$13.33",
+      "item_id": "items_124301-17088712",
+      "product_id": "17088712",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6f270cf7-1272-43f0-90b4-1944d3eb1150.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Prosecco DOCG, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$10.09",
+      "item_id": "items_124301-19230777",
+      "product_id": "19230777",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_61b1ecef-ac6a-4048-bd9e-adb9b814dac1.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Castillo De Logrono Tempranillo, Rioja, Spain, 750 ml",
+      "size": "750 ml",
+      "brand": "castillo de logrono",
+      "price": "$13.79",
+      "item_id": "items_124301-74515137",
+      "product_id": "74515137",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_194f26cf-3d98-40b2-814e-1a5b57baf39b.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature USDA Choice Beef Back Ribs",
+      "size": "1 each",
+      "brand": "kirkland signature",
+      "price": "$39.88 /pkg (est.)",
+      "item_id": "items_124301-78070378",
+      "product_id": "78070378",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0abf6e4f-63f1-4bc5-8327-bec4064b566c.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Brut Champagne, France, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$31.99",
+      "item_id": "items_124301-19230484",
+      "product_id": "19230484",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2c9a4b20-a671-4d50-925e-73fa2bd1271f.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Domaine Mickael Mothe Chablis, France, 750 ml",
+      "size": "750 ml",
+      "brand": "domaine mickael mothe",
+      "price": "$28.49",
+      "item_id": "items_124301-68857272",
+      "product_id": "68857272",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f9685bec-9aac-4168-99be-2e39aab64475.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature, Rose, France, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$11.09",
+      "item_id": "items_124301-20492657",
+      "product_id": "20492657",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_1e045bf9-a930-4d2a-916e-e6df9c26f376.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kerrygold Dubliner Imported Irish Cheese",
+      "size": "each",
+      "brand": "kerrygold",
+      "price": "$14.79 /pkg (est.)",
+      "item_id": "items_124301-565069",
+      "product_id": "565069",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4301f9ce-66de-417e-a9c7-a88757c43634.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Moscato D'asti, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$10.69",
+      "item_id": "items_124301-29768164",
+      "product_id": "29768164",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_df3d9f75-c461-4fd2-836a-ab9397759a50.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Sauvignon Blanc, New Zealand, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$9.59",
+      "item_id": "items_124301-19232507",
+      "product_id": "19232507",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b8f225fc-39cf-4318-b9a9-2dce3f52992d.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Golden Margarita Wine Cocktail, 1.5 L",
+      "size": "1.5 L",
+      "brand": "kirkland signature",
+      "price": "$10.39",
+      "item_id": "items_124301-27799471",
+      "product_id": "27799471",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_53bedb01-150a-4d9c-9ea6-ed56d8c3ae9e.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Ox Tail",
+      "size": "each",
+      "brand": "kérastase",
+      "price": "$45.81 /pkg (est.)",
+      "item_id": "items_124301-606171",
+      "product_id": "606171",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b1f4889e-a0fb-4b0d-9e0f-5907f886cdc2.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "President Triple Creme Brie, 18 oz",
+      "size": "each",
+      "brand": "président",
+      "price": "$8.04",
+      "item_id": "items_124301-20227961",
+      "product_id": "20227961",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0e968d60-bd4f-4417-9ff6-9099fe2ad79e.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.45/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Pinot Grigio Friuli, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$7.09",
+      "item_id": "items_124301-19232146",
+      "product_id": "19232146",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6f406862-7757-4458-b9fe-a5d097cc0b8a.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Cotes Du Rhone Villages, France, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$9.79",
+      "item_id": "items_124301-19232495",
+      "product_id": "19232495",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f0d3935-b362-488f-a32a-42874b69ab10.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Pinot Noir, Russian River Valley, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$15.49",
+      "item_id": "items_124301-19231222",
+      "product_id": "19231222",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d26c6966-69bc-4aca-8b5f-e8d1602a5c87.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Whitehaven Sauvignon Blanc, New Zealand, 750 ml",
+      "size": "750 ml",
+      "brand": "whitehaven",
+      "price": "$18.19",
+      "item_id": "items_124301-16321307",
+      "product_id": "16321307",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c3d1c412-d51f-494f-b1e6-9004d87f6271.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Emmi Le Gruyere AOP Cheese, 1 lb",
+      "size": "each",
+      "brand": "emmi",
+      "price": "$11.95",
+      "item_id": "items_124301-18164496",
+      "product_id": "18164496",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_80297169-dc0c-417c-a26b-0b1c381dbc48.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Imported French Brie, 21.16 oz",
+      "size": "21.16 oz",
+      "brand": "kirkland signature",
+      "price": "$11.49",
+      "item_id": "items_124301-107482443",
+      "product_id": "107482443",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40d3a991-aaa8-4308-9646-5850c7f18277.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.54/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature USDA Choice Beef Back Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$36.72 /pkg (est.)",
+      "item_id": "items_124301-24620166",
+      "product_id": "24620166",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7e98caa5-b56d-4a29-9c53-cb513d8abd05.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Cabernet Sauvignon, Sonoma County, CA, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$10.09",
+      "item_id": "items_124301-75846085",
+      "product_id": "75846085",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1291e85-e20a-41b2-82e6-177d4a87b9c6.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Premium Pork St. Louis Spare Ribs",
+      "size": "each",
+      "brand": "swift",
+      "price": "$39.32 /pkg (est.)",
+      "item_id": "items_124301-31944",
+      "product_id": "31944",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_78169cd1-20c2-45ca-bacc-9c4a97123204.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Spanish Manchego",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$22.37 /pkg (est.)",
+      "item_id": "items_124301-381957",
+      "product_id": "381957",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7c9e911b-0f71-4424-9953-84b94404b5d8.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature California Vintage Pinot Grigio, 3 L",
+      "size": "3 L",
+      "brand": "kirkland signature",
+      "price": "$17.99",
+      "item_id": "items_124301-21216284",
+      "product_id": "21216284",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7e0b006d-1314-4d27-8e02-db9dab2a8440.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature St Louis Pork Spare Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$27.59 /pkg (est.)",
+      "item_id": "items_124301-20209779",
+      "product_id": "20209779",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b3553fe2-61db-4787-a377-ce18ce5c6e8c.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Brunello Di Montalcino, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$28.29",
+      "item_id": "items_124301-25639574",
+      "product_id": "25639574",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a3710c7c-6ebd-43d6-a5ea-74edf2e3dfb6.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "12 Linajes Crianza Tempranillo, Spain, 750 ml",
+      "size": "750 ml",
+      "brand": "12 linajes",
+      "price": "$19.99",
+      "item_id": "items_124301-24318237",
+      "product_id": "24318237",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0ab420f8-9a1c-486a-a955-98ffa68baa07.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Gouda Cheese",
+      "size": "1 each",
+      "brand": "kirkland signature",
+      "price": "$12.24 /pkg (est.)",
+      "item_id": "items_124301-66914340",
+      "product_id": "66914340",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e6339316-2193-42b5-9476-85ed5b391984.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Malbec Mendoza, Argentina, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$9.09",
+      "item_id": "items_124301-20492669",
+      "product_id": "20492669",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9878c493-8310-4d4b-96d3-605e58bb5f33.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kerrygold Reserve Cheddar, Aged 24 Months",
+      "size": "each",
+      "brand": "kerrygold",
+      "price": "$11.47 /pkg (est.)",
+      "item_id": "items_124301-16462026",
+      "product_id": "16462026",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_416c8a57-199b-42f7-bee4-291a6366fa65.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Premier Cru Chablis, France, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$29.49",
+      "item_id": "items_124301-20492764",
+      "product_id": "20492764",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5734ef52-c87e-479b-aacc-5e68ed63688b.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Santa Margherita Pinot Grigio Alto Adige, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "santa margherita",
+      "price": "$29.99",
+      "item_id": "items_124301-3309201",
+      "product_id": "3309201",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_45df9f31-34e4-425c-a587-4cf35491041a.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Jarlsberg Semi Soft Part-Skim Cheese",
+      "size": "each",
+      "brand": "jarlsberg",
+      "price": "$20.58 /pkg (est.)",
+      "item_id": "items_124301-152588",
+      "product_id": "152588",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2ebd1cff-e162-4249-a506-5bfecf453b3f.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Chablis, France, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$17.99",
+      "item_id": "items_124301-112849673",
+      "product_id": "112849673",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ef25cce0-eade-4fea-85e1-7c64b00dced3.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Coastal Rugged, Mature English Cheddar",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$16.44 /pkg (est.)",
+      "item_id": "items_124301-26817675",
+      "product_id": "26817675",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f06828e-b82f-4ce1-b18d-0562dc33962e.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Cabernet Sauvignon, Napa Valley, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$21.49",
+      "item_id": "items_124301-24712411",
+      "product_id": "24712411",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9239a62a-d52a-41ec-a7ab-940e9c0d0cb2.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Pork St Louis Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$35.89 /pkg (est.)",
+      "item_id": "items_124301-29002156",
+      "product_id": "29002156",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_46a2a856-f21e-47a1-9ad3-3f82d73f9e24.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Chardonnay, Sonoma County, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$10.09",
+      "item_id": "items_124301-19232553",
+      "product_id": "19232553",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d34dc179-3ba3-4b65-87c2-2d80db543392.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Napa Valley Cabernet Sauvignon, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$17.69",
+      "item_id": "items_124301-19232593",
+      "product_id": "19232593",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_22b59782-a808-47ac-b7b0-f69add7e6797.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Pujanza Rioja Vino de Laguardia, Spain, 750 ml",
+      "size": "750 ml",
+      "brand": "pujanza",
+      "price": "$17.99",
+      "item_id": "items_124301-19393828",
+      "product_id": "19393828",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_147ed0ef-35eb-48bb-ac21-db4cfcb3f30e.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Sartori Bellavitano Cabernet Sauvignon Cheese",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$11.07 /pkg (est.)",
+      "item_id": "items_124301-26190895",
+      "product_id": "26190895",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4290a898-40fd-45fe-8a4f-589fb11bec04.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    }
+  ],
+  "raw_text_chars": 8143,
+  "steps": [
+    "05:19:00 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "05:19:01 connected to Bright Data Scraping Browser",
+    "05:19:10 goto https://www.instacart.com/store/costco/s?k=imported beer",
+    "05:19:32 captcha check passed",
+    "05:19:43 dismissed \"Continue\"",
+    "05:19:47 js_houses 60 store API zip 37129 shop 37267 location 124301 retailer costco",
+    "05:19:48 store_set: null",
+    "05:19:48 attempt 2: store not pinned, fresh page",
+    "05:19:51 goto https://www.instacart.com/store/costco/s?k=imported beer",
+    "05:19:59 captcha check passed",
+    "05:20:10 dismissed \"Continue\"",
+    "05:20:15 js_houses 60 store API zip 37129 shop 37267 location 124301 retailer costco",
+    "05:20:16 store_set: null",
+    "05:20:16 js_houses override: 60",
+    "05:20:16 extracted 60 houses; raw text 8143 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Sapporo Premium Beer Cans, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "sapporo",
+      "price": "$31.69",
+      "item_id": "items_124301-57518",
+      "product_id": "57518",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c8f223ba-2a54-458f-822d-4192b22fe4c7.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz oz",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Modelo Especial, 12 fl oz, 24 count",
+      "size": "each",
+      "brand": "modelo",
+      "price": "$44.49",
+      "item_id": "items_124301-16788156",
+      "product_id": "16788156",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_46e07b09-69b2-4f9e-9f49-634838d2f1ff.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 count",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Corona Extra, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "corona",
+      "price": "$46.09",
+      "item_id": "items_124301-16752136",
+      "product_id": "16752136",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9ac72041-7f65-40b4-b604-45b24d6996dd.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Sam Adams Primetime Beers Variety Pack, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "samuel adams",
+      "price": "$48.99",
+      "item_id": "items_124301-62971598",
+      "product_id": "62971598",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4c413006-7cf4-4029-932b-4bf3d302d253.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Bearded Iris Homestyle IPA, 12 fl oz, 12-count",
+      "size": "12 fl oz",
+      "brand": "bearded iris",
+      "price": "$30.99",
+      "item_id": "items_124301-28077200",
+      "product_id": "28077200",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_fbc874f2-ceb7-4d6e-8447-f4eed39f1dc1.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Miller Lite, 12 fl oz, 24 count",
+      "size": "12 fl oz",
+      "brand": "miller",
+      "price": "$33.69",
+      "item_id": "items_124301-3239298",
+      "product_id": "3239298",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_af41a805-d7db-4a2e-9eee-637dffc1375a.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 count",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Coors Light, 12 fl oz, 24 count",
+      "size": "12 fl oz",
+      "brand": "coors",
+      "price": "$33.69",
+      "item_id": "items_124301-16774198",
+      "product_id": "16774198",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bff14fdb-259b-4b0c-a94c-598dccee4a4c.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 count",
+        "12 x 12 fl oz",
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Michelob Ultra, 12 fl oz, 24-count",
+      "size": "12 fl oz",
+      "brand": "michelob",
+      "price": "$40.99",
+      "item_id": "items_124301-125863",
+      "product_id": "125863",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_3e66f4fc-8ecb-40fd-86c5-f83431e00020.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Duckhorn Decoy Cabernet Sauvignon, Napa Valley, 750 ml",
+      "size": "750 ml",
+      "brand": "duckhorn vineyards",
+      "price": "$22.39",
+      "item_id": "items_124301-56610",
+      "product_id": "56610",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9dfdb77d-ef42-4146-a7bb-3b8964e00e60.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Decoy Limited Cabernet Sauvignon, Paso Robles, California, 750 ml",
+      "size": "750 ml",
+      "brand": "decoy",
+      "price": "$22.99",
+      "item_id": "items_124301-51673445",
+      "product_id": "51673445",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_57c81f3b-9217-4609-b7db-af65be2576a0.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Duckhorn Decoy Sauvignon Blanc, California, 750 ml",
+      "size": "750 ml",
+      "brand": "decoy",
+      "price": "$18.49",
+      "item_id": "items_124301-46255",
+      "product_id": "46255",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4249a5a1-a648-4528-b3b9-0f57a5b7f62c.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Hard Seltzer Variety, 12 fl oz, 24-count",
+      "size": "12 oz",
+      "brand": "kirkland signature",
+      "price": "$30.69",
+      "item_id": "items_124301-65276373",
+      "product_id": "65276373",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2059ec83-117a-492b-b6f1-af8937c2ad85.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "24count",
+        "24 x 12 fl oz ",
+        "24 x 12 fl oz",
+        "24 x 12 oz"
+      ]
+    },
+    {
+      "name": "Winter Tales Chocolate Cream Cookie Tin, 24.55 oz, Assorted Colors",
+      "size": "24.55 oz",
+      "brand": "royal dutchies",
+      "price": "$14.82",
+      "item_id": "items_124301-130077255",
+      "product_id": "130077255",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_87c997dd-4e2a-41bc-9156-bd3637e1643c.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.60/oz"
+      ]
+    },
+    {
+      "name": "Fever Tree Ginger Beer, 9.3 fl oz, 12 count",
+      "size": "9.3 fl oz",
+      "brand": "fever-tree",
+      "price": "$13.33",
+      "item_id": "items_124301-18164112",
+      "product_id": "18164112",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5c938937-76b4-4b9d-bbad-499614e9930f.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 count",
+        "12 x 9.3 fl oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Mimosa, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$10.89",
+      "item_id": "items_124301-34659132",
+      "product_id": "34659132",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f212837-54b6-48cd-8e8f-c4cf1d5eb072.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Irish Country Cream, Ireland, 1.5 L",
+      "size": "1.75 L",
+      "brand": "kirkland signature",
+      "price": "$14.99",
+      "item_id": "items_124301-21090441",
+      "product_id": "21090441",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c3290538-bee6-4ca6-adca-81194fb97fa9.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Marin French Cheese Petite Variety Pack, 4 oz, 4-count",
+      "size": "each",
+      "brand": "marin french cheese co.",
+      "price": "$11.49",
+      "item_id": "items_124301-2764755",
+      "product_id": "2764755",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ea7ac42f-8c8e-4060-9deb-b782dd5659be.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "4 x 16 oz",
+        "4 ct",
+        "$0.72/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Prosecco Rose Wine, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$9.89",
+      "item_id": "items_124301-25324690",
+      "product_id": "25324690",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d98f202f-a216-44c4-9000-e55c74ff6587.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "A La Carte Pomegranate Fig Lamb Shanks, 2-count",
+      "size": "each",
+      "brand": "a la carte",
+      "price": "$30.43 /pkg (est.)",
+      "item_id": "items_124301-20713070",
+      "product_id": "20713070",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_574539c9-7401-4ed9-b9dc-9539539555dd.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Original Bratwurst, 14-count, 3.5 lbs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$13.33",
+      "item_id": "items_124301-17088712",
+      "product_id": "17088712",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6f270cf7-1272-43f0-90b4-1944d3eb1150.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Prosecco DOCG, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$10.09",
+      "item_id": "items_124301-19230777",
+      "product_id": "19230777",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_61b1ecef-ac6a-4048-bd9e-adb9b814dac1.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Castillo De Logrono Tempranillo, Rioja, Spain, 750 ml",
+      "size": "750 ml",
+      "brand": "castillo de logrono",
+      "price": "$13.79",
+      "item_id": "items_124301-74515137",
+      "product_id": "74515137",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_194f26cf-3d98-40b2-814e-1a5b57baf39b.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature USDA Choice Beef Back Ribs",
+      "size": "1 each",
+      "brand": "kirkland signature",
+      "price": "$39.88 /pkg (est.)",
+      "item_id": "items_124301-78070378",
+      "product_id": "78070378",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0abf6e4f-63f1-4bc5-8327-bec4064b566c.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Brut Champagne, France, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$31.99",
+      "item_id": "items_124301-19230484",
+      "product_id": "19230484",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2c9a4b20-a671-4d50-925e-73fa2bd1271f.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Domaine Mickael Mothe Chablis, France, 750 ml",
+      "size": "750 ml",
+      "brand": "domaine mickael mothe",
+      "price": "$28.49",
+      "item_id": "items_124301-68857272",
+      "product_id": "68857272",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f9685bec-9aac-4168-99be-2e39aab64475.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature, Rose, France, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$11.09",
+      "item_id": "items_124301-20492657",
+      "product_id": "20492657",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_1e045bf9-a930-4d2a-916e-e6df9c26f376.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kerrygold Dubliner Imported Irish Cheese",
+      "size": "each",
+      "brand": "kerrygold",
+      "price": "$14.79 /pkg (est.)",
+      "item_id": "items_124301-565069",
+      "product_id": "565069",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4301f9ce-66de-417e-a9c7-a88757c43634.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Moscato D'asti, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$10.69",
+      "item_id": "items_124301-29768164",
+      "product_id": "29768164",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_df3d9f75-c461-4fd2-836a-ab9397759a50.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Sauvignon Blanc, New Zealand, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$9.59",
+      "item_id": "items_124301-19232507",
+      "product_id": "19232507",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b8f225fc-39cf-4318-b9a9-2dce3f52992d.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Golden Margarita Wine Cocktail, 1.5 L",
+      "size": "1.5 L",
+      "brand": "kirkland signature",
+      "price": "$10.39",
+      "item_id": "items_124301-27799471",
+      "product_id": "27799471",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_53bedb01-150a-4d9c-9ea6-ed56d8c3ae9e.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Beef Ox Tail",
+      "size": "each",
+      "brand": "kérastase",
+      "price": "$45.81 /pkg (est.)",
+      "item_id": "items_124301-606171",
+      "product_id": "606171",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b1f4889e-a0fb-4b0d-9e0f-5907f886cdc2.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "President Triple Creme Brie, 18 oz",
+      "size": "each",
+      "brand": "président",
+      "price": "$8.04",
+      "item_id": "items_124301-20227961",
+      "product_id": "20227961",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0e968d60-bd4f-4417-9ff6-9099fe2ad79e.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.45/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature Pinot Grigio Friuli, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$7.09",
+      "item_id": "items_124301-19232146",
+      "product_id": "19232146",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_6f406862-7757-4458-b9fe-a5d097cc0b8a.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Cotes Du Rhone Villages, France, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$9.79",
+      "item_id": "items_124301-19232495",
+      "product_id": "19232495",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f0d3935-b362-488f-a32a-42874b69ab10.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Pinot Noir, Russian River Valley, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$15.49",
+      "item_id": "items_124301-19231222",
+      "product_id": "19231222",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d26c6966-69bc-4aca-8b5f-e8d1602a5c87.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Whitehaven Sauvignon Blanc, New Zealand, 750 ml",
+      "size": "750 ml",
+      "brand": "whitehaven",
+      "price": "$18.19",
+      "item_id": "items_124301-16321307",
+      "product_id": "16321307",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_c3d1c412-d51f-494f-b1e6-9004d87f6271.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Emmi Le Gruyere AOP Cheese, 1 lb",
+      "size": "each",
+      "brand": "emmi",
+      "price": "$11.95",
+      "item_id": "items_124301-18164496",
+      "product_id": "18164496",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_80297169-dc0c-417c-a26b-0b1c381dbc48.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Imported French Brie, 21.16 oz",
+      "size": "21.16 oz",
+      "brand": "kirkland signature",
+      "price": "$11.49",
+      "item_id": "items_124301-107482443",
+      "product_id": "107482443",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40d3a991-aaa8-4308-9646-5850c7f18277.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.54/oz"
+      ]
+    },
+    {
+      "name": "Kirkland Signature USDA Choice Beef Back Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$36.72 /pkg (est.)",
+      "item_id": "items_124301-24620166",
+      "product_id": "24620166",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7e98caa5-b56d-4a29-9c53-cb513d8abd05.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Cabernet Sauvignon, Sonoma County, CA, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$10.09",
+      "item_id": "items_124301-75846085",
+      "product_id": "75846085",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f1291e85-e20a-41b2-82e6-177d4a87b9c6.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Premium Pork St. Louis Spare Ribs",
+      "size": "each",
+      "brand": "swift",
+      "price": "$39.32 /pkg (est.)",
+      "item_id": "items_124301-31944",
+      "product_id": "31944",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_78169cd1-20c2-45ca-bacc-9c4a97123204.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Spanish Manchego",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$22.37 /pkg (est.)",
+      "item_id": "items_124301-381957",
+      "product_id": "381957",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7c9e911b-0f71-4424-9953-84b94404b5d8.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature California Vintage Pinot Grigio, 3 L",
+      "size": "3 L",
+      "brand": "kirkland signature",
+      "price": "$17.99",
+      "item_id": "items_124301-21216284",
+      "product_id": "21216284",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_7e0b006d-1314-4d27-8e02-db9dab2a8440.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature St Louis Pork Spare Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$27.59 /pkg (est.)",
+      "item_id": "items_124301-20209779",
+      "product_id": "20209779",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_b3553fe2-61db-4787-a377-ce18ce5c6e8c.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Brunello Di Montalcino, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$28.29",
+      "item_id": "items_124301-25639574",
+      "product_id": "25639574",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_a3710c7c-6ebd-43d6-a5ea-74edf2e3dfb6.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "12 Linajes Crianza Tempranillo, Spain, 750 ml",
+      "size": "750 ml",
+      "brand": "12 linajes",
+      "price": "$19.99",
+      "item_id": "items_124301-24318237",
+      "product_id": "24318237",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0ab420f8-9a1c-486a-a955-98ffa68baa07.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Gouda Cheese",
+      "size": "1 each",
+      "brand": "kirkland signature",
+      "price": "$12.24 /pkg (est.)",
+      "item_id": "items_124301-66914340",
+      "product_id": "66914340",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_e6339316-2193-42b5-9476-85ed5b391984.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Malbec Mendoza, Argentina, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$9.09",
+      "item_id": "items_124301-20492669",
+      "product_id": "20492669",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9878c493-8310-4d4b-96d3-605e58bb5f33.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kerrygold Reserve Cheddar, Aged 24 Months",
+      "size": "each",
+      "brand": "kerrygold",
+      "price": "$11.47 /pkg (est.)",
+      "item_id": "items_124301-16462026",
+      "product_id": "16462026",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_416c8a57-199b-42f7-bee4-291a6366fa65.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Premier Cru Chablis, France, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$29.49",
+      "item_id": "items_124301-20492764",
+      "product_id": "20492764",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_5734ef52-c87e-479b-aacc-5e68ed63688b.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Santa Margherita Pinot Grigio Alto Adige, Italy, 750 ml",
+      "size": "750 ml",
+      "brand": "santa margherita",
+      "price": "$29.99",
+      "item_id": "items_124301-3309201",
+      "product_id": "3309201",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_45df9f31-34e4-425c-a587-4cf35491041a.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Jarlsberg Semi Soft Part-Skim Cheese",
+      "size": "each",
+      "brand": "jarlsberg",
+      "price": "$20.58 /pkg (est.)",
+      "item_id": "items_124301-152588",
+      "product_id": "152588",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2ebd1cff-e162-4249-a506-5bfecf453b3f.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Chablis, France, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$17.99",
+      "item_id": "items_124301-112849673",
+      "product_id": "112849673",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ef25cce0-eade-4fea-85e1-7c64b00dced3.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Coastal Rugged, Mature English Cheddar",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$16.44 /pkg (est.)",
+      "item_id": "items_124301-26817675",
+      "product_id": "26817675",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f06828e-b82f-4ce1-b18d-0562dc33962e.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Cabernet Sauvignon, Napa Valley, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$21.49",
+      "item_id": "items_124301-24712411",
+      "product_id": "24712411",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_9239a62a-d52a-41ec-a7ab-940e9c0d0cb2.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Pork St Louis Ribs",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$35.89 /pkg (est.)",
+      "item_id": "items_124301-29002156",
+      "product_id": "29002156",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_46a2a856-f21e-47a1-9ad3-3f82d73f9e24.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Chardonnay, Sonoma County, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$10.09",
+      "item_id": "items_124301-19232553",
+      "product_id": "19232553",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d34dc179-3ba3-4b65-87c2-2d80db543392.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Napa Valley Cabernet Sauvignon, 750 ml",
+      "size": "750 ml",
+      "brand": "kirkland signature",
+      "price": "$17.69",
+      "item_id": "items_124301-19232593",
+      "product_id": "19232593",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_22b59782-a808-47ac-b7b0-f69add7e6797.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    },
+    {
+      "name": "Pujanza Rioja Vino de Laguardia, Spain, 750 ml",
+      "size": "750 ml",
+      "brand": "pujanza",
+      "price": "$17.99",
+      "item_id": "items_124301-19393828",
+      "product_id": "19393828",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_147ed0ef-35eb-48bb-ac21-db4cfcb3f30e.jpg",
+      "availability": "inStock",
+      "hints": []
+    },
+    {
+      "name": "Kirkland Signature Sartori Bellavitano Cabernet Sauvignon Cheese",
+      "size": "each",
+      "brand": "kirkland signature",
+      "price": "$11.07 /pkg (est.)",
+      "item_id": "items_124301-26190895",
+      "product_id": "26190895",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4290a898-40fd-45fe-8a4f-589fb11bec04.jpg",
+      "availability": "highlyInStock",
+      "hints": []
+    }
+  ],
+  "js_store": "API zip 37129 shop 37267 location 124301 retailer costco",
+  "js_debug": "DefaultShop 200 1643 | matched costco | SearchResultsPlacements 200 168824 | shop 37267 loc 124301 zone 541 ids 60 | Items 200 276515 | Items 200 274536",
+  "houses_text": 11,
+  "houses_page": 58
+}

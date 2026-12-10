@@ -1,0 +1,888 @@
+{
+ "block_id": "travla/premium-import@kroger-api-charlotte",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "premium-import",
+ "pulled_at": "2026-12-10T06:02:09.716Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "28027",
+ "store_set": "HART Harris Teeter - Coddle Creek Market (09700068) 358 George W Liles Pkwy NW Concord 28027",
+ "houses": [
+  {
+   "name": "Amstel Light Import Lager Beer",
+   "brand": "Amstel Light",
+   "upc": "0007289010016",
+   "product_id": "0007289010016",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007289010016",
+   "link": "https://www.kroger.com/p/amstel-light-import-lager-beer/0007289010016?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Bitburger® Premium Pils Imported Beer",
+   "brand": "Bitburger",
+   "upc": "0002050700011",
+   "product_id": "0002050700011",
+   "size": "4 cans / 16.9 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0002050700011",
+   "link": "https://www.kroger.com/p/bitburger-premium-pils-imported-beer/0002050700011?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Heineken Original Import Lager Beer",
+   "brand": "Heineken",
+   "upc": "0007289000016",
+   "product_id": "0007289000016",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007289000016",
+   "link": "https://www.kroger.com/p/heineken-original-import-lager-beer/0007289000016?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Modelo Chelada Especial Mexican Import Flavored Beer",
+   "brand": "Modelo",
+   "upc": "0008066095796",
+   "product_id": "0008066095796",
+   "size": "24 fl oz",
+   "price": "$3",
+   "regular_price": 3,
+   "promo_price": null,
+   "availability": "",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008066095796",
+   "link": "https://www.kroger.com/p/modelo-chelada-especial-mexican-import-flavored-beer/0008066095796?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Pacifico Clara Mexican Lager Import Beer",
+   "brand": "Pacifico Clara",
+   "upc": "0003354495031",
+   "product_id": "0003354495031",
+   "size": "12 cans / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354495031",
+   "link": "https://www.kroger.com/p/pacifico-clara-mexican-lager-import-beer/0003354495031?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Heineken Original Import Lager Beer",
+   "brand": "Heineken",
+   "upc": "0007289000011",
+   "product_id": "0007289000011",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007289000011",
+   "link": "https://www.kroger.com/p/heineken-original-import-lager-beer/0007289000011?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Heineken Original Import Lager Beer",
+   "brand": "Heineken",
+   "upc": "0007289000083",
+   "product_id": "0007289000083",
+   "size": "4 cans / 16 fl oz",
+   "price": "$7.99",
+   "regular_price": 7.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007289000083",
+   "link": "https://www.kroger.com/p/heineken-original-import-lager-beer/0007289000083?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Heineken Original Import Lager Beer",
+   "brand": "Heineken",
+   "upc": "0007289000119",
+   "product_id": "0007289000119",
+   "size": "24 fl oz",
+   "price": "$3",
+   "regular_price": 3,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007289000119",
+   "link": "https://www.kroger.com/p/heineken-original-import-lager-beer/0007289000119?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Modelo Oro Mexican Lager Import Light Beer",
+   "brand": "Modelo",
+   "upc": "0003354400162",
+   "product_id": "0003354400162",
+   "size": "12 cans / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 15.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400162",
+   "link": "https://www.kroger.com/p/modelo-oro-mexican-lager-import-light-beer/0003354400162?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Heineken Original Import Lager Beer, 12 Pack, 12 fl oz Cans",
+   "brand": "Heineken",
+   "upc": "0007289000020",
+   "product_id": "0007289000020",
+   "size": "12 cans / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007289000020",
+   "link": "https://www.kroger.com/p/heineken-original-import-lager-beer-12-pack-12-fl-oz-cans/0007289000020?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Corona Premier Mexican Lager Import Light Beer",
+   "brand": "Corona",
+   "upc": "0003354400156",
+   "product_id": "0003354400156",
+   "size": "24 cans / 12 fl oz",
+   "price": "$21.99",
+   "regular_price": 21.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400156",
+   "link": "https://www.kroger.com/p/corona-premier-mexican-lager-import-light-beer/0003354400156?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Modelo Noche Especial Amber Lager Mexican Import Beer",
+   "brand": "Modelo",
+   "upc": "0003354400281",
+   "product_id": "0003354400281",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400281",
+   "link": "https://www.kroger.com/p/modelo-noche-especial-amber-lager-mexican-import-beer/0003354400281?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Modelo Oro Mexican Lager Import Light Beer",
+   "brand": "Modelo",
+   "upc": "0003354400248",
+   "product_id": "0003354400248",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 15.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400248",
+   "link": "https://www.kroger.com/p/modelo-oro-mexican-lager-import-light-beer/0003354400248?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Modelo Negra Amber Lager Mexican Import Beer",
+   "brand": "Modelo",
+   "upc": "0003354400254",
+   "product_id": "0003354400254",
+   "size": "12 cans / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400254",
+   "link": "https://www.kroger.com/p/modelo-negra-amber-lager-mexican-import-beer/0003354400254?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Modelo Chelada Variety Pack Mexican Import Flavored Beer",
+   "brand": "Modelo",
+   "upc": "0003354400177",
+   "product_id": "0003354400177",
+   "size": "12 cans / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400177",
+   "link": "https://www.kroger.com/p/modelo-chelada-variety-pack-mexican-import-flavored-beer/0003354400177?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Corona Sunbrew Citrus Cerveza Mexican Import Beer",
+   "brand": "Corona",
+   "upc": "0003354400242",
+   "product_id": "0003354400242",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400242",
+   "link": "https://www.kroger.com/p/corona-sunbrew-citrus-cerveza-mexican-import-beer/0003354400242?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Modelo Chelada Limón y Sal Mexican Import Flavored Beer",
+   "brand": "Modelo",
+   "upc": "0003354400130",
+   "product_id": "0003354400130",
+   "size": "12 cans / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400130",
+   "link": "https://www.kroger.com/p/modelo-chelada-lim-n-y-sal-mexican-import-flavored-beer/0003354400130?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Corona® Sunbrew Citrus Cerveza Mexican Import Beer",
+   "brand": "Corona",
+   "upc": "0003354400264",
+   "product_id": "0003354400264",
+   "size": "12 cans / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400264",
+   "link": "https://www.kroger.com/p/corona-sunbrew-citrus-cerveza-mexican-import-beer/0003354400264?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Heineken Original Import Lager Beer",
+   "brand": "Heineken",
+   "upc": "0007289000152",
+   "product_id": "0007289000152",
+   "size": "18 bottles / 12 fl oz",
+   "price": "$24.99",
+   "regular_price": 24.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007289000152",
+   "link": "https://www.kroger.com/p/heineken-original-import-lager-beer/0007289000152?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Modelo Chelada Especial Mexican Import Flavored Beer",
+   "brand": "Modelo",
+   "upc": "0003354400188",
+   "product_id": "0003354400188",
+   "size": "12 cans / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400188",
+   "link": "https://www.kroger.com/p/modelo-chelada-especial-mexican-import-flavored-beer/0003354400188?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Modelo Especial Modelito Mexican Lager Import Beer",
+   "brand": "Modelo",
+   "upc": "0003354400021",
+   "product_id": "0003354400021",
+   "size": "24 bottles / 7 fl oz",
+   "price": "$24.99",
+   "regular_price": 24.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400021",
+   "link": "https://www.kroger.com/p/modelo-especial-modelito-mexican-lager-import-beer/0003354400021?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Corona Sunbrew Citrus Cerveza Mexican Import Beer",
+   "brand": "Corona",
+   "upc": "0003354400238",
+   "product_id": "0003354400238",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400238",
+   "link": "https://www.kroger.com/p/corona-sunbrew-citrus-cerveza-mexican-import-beer/0003354400238?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Heineken Light Import Lager Beer",
+   "brand": "Heineken",
+   "upc": "0007289000159",
+   "product_id": "0007289000159",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007289000159",
+   "link": "https://www.kroger.com/p/heineken-light-import-lager-beer/0007289000159?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Heineken Silver Import Lager Beer",
+   "brand": "Heineken",
+   "upc": "0007289000666",
+   "product_id": "0007289000666",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007289000666",
+   "link": "https://www.kroger.com/p/heineken-silver-import-lager-beer/0007289000666?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Stella Artois Premium Lager Beer",
+   "brand": "Stella Artois",
+   "upc": "0001820020249",
+   "product_id": "0001820020249",
+   "size": "12 cans / 12 fl oz",
+   "price": "$16.99",
+   "regular_price": 16.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820020249",
+   "link": "https://www.kroger.com/p/stella-artois-premium-lager-beer/0001820020249?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Sapporo Premium Beer",
+   "brand": "Sapporo",
+   "upc": "0008797504350",
+   "product_id": "0008797504350",
+   "size": "12 ct / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 15.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008797504350",
+   "link": "https://www.kroger.com/p/sapporo-premium-beer/0008797504350?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Sapporo Premium Beer",
+   "brand": "Sapporo",
+   "upc": "0008797501350",
+   "product_id": "0008797501350",
+   "size": "6 pk / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008797501350",
+   "link": "https://www.kroger.com/p/sapporo-premium-beer/0008797501350?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Stella Artois Premium Lager Beer",
+   "brand": "Stella Artois",
+   "upc": "0001820026124",
+   "product_id": "0001820026124",
+   "size": "25 fl oz",
+   "price": "$3.5",
+   "regular_price": 3.5,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820026124",
+   "link": "https://www.kroger.com/p/stella-artois-premium-lager-beer/0001820026124?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Kirin Ichiban Premium Beer",
+   "brand": "Kirin Ichiban",
+   "upc": "0004006317546",
+   "product_id": "0004006317546",
+   "size": "6 pk / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0004006317546",
+   "link": "https://www.kroger.com/p/kirin-ichiban-premium-beer/0004006317546?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Red Stripe® Lager Beer 4 Pack 16 fl oz Cans",
+   "brand": "Red Stripe",
+   "upc": "0008382056802",
+   "product_id": "0008382056802",
+   "size": "4 cans / 16 fl oz",
+   "price": "$7.99",
+   "regular_price": 7.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008382056802",
+   "link": "https://www.kroger.com/p/red-stripe-lager-beer-4-pack-16-fl-oz-cans/0008382056802?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Stella Artois Premium Beer",
+   "brand": "Stella Artois",
+   "upc": "0078615000014",
+   "product_id": "0078615000014",
+   "size": "12 bottles / 11.2 fl oz",
+   "price": "$16.99",
+   "regular_price": 16.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0078615000014",
+   "link": "https://www.kroger.com/p/stella-artois-premium-beer/0078615000014?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Stella Artois Premium Beer",
+   "brand": "Stella Artois",
+   "upc": "0078615000001",
+   "product_id": "0078615000001",
+   "size": "6 bottles / 11.2 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0078615000001",
+   "link": "https://www.kroger.com/p/stella-artois-premium-beer/0078615000001?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Paulaner Hefe-Weizen Munich Wheat Beer",
+   "brand": "Paulaner",
+   "upc": "0008015711264",
+   "product_id": "0008015711264",
+   "size": "4 cans / 16.9 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008015711264",
+   "link": "https://www.kroger.com/p/paulaner-hefe-weizen-munich-wheat-beer/0008015711264?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Stella Artois Premium Lager Beer",
+   "brand": "Stella Artois",
+   "upc": "0001820020320",
+   "product_id": "0001820020320",
+   "size": "4 cans / 16 fl oz",
+   "price": "$7.99",
+   "regular_price": 7.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820020320",
+   "link": "https://www.kroger.com/p/stella-artois-premium-lager-beer/0001820020320?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Dos Equis Chelada Lime & Salt Mexican Lager Beer",
+   "brand": "Cervezas",
+   "upc": "0008982630043",
+   "product_id": "0008982630043",
+   "size": "12 cans / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008982630043",
+   "link": "https://www.kroger.com/p/dos-equis-chelada-lime-salt-mexican-lager-beer/0008982630043?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Murphy's® Stout Beer 4 Pack 14.9 fl oz Cans",
+   "brand": "Murphy's",
+   "upc": "0008834510140",
+   "product_id": "0008834510140",
+   "size": "4 cans / 14.9 fl oz",
+   "price": "$6.99",
+   "regular_price": 6.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008834510140",
+   "link": "https://www.kroger.com/p/murphy-s-stout-beer-4-pack-14-9-fl-oz-cans/0008834510140?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Harp Lager Beer",
+   "brand": "Harp Lager",
+   "upc": "0008382023491",
+   "product_id": "0008382023491",
+   "size": "4 - 14.9 fl oz",
+   "price": "$8.99",
+   "regular_price": 8.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008382023491",
+   "link": "https://www.kroger.com/p/harp-lager-beer/0008382023491?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Peroni Nastro Azzurro Italian-Style Lager Beer",
+   "brand": "Peroni",
+   "upc": "0018195400102",
+   "product_id": "0018195400102",
+   "size": "12 cans / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0018195400102",
+   "link": "https://www.kroger.com/p/peroni-nastro-azzurro-italian-style-lager-beer/0018195400102?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Paulaner Munchner Lager",
+   "brand": "Paulaner",
+   "upc": "0008015731164",
+   "product_id": "0008015731164",
+   "size": "4 cans / 16.9 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008015731164",
+   "link": "https://www.kroger.com/p/paulaner-munchner-lager/0008015731164?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "La Chouffe Golden Ale Import Beer 4pk Cans",
+   "brand": "La Chouffe",
+   "upc": "0008370680313",
+   "product_id": "0008370680313",
+   "size": "4 cans / 16.9 fl oz",
+   "price": "$16.99",
+   "regular_price": 16.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008370680313",
+   "link": "https://www.kroger.com/p/la-chouffe-golden-ale-import-beer-4pk-cans/0008370680313?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Resident Culture Island Time Mexican Style Lager",
+   "brand": "Resident Culture Brewing",
+   "upc": "0067297534422",
+   "product_id": "0067297534422",
+   "size": "4 cans / 16 fl oz",
+   "price": "$11.99",
+   "regular_price": 11.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage",
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0067297534422",
+   "link": "https://www.kroger.com/p/resident-culture-island-time-mexican-style-lager/0067297534422?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Guinness 0 Draught Non-Alcoholic Import Beer",
+   "brand": "Guinness",
+   "upc": "0008382012534",
+   "product_id": "0008382012534",
+   "size": "4 - 14.9 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0008382012534",
+   "link": "https://www.kroger.com/p/guinness-0-draught-non-alcoholic-import-beer/0008382012534?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Peroni 0.0 Non Alcoholic Italian Import Beer",
+   "brand": "Peroni",
+   "upc": "0018195400107",
+   "product_id": "0018195400107",
+   "size": "6 bottles / 330 ml",
+   "price": "$11.99",
+   "regular_price": 11.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0018195400107",
+   "link": "https://www.kroger.com/p/peroni-0-0-non-alcoholic-italian-import-beer/0018195400107?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Heineken 0.0 Non-Alcoholic Beer",
+   "brand": "Heineken",
+   "upc": "0007289000621",
+   "product_id": "0007289000621",
+   "size": "6 bottles / 11.2 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007289000621",
+   "link": "https://www.kroger.com/p/heineken-0-0-non-alcoholic-beer/0007289000621?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Stella Artois 0.0 Non-Alcoholic Lager Beer",
+   "brand": "Stella Artois",
+   "upc": "0001820020313",
+   "product_id": "0001820020313",
+   "size": "6 bottle / 11.2 fl. oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820020313",
+   "link": "https://www.kroger.com/p/stella-artois-0-0-non-alcoholic-lager-beer/0001820020313?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Corona Non-Alcoholic Malt Beverage Mexican Import Brew",
+   "brand": "Corona",
+   "upc": "0003354400184",
+   "product_id": "0003354400184",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 9.99,
+   "promo_price": null,
+   "availability": "",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400184",
+   "link": "https://www.kroger.com/p/corona-non-alcoholic-malt-beverage-mexican-import-brew/0003354400184?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Heineken 0.0 Non-Alcoholic Beer",
+   "brand": "Heineken",
+   "upc": "0007289000654",
+   "product_id": "0007289000654",
+   "size": "12 cans / 11.2 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007289000654",
+   "link": "https://www.kroger.com/p/heineken-0-0-non-alcoholic-beer/0007289000654?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Heineken 0.0 Non-Alcoholic Beer",
+   "brand": "Heineken",
+   "upc": "0007289000703",
+   "product_id": "0007289000703",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007289000703",
+   "link": "https://www.kroger.com/p/heineken-0-0-non-alcoholic-beer/0007289000703?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Corona Non-Alcoholic Malt Beverage Mexican Import Brew",
+   "brand": "Corona®",
+   "upc": "0003354400261",
+   "product_id": "0003354400261",
+   "size": "12 bottles / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400261",
+   "link": "https://www.kroger.com/p/corona-non-alcoholic-malt-beverage-mexican-import-brew/0003354400261?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Stella Artois 0.0 Non-Alcoholic Lager Beer",
+   "brand": "Stella Artois",
+   "upc": "0001820020420",
+   "product_id": "0001820020420",
+   "size": "12 / 12 fl. oz",
+   "price": "$16.99",
+   "regular_price": 16.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0001820020420",
+   "link": "https://www.kroger.com/p/stella-artois-0-0-non-alcoholic-lager-beer/0001820020420?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Corona Non-Alcoholic Malt Beverage Mexican Import Brew",
+   "brand": "Corona",
+   "upc": "0003354400226",
+   "product_id": "0003354400226",
+   "size": "12 cans / 12 fl oz",
+   "price": "$17.99",
+   "regular_price": 17.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0003354400226",
+   "link": "https://www.kroger.com/p/corona-non-alcoholic-malt-beverage-mexican-import-brew/0003354400226?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "06:02:10 locations near 28027: 50 chains=HART|KROGER",
+  "06:02:10 store HART Harris Teeter - Coddle Creek Market (09700068) 358 George W Liles Pkwy NW Concord 28027",
+  "06:02:10 products start=0: 50",
+  "06:02:11 products start=50: 1",
+  "06:02:11 extracted 51 houses"
+ ],
+ "error": null
+}
