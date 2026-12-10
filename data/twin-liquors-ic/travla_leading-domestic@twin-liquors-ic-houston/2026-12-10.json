@@ -1,0 +1,19 @@
+{
+  "block_id": "travla/leading-domestic@twin-liquors-ic-houston",
+  "retailer": "twin-liquors-ic",
+  "zip": "beer",
+  "neighborhood": "leading-domestic",
+  "pulled_at": "2026-12-10T16:24:17.676Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "77007",
+  "store_set": null,
+  "url_final": null,
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "16:24:17 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:24:18 ERROR Error: browserType.connectOverCDP: Target page, context or browser has been closed\nBrowser logs:\n\ninternal server error (browser_in_use)\n\nCall log:\n  - <ws connecting> wss://brd-customer-hl_517ded2d-zone-mcp_browser-country-us:v1y5qdce0msm@brd.superproxy.io:9222/\n  - <ws connected> wss://brd-customer-hl_517ded2d-zone-mcp_browser-country-us:v1y5qdce0msm@brd.superproxy.io:9222/\n  - <ws disconnected> wss://brd-customer-hl_517ded2d-zone-mcp_browser-country-us:v1y5qdce0msm@brd.superproxy.io:9222/ cod"
+  ],
+  "error": "Error: browserType.connectOverCDP: Target page, context or browser has been closed\nBrowser logs:\n\ninternal server error (browser_in_use)\n\nCall log:\n  - <ws connecting> wss://brd-customer-hl_517ded2d-zone-mcp_browser-country-us:v1y5qdce0msm@brd.superproxy.io:9222/\n  - <ws connected> wss://brd-customer-hl_517ded2d-zone-mcp_browser-country-us:v1y5qdce0msm@brd.superproxy.io:9222/\n  - <ws disconnected> wss://brd-customer-hl_517ded2d-zone-mcp_browser-country-us:v1y5qdce0msm@brd.superproxy.io:9222/ cod"
+}

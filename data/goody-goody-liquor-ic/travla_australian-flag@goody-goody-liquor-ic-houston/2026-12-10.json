@@ -1,0 +1,22 @@
+{
+  "block_id": "travla/australian-flag@goody-goody-liquor-ic-houston",
+  "retailer": "goody-goody-liquor-ic",
+  "zip": "beer",
+  "neighborhood": "australian-flag",
+  "pulled_at": "2026-12-10T17:34:24.697Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "77007",
+  "store_set": null,
+  "url_final": "about:blank",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "17:34:24 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "17:34:25 connected to Bright Data Scraping Browser",
+    "17:34:46 step failed (Error: page.goto: Protocol error (Page.navigate): Proxy Connect Timeout (proxy_t), will retry recipe",
+    "17:39:25 store_js failed Error: page.evaluate: Target page, context or browser has be",
+    "17:39:25 ERROR Error: page.evaluate: Target page, context or browser has been closed"
+  ],
+  "error": "Error: page.evaluate: Target page, context or browser has been closed"
+}

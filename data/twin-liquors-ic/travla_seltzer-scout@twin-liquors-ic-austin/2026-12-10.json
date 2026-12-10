@@ -1,0 +1,20 @@
+{
+  "block_id": "travla/seltzer-scout@twin-liquors-ic-austin",
+  "retailer": "twin-liquors-ic",
+  "zip": "beer",
+  "neighborhood": "seltzer-scout",
+  "pulled_at": "2026-12-10T16:03:37.195Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "78704",
+  "store_set": null,
+  "url_final": null,
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "16:03:37 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:03:38 connected to Bright Data Scraping Browser",
+    "16:03:39 ERROR Error: browser.newPage: Target page, context or browser has been closed"
+  ],
+  "error": "Error: browser.newPage: Target page, context or browser has been closed"
+}

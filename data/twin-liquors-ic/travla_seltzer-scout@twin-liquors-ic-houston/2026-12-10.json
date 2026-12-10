@@ -1,0 +1,24 @@
+{
+  "block_id": "travla/seltzer-scout@twin-liquors-ic-houston",
+  "retailer": "twin-liquors-ic",
+  "zip": "beer",
+  "neighborhood": "seltzer-scout",
+  "pulled_at": "2026-12-10T16:27:12.657Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "77007",
+  "store_set": null,
+  "url_final": "chrome-error://chromewebdata/",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "16:27:12 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:27:13 connected to Bright Data Scraping Browser",
+    "16:28:17 step failed (Error: page.goto: net::ERR_TIMED_OUT at https://www.instacart.com/store/twin-liq), will retry recipe",
+    "16:28:17 store_js failed Error: page.evaluate: Execution context was destroyed, most ",
+    "16:28:18 store_set: null",
+    "16:28:18 attempt 2: store not pinned, fresh page",
+    "16:29:29 ERROR Error: page.goto: net::ERR_CONNECTION_CLOSED at https://www.instacart.com/store/twin-liquors/s?k=hard%20seltzer\nCall log:\n  - navigating to \"https://www.instacart.com/store/twin-liquors/s?k=hard%20seltzer\", waiting until \"domcontentloaded\"\n"
+  ],
+  "error": "Error: page.goto: net::ERR_CONNECTION_CLOSED at https://www.instacart.com/store/twin-liquors/s?k=hard%20seltzer\nCall log:\n  - navigating to \"https://www.instacart.com/store/twin-liquors/s?k=hard%20seltzer\", waiting until \"domcontentloaded\"\n"
+}
