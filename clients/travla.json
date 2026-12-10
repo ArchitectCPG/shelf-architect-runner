@@ -454,6 +454,204 @@
    "state": "MI",
    "setting": "suburban",
    "note": "National wave 3, pinned to Macomb MI"
+  },
+  "rochester-ny": {
+   "zip": "14580",
+   "store_expect": "Webster|Penfield|Rochester|Fairport|\\b14[4-6]\\d{2}\\b",
+   "lat": 43.21,
+   "lng": -77.43,
+   "state": "NY",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Webster NY"
+  },
+  "cherry-hill-nj": {
+   "zip": "08003",
+   "store_expect": "Cherry Hill|Marlton|Mount Laurel|Voorhees|\\b08[01]\\d{2}\\b",
+   "lat": 39.88,
+   "lng": -74.97,
+   "state": "NJ",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Cherry Hill NJ"
+  },
+  "lancaster-pa": {
+   "zip": "17601",
+   "store_expect": "Lancaster|Lititz|Manheim|Ephrata|\\b17[56]\\d{2}\\b",
+   "lat": 40.07,
+   "lng": -76.31,
+   "state": "PA",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Lancaster PA"
+  },
+  "laurel-md": {
+   "zip": "20707",
+   "store_expect": "Laurel|Columbia|Bowie|Beltsville|\\b20[78]\\d{2}\\b",
+   "lat": 39.1,
+   "lng": -76.86,
+   "state": "MD",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Laurel MD"
+  },
+  "wilmington-de": {
+   "zip": "19703",
+   "store_expect": "Claymont|Wilmington|Newark|\\b19[78]\\d{2}\\b",
+   "lat": 39.8,
+   "lng": -75.46,
+   "state": "DE",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Claymont DE"
+  },
+  "washington-dc": {
+   "zip": "20002",
+   "store_expect": "Washington|\\b200\\d{2}\\b",
+   "lat": 38.9,
+   "lng": -76.98,
+   "state": "DC",
+   "setting": "urban-suburban",
+   "note": "National wave 4, pinned to Washington DC, city pin (no suburb inside DC)"
+  },
+  "manchester-ct": {
+   "zip": "06042",
+   "store_expect": "Manchester|Vernon|South Windsor|Glastonbury|\\b06[01]\\d{2}\\b",
+   "lat": 41.78,
+   "lng": -72.52,
+   "state": "CT",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Manchester CT"
+  },
+  "shrewsbury-ma": {
+   "zip": "01545",
+   "store_expect": "Shrewsbury|Northborough|Westborough|Worcester|\\b01[5-7]\\d{2}\\b",
+   "lat": 42.29,
+   "lng": -71.71,
+   "state": "MA",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Shrewsbury MA"
+  },
+  "warwick-ri": {
+   "zip": "02886",
+   "store_expect": "Warwick|Cranston|West Warwick|\\b028\\d{2}\\b",
+   "lat": 41.7,
+   "lng": -71.45,
+   "state": "RI",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Warwick RI"
+  },
+  "nashua-nh": {
+   "zip": "03060",
+   "store_expect": "Nashua|Hudson|Merrimack|\\b030\\d{2}\\b",
+   "lat": 42.75,
+   "lng": -71.47,
+   "state": "NH",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Nashua NH"
+  },
+  "williston-vt": {
+   "zip": "05495",
+   "store_expect": "Williston|Burlington|Essex|Colchester|\\b054\\d{2}\\b",
+   "lat": 44.44,
+   "lng": -73.07,
+   "state": "VT",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Williston VT"
+  },
+  "scarborough-me": {
+   "zip": "04074",
+   "store_expect": "Scarborough|Portland|Westbrook|Saco|\\b04[01]\\d{2}\\b",
+   "lat": 43.58,
+   "lng": -70.32,
+   "state": "ME",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Scarborough ME"
+  },
+  "bossier-city-la": {
+   "zip": "71111",
+   "store_expect": "Bossier|Shreveport|\\b71[01]\\d{2}\\b",
+   "lat": 32.55,
+   "lng": -93.71,
+   "state": "LA",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Bossier City LA"
+  },
+  "denham-springs-la": {
+   "zip": "70726",
+   "store_expect": "Denham Springs|Baton Rouge|Walker|\\b70[78]\\d{2}\\b",
+   "lat": 30.47,
+   "lng": -90.95,
+   "state": "LA",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Denham Springs LA"
+  },
+  "ankeny-ia": {
+   "zip": "50023",
+   "store_expect": "Ankeny|Des Moines|Altoona|Johnston|\\b50[0-3]\\d{2}\\b",
+   "lat": 41.73,
+   "lng": -93.6,
+   "state": "IA",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Ankeny IA"
+  },
+  "billings-mt": {
+   "zip": "59102",
+   "store_expect": "Billings|Laurel|\\b59[01]\\d{2}\\b",
+   "lat": 45.78,
+   "lng": -108.57,
+   "state": "MT",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Billings MT"
+  },
+  "cheyenne-wy": {
+   "zip": "82009",
+   "store_expect": "Cheyenne|\\b82[0]\\d{2}\\b",
+   "lat": 41.16,
+   "lng": -104.8,
+   "state": "WY",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Cheyenne WY"
+  },
+  "west-fargo-nd": {
+   "zip": "58078",
+   "store_expect": "West Fargo|Fargo|Moorhead|\\b58[01]\\d{2}\\b",
+   "lat": 46.87,
+   "lng": -96.9,
+   "state": "ND",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to West Fargo ND"
+  },
+  "sioux-falls-sd": {
+   "zip": "57108",
+   "store_expect": "Sioux Falls|Harrisburg|Tea|\\b57[01]\\d{2}\\b",
+   "lat": 43.49,
+   "lng": -96.73,
+   "state": "SD",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Sioux Falls SD, south side"
+  },
+  "wasilla-ak": {
+   "zip": "99654",
+   "store_expect": "Wasilla|Palmer|Anchorage|Eagle River|\\b99[56]\\d{2}\\b",
+   "lat": 61.58,
+   "lng": -149.44,
+   "state": "AK",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Wasilla AK"
+  },
+  "kapolei-hi": {
+   "zip": "96707",
+   "store_expect": "Kapolei|Ewa|Waipahu|Pearl City|\\b96[78]\\d{2}\\b",
+   "lat": 21.33,
+   "lng": -158.08,
+   "state": "HI",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to Kapolei HI"
+  },
+  "ofallon-mo": {
+   "zip": "63366",
+   "store_expect": "O'Fallon|St\\.? Peters|St\\.? Charles|Wentzville|\\b63[0-3]\\d{2}\\b",
+   "lat": 38.81,
+   "lng": -90.7,
+   "state": "MO",
+   "setting": "suburban",
+   "note": "National wave 4, pinned to O'Fallon MO (St Louis suburb)"
   }
  },
  "department": "beer",
@@ -1859,6 +2057,960 @@
    "slug": "total-wine-more",
    "market": "detroit",
    "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "rochester-ny",
+   "brand_check": false,
+   "banner": "wegmans-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "wegmans",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "rochester-ny",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "rochester-ny",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "rochester-ny",
+   "brand_check": false,
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "cherry-hill-nj",
+   "brand_check": false,
+   "banner": "shoprite-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "shoprite",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "cherry-hill-nj",
+   "brand_check": false,
+   "banner": "wegmans-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "wegmans",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "cherry-hill-nj",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "cherry-hill-nj",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "cherry-hill-nj",
+   "brand_check": false,
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "lancaster-pa",
+   "brand_check": false,
+   "banner": "wegmans-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "wegmans",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "lancaster-pa",
+   "brand_check": false,
+   "banner": "weis-markets-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "weis-markets",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "lancaster-pa",
+   "brand_check": false,
+   "banner": "giant-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "giant",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "lancaster-pa",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "lancaster-pa",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "laurel-md",
+   "brand_check": false,
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Harris Teeter",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "laurel-md",
+   "brand_check": false,
+   "banner": "giant-food-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "giant-food",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "laurel-md",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "laurel-md",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "laurel-md",
+   "brand_check": false,
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "wilmington-de",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "wilmington-de",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "wilmington-de",
+   "brand_check": false,
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "wilmington-de",
+   "brand_check": false,
+   "banner": "acme-markets-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "acme-markets",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "washington-dc",
+   "brand_check": false,
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Harris Teeter",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "washington-dc",
+   "brand_check": false,
+   "banner": "giant-food-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "giant-food",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "washington-dc",
+   "brand_check": false,
+   "banner": "safeway-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "safeway",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "washington-dc",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "washington-dc",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "manchester-ct",
+   "brand_check": false,
+   "banner": "stop-shop-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "stop-shop",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "manchester-ct",
+   "brand_check": false,
+   "banner": "shoprite-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "shoprite",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "manchester-ct",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "manchester-ct",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "manchester-ct",
+   "brand_check": false,
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "shrewsbury-ma",
+   "brand_check": false,
+   "banner": "market-basket-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "market-basket",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "shrewsbury-ma",
+   "brand_check": false,
+   "banner": "wegmans-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "wegmans",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "shrewsbury-ma",
+   "brand_check": false,
+   "banner": "stop-shop-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "stop-shop",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "shrewsbury-ma",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "shrewsbury-ma",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "shrewsbury-ma",
+   "brand_check": false,
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "warwick-ri",
+   "brand_check": false,
+   "banner": "stop-shop-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "stop-shop",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "warwick-ri",
+   "brand_check": false,
+   "banner": "shaws-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "shaws",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "warwick-ri",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "warwick-ri",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "nashua-nh",
+   "brand_check": false,
+   "banner": "market-basket-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "market-basket",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "nashua-nh",
+   "brand_check": false,
+   "banner": "hannaford-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "hannaford",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "nashua-nh",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "nashua-nh",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "williston-vt",
+   "brand_check": false,
+   "banner": "hannaford-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "hannaford",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "williston-vt",
+   "brand_check": false,
+   "banner": "shaws-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "shaws",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "williston-vt",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "williston-vt",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "scarborough-me",
+   "brand_check": false,
+   "banner": "hannaford-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "hannaford",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "scarborough-me",
+   "brand_check": false,
+   "banner": "market-basket-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "market-basket",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "scarborough-me",
+   "brand_check": false,
+   "banner": "shaws-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "shaws",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "scarborough-me",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "scarborough-me",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "bossier-city-la",
+   "brand_check": false,
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Kroger",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "bossier-city-la",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "bossier-city-la",
+   "brand_check": false,
+   "banner": "brookshires-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "brookshires",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "bossier-city-la",
+   "brand_check": false,
+   "banner": "albertsons-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "albertsons",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "denham-springs-la",
+   "brand_check": false,
+   "banner": "rouses-markets-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "rouses-markets",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "denham-springs-la",
+   "brand_check": false,
+   "banner": "albertsons-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "albertsons",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "denham-springs-la",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "denham-springs-la",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "denham-springs-la",
+   "brand_check": false,
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "ankeny-ia",
+   "brand_check": false,
+   "banner": "hy-vee-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "hy-vee",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "ankeny-ia",
+   "brand_check": false,
+   "banner": "fareway-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "fareway",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "ankeny-ia",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "ankeny-ia",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "billings-mt",
+   "brand_check": false,
+   "banner": "albertsons-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "albertsons",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "billings-mt",
+   "brand_check": false,
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Smith",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "billings-mt",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "billings-mt",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "cheyenne-wy",
+   "brand_check": false,
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "King Soopers",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "cheyenne-wy",
+   "brand_check": false,
+   "banner": "safeway-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "safeway",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "cheyenne-wy",
+   "brand_check": false,
+   "banner": "albertsons-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "albertsons",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "cheyenne-wy",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "west-fargo-nd",
+   "brand_check": false,
+   "banner": "cash-wise-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "cash-wise",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "west-fargo-nd",
+   "brand_check": false,
+   "banner": "hornbachers-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "hornbachers",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "west-fargo-nd",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "west-fargo-nd",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "sioux-falls-sd",
+   "brand_check": false,
+   "banner": "hy-vee-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "hy-vee",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "sioux-falls-sd",
+   "brand_check": false,
+   "banner": "fareway-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "fareway",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "sioux-falls-sd",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "sioux-falls-sd",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "wasilla-ak",
+   "brand_check": false,
+   "banner": "kroger-api",
+   "channel": "Grocery",
+   "lane": "kroger_api",
+   "chain": "Fred Meyer",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "wasilla-ak",
+   "brand_check": false,
+   "banner": "safeway-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "safeway",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "wasilla-ak",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "wasilla-ak",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "kapolei-hi",
+   "brand_check": false,
+   "banner": "safeway-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "safeway",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "kapolei-hi",
+   "brand_check": false,
+   "banner": "foodland-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "foodland",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "kapolei-hi",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "kapolei-hi",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "ofallon-mo",
+   "brand_check": false,
+   "banner": "schnucks-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "schnucks",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "ofallon-mo",
+   "brand_check": false,
+   "banner": "dierbergs-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "dierbergs",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "ofallon-mo",
+   "brand_check": false,
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "ofallon-mo",
+   "brand_check": false,
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "ofallon-mo",
+   "brand_check": false,
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "kansas-city",
+   "brand_check": false,
+   "banner": "hy-vee-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "hy-vee",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "kansas-city",
+   "brand_check": false,
+   "banner": "price-chopper-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "price-chopper",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "oklahoma-city",
+   "brand_check": false,
+   "banner": "homeland-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "homeland",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "oklahoma-city",
+   "brand_check": false,
+   "banner": "aldi-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "aldi",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "oklahoma-city",
+   "brand_check": false,
+   "banner": "crest-foods-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "crest-foods",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "minneapolis",
+   "brand_check": false,
+   "banner": "cub-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "cub",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "minneapolis",
+   "brand_check": false,
+   "banner": "hy-vee-ic",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "hy-vee",
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "market": "minneapolis",
+   "brand_check": false,
+   "banner": "cub-wine-spirits-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "cub-wine-spirits",
    "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
   }
  ]

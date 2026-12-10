@@ -1,0 +1,19 @@
+{
+ "block_id": "travla/seltzer-scout@target-kapolei-hi",
+ "retailer": "target",
+ "zip": "beer",
+ "neighborhood": "seltzer-scout",
+ "term": "hard seltzer",
+ "store_zip": "96707",
+ "client_id": "travla",
+ "api": {
+  "dataset_id": "gd_ltppk5mx2lp0v1k0vo",
+  "discover_by": "keywords",
+  "input": {
+   "keywords": "{{term}}",
+   "zipcode": "{{store_zip}}"
+  },
+  "limit": 48
+ },
+ "gate_store_expect": "Kapolei|Ewa|Waipahu|Pearl City|\\b96[78]\\d{2}\\b"
+}

@@ -1,0 +1,19 @@
+{
+ "block_id": "travla/premium-import@target-ankeny-ia",
+ "retailer": "target",
+ "zip": "beer",
+ "neighborhood": "premium-import",
+ "term": "imported beer",
+ "store_zip": "50023",
+ "client_id": "travla",
+ "api": {
+  "dataset_id": "gd_ltppk5mx2lp0v1k0vo",
+  "discover_by": "keywords",
+  "input": {
+   "keywords": "{{term}}",
+   "zipcode": "{{store_zip}}"
+  },
+  "limit": 48
+ },
+ "gate_store_expect": "Ankeny|Des Moines|Altoona|Johnston|\\b50[0-3]\\d{2}\\b"
+}

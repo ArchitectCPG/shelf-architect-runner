@@ -1,0 +1,14 @@
+{
+ "block_id": "travla/leading-domestic@kroger-api-cheyenne-wy",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "leading-domestic",
+ "term": "light beer",
+ "store_zip": "82009",
+ "client_id": "travla",
+ "kroger_api": {
+  "chain": "King Soopers",
+  "max": 150
+ },
+ "gate_store_expect": "Cheyenne|\\b82[0]\\d{2}\\b"
+}

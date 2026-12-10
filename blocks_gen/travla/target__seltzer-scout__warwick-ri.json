@@ -1,0 +1,19 @@
+{
+ "block_id": "travla/seltzer-scout@target-warwick-ri",
+ "retailer": "target",
+ "zip": "beer",
+ "neighborhood": "seltzer-scout",
+ "term": "hard seltzer",
+ "store_zip": "02886",
+ "client_id": "travla",
+ "api": {
+  "dataset_id": "gd_ltppk5mx2lp0v1k0vo",
+  "discover_by": "keywords",
+  "input": {
+   "keywords": "{{term}}",
+   "zipcode": "{{store_zip}}"
+  },
+  "limit": 48
+ },
+ "gate_store_expect": "Warwick|Cranston|West Warwick|\\b028\\d{2}\\b"
+}

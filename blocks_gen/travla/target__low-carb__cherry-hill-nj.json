@@ -1,0 +1,19 @@
+{
+ "block_id": "travla/low-carb@target-cherry-hill-nj",
+ "retailer": "target",
+ "zip": "beer",
+ "neighborhood": "low-carb",
+ "term": "michelob ultra",
+ "store_zip": "08003",
+ "client_id": "travla",
+ "api": {
+  "dataset_id": "gd_ltppk5mx2lp0v1k0vo",
+  "discover_by": "keywords",
+  "input": {
+   "keywords": "{{term}}",
+   "zipcode": "{{store_zip}}"
+  },
+  "limit": 48
+ },
+ "gate_store_expect": "Cherry Hill|Marlton|Mount Laurel|Voorhees|\\b08[01]\\d{2}\\b"
+}

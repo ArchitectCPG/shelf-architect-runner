@@ -1,0 +1,14 @@
+{
+ "block_id": "travla/leading-domestic@kroger-api-wasilla-ak",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "leading-domestic",
+ "term": "light beer",
+ "store_zip": "99654",
+ "client_id": "travla",
+ "kroger_api": {
+  "chain": "Fred Meyer",
+  "max": 150
+ },
+ "gate_store_expect": "Wasilla|Palmer|Anchorage|Eagle River|\\b99[56]\\d{2}\\b"
+}

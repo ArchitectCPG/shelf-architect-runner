@@ -1,0 +1,14 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-washington-dc",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "term": "garage beer",
+ "store_zip": "20002",
+ "client_id": "travla",
+ "kroger_api": {
+  "chain": "Harris Teeter",
+  "max": 150
+ },
+ "gate_store_expect": "Washington|\\b200\\d{2}\\b"
+}
