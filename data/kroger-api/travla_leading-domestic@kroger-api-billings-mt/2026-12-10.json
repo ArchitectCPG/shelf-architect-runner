@@ -1,0 +1,16 @@
+{
+ "block_id": "travla/leading-domestic@kroger-api-billings-mt",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "leading-domestic",
+ "pulled_at": "2026-12-10T17:39:11.778Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "59102",
+ "store_set": null,
+ "houses": [],
+ "steps": [
+  "17:39:12 locations near 59102: 0 chains=",
+  "17:39:12 ERROR Error: no location for Smith: chains= {\"data\":[],\"meta\":{\"pagination\":{\"start\":0,\"limit\":0,\"total\":0}}}"
+ ],
+ "error": "Error: no location for Smith: chains= {\"data\":[],\"meta\":{\"pagination\":{\"start\":0,\"limit\":0,\"total\":0}}}"
+}

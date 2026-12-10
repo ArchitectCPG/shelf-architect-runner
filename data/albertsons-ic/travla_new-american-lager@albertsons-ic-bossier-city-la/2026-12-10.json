@@ -1,0 +1,241 @@
+{
+  "block_id": "travla/new-american-lager@albertsons-ic-bossier-city-la",
+  "retailer": "albertsons-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T16:29:09.361Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "71111",
+  "store_set": "API zip 71111 shop 18873 location 23072 retailer albertsons",
+  "url_final": "https://www.instacart.com/store/albertsons/s?k=garage%20beer",
+  "houses": [
+    {
+      "name": "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 12 Pack, 12 Fl Oz Cans",
+      "size": "144 fl oz",
+      "brand": "michelob ultra",
+      "price": "$17.99",
+      "item_id": "items_23072-62254274",
+      "product_id": "62254274",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f056e64-3c72-4c9e-910d-61bfea24593d.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack, 12 Fl Oz Cans",
+        "12 x 144 fl oz"
+      ]
+    },
+    {
+      "name": "Michelob Ultra Zero Lime Zero Lime Non-Alcoholic American Lager Beer, 6 Pack, 12 Fl Oz Bottles",
+      "size": "12 fl oz",
+      "brand": "michelob ultra zero lime",
+      "price": "$13.99",
+      "item_id": "items_23072-91268121",
+      "product_id": "91268121",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_02ede818-8e63-4a6b-8ac9-05d7d1c09993.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack, 12 Fl Oz Bottles",
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Budweiser Zero Zero Alcohol Free American Lager Beer 12 Pack, 12 Fl Oz Cans",
+      "size": "144 fl oz",
+      "brand": "budweiser zero",
+      "price": "$16.99",
+      "item_id": "items_23072-20587465",
+      "product_id": "20587465",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_48ac5f83-7b00-4383-b349-d17115ea5e7a.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack, 12 Fl Oz Cans",
+        "12 x 12 fl oz",
+        "12 x 144 fl oz",
+        "$0.12/fl oz"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 6 Pack 12 Fl Oz Glass Bottles",
+      "size": "12 fl oz",
+      "brand": "michelob ultra",
+      "price": "$13.99",
+      "item_id": "items_23072-69419071",
+      "product_id": "69419071",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_20d9ac8c-9d72-496d-a9bb-f5bc182a050e.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack 12 Fl Oz Glass Bottles",
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Heineken 0.0 Non-Alcoholic Beer, 12 Pack, 11.2 fl oz Cans",
+      "size": "11.2 fl oz",
+      "brand": "heineken",
+      "price": "$22.99",
+      "item_id": "items_23072-21570203",
+      "product_id": "21570203",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8636b2f9-e90c-410b-8492-f3d96cc4277c.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack, 11.2 fl oz Cans",
+        "12 x 11.2 fl oz",
+        "$0.17/fl oz"
+      ]
+    },
+    {
+      "name": "Heineken 0.0 Non-Alcoholic Beer",
+      "size": "67.2 fl oz",
+      "brand": "heineken",
+      "price": "$13.99",
+      "item_id": "items_23072-19506915",
+      "product_id": "19506915",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_fde6a86e-b2d5-465a-ac3d-e4ecc6b5cce7.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 11.2 oz",
+        "6 x 67.2 fl oz",
+        "$0.21/fl oz"
+      ]
+    },
+    {
+      "name": "Pringles Super Stk Lghty Sltd",
+      "size": "5.26 oz",
+      "brand": null,
+      "price": "$2.99",
+      "item_id": "items_23072-30563557",
+      "product_id": "30563557",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bc0dd7ac-5455-41af-937f-05f771efa85d.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "$0.57/oz"
+      ]
+    }
+  ],
+  "raw_text_chars": 11004,
+  "steps": [
+    "16:29:09 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:29:10 connected to Bright Data Scraping Browser",
+    "16:29:29 goto https://www.instacart.com/store/albertsons/s?k=garage beer",
+    "16:29:53 captcha check passed",
+    "16:30:05 dismissed \"Continue\"",
+    "16:30:08 js_houses 7 store API zip 71111 shop 18873 location 23072 retailer albertsons",
+    "16:30:09 store_set: null",
+    "16:30:09 attempt 2: store not pinned, fresh page",
+    "16:30:14 goto https://www.instacart.com/store/albertsons/s?k=garage beer",
+    "16:30:26 captcha check passed",
+    "16:30:37 dismissed \"Continue\"",
+    "16:30:40 js_houses 7 store API zip 71111 shop 18873 location 23072 retailer albertsons",
+    "16:30:41 store_set: null",
+    "16:30:41 js_houses override: 7",
+    "16:30:42 extracted 7 houses; raw text 11004 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 12 Pack, 12 Fl Oz Cans",
+      "size": "144 fl oz",
+      "brand": "michelob ultra",
+      "price": "$17.99",
+      "item_id": "items_23072-62254274",
+      "product_id": "62254274",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f056e64-3c72-4c9e-910d-61bfea24593d.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack, 12 Fl Oz Cans",
+        "12 x 144 fl oz"
+      ]
+    },
+    {
+      "name": "Michelob Ultra Zero Lime Zero Lime Non-Alcoholic American Lager Beer, 6 Pack, 12 Fl Oz Bottles",
+      "size": "12 fl oz",
+      "brand": "michelob ultra zero lime",
+      "price": "$13.99",
+      "item_id": "items_23072-91268121",
+      "product_id": "91268121",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_02ede818-8e63-4a6b-8ac9-05d7d1c09993.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack, 12 Fl Oz Bottles",
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Budweiser Zero Zero Alcohol Free American Lager Beer 12 Pack, 12 Fl Oz Cans",
+      "size": "144 fl oz",
+      "brand": "budweiser zero",
+      "price": "$16.99",
+      "item_id": "items_23072-20587465",
+      "product_id": "20587465",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_48ac5f83-7b00-4383-b349-d17115ea5e7a.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack, 12 Fl Oz Cans",
+        "12 x 12 fl oz",
+        "12 x 144 fl oz",
+        "$0.12/fl oz"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 6 Pack 12 Fl Oz Glass Bottles",
+      "size": "12 fl oz",
+      "brand": "michelob ultra",
+      "price": "$13.99",
+      "item_id": "items_23072-69419071",
+      "product_id": "69419071",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_20d9ac8c-9d72-496d-a9bb-f5bc182a050e.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack 12 Fl Oz Glass Bottles",
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Heineken 0.0 Non-Alcoholic Beer, 12 Pack, 11.2 fl oz Cans",
+      "size": "11.2 fl oz",
+      "brand": "heineken",
+      "price": "$22.99",
+      "item_id": "items_23072-21570203",
+      "product_id": "21570203",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_8636b2f9-e90c-410b-8492-f3d96cc4277c.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack, 11.2 fl oz Cans",
+        "12 x 11.2 fl oz",
+        "$0.17/fl oz"
+      ]
+    },
+    {
+      "name": "Heineken 0.0 Non-Alcoholic Beer",
+      "size": "67.2 fl oz",
+      "brand": "heineken",
+      "price": "$13.99",
+      "item_id": "items_23072-19506915",
+      "product_id": "19506915",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_fde6a86e-b2d5-465a-ac3d-e4ecc6b5cce7.jpg",
+      "availability": "inStock",
+      "hints": [
+        "6 x 11.2 oz",
+        "6 x 67.2 fl oz",
+        "$0.21/fl oz"
+      ]
+    },
+    {
+      "name": "Pringles Super Stk Lghty Sltd",
+      "size": "5.26 oz",
+      "brand": null,
+      "price": "$2.99",
+      "item_id": "items_23072-30563557",
+      "product_id": "30563557",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bc0dd7ac-5455-41af-937f-05f771efa85d.jpeg",
+      "availability": "inStock",
+      "hints": [
+        "$0.57/oz"
+      ]
+    }
+  ],
+  "js_store": "API zip 71111 shop 18873 location 23072 retailer albertsons",
+  "js_debug": "DefaultShop 200 1669 | matched albertsons | SearchResultsPlacements 200 95926 | shop 18873 loc 23072 zone 366 ids 7 | Items 200 78818",
+  "houses_text": 50,
+  "houses_page": 56
+}

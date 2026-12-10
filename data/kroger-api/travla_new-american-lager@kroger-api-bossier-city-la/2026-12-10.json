@@ -1,0 +1,87 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-bossier-city-la",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T16:00:29.761Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "71111",
+ "store_set": "KROGER Kroger Marketplace - Airline (03500534) 1050 George Dement Blvd Bossier City 71111",
+ "houses": [
+  {
+   "name": "Garage Beer™ Classic Lime Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400861",
+   "product_id": "0085183400861",
+   "size": "12 cans / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 16.99,
+   "promo_price": 15.99,
+   "availability": "inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400861",
+   "link": "https://www.kroger.com/p/garage-beer-classic-lime-beer/0085183400861?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer™ Classic Light Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400860",
+   "product_id": "0085183400860",
+   "size": "12 cans / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 16.99,
+   "promo_price": 15.99,
+   "availability": "inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400860",
+   "link": "https://www.kroger.com/p/garage-beer-classic-light-beer/0085183400860?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer®-B-Q Classic BBQ Sauce",
+   "brand": "Garage Beer-B-Q",
+   "upc": "0081915301197",
+   "product_id": "0081915301197",
+   "size": "15 oz",
+   "price": "$5.99",
+   "regular_price": 5.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Baking Goods"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081915301197",
+   "link": "https://www.kroger.com/p/garage-beer-b-q-classic-bbq-sauce/0081915301197?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer®-B-Q Amped Up BBQ Sauce",
+   "brand": "Garage Beer-B-Q",
+   "upc": "0081915301198",
+   "product_id": "0081915301198",
+   "size": "15 oz",
+   "price": "$5.99",
+   "regular_price": 5.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Baking Goods"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081915301198",
+   "link": "https://www.kroger.com/p/garage-beer-b-q-amped-up-bbq-sauce/0081915301198?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "16:00:30 locations near 71111: 5 chains=KROGER",
+  "16:00:30 store KROGER Kroger Marketplace - Airline (03500534) 1050 George Dement Blvd Bossier City 71111",
+  "16:00:30 products start=0: 4",
+  "16:00:30 extracted 4 houses"
+ ],
+ "error": null
+}
