@@ -1,0 +1,53 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-albuquerque",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T07:04:34.990Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "87124",
+ "store_set": "SMITHS Smith's - Mesa Shopping Center (70600413) 1000 Rio Rancho Dr Se Rio Rancho 87124",
+ "houses": [
+  {
+   "name": "Garage Beer™ Classic Lime Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400861",
+   "product_id": "0085183400861",
+   "size": "12 cans / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 16.99,
+   "promo_price": 15.99,
+   "availability": "inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400861",
+   "link": "https://www.kroger.com/p/garage-beer-classic-lime-beer/0085183400861?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer™ Classic Light Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400860",
+   "product_id": "0085183400860",
+   "size": "12 cans / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 16.99,
+   "promo_price": 15.99,
+   "availability": "inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400860",
+   "link": "https://www.kroger.com/p/garage-beer-classic-light-beer/0085183400860?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "07:04:35 locations near 87124: 17 chains=SMITHS",
+  "07:04:35 store SMITHS Smith's - Mesa Shopping Center (70600413) 1000 Rio Rancho Dr Se Rio Rancho 87124",
+  "07:04:35 products start=0: 2",
+  "07:04:35 extracted 2 houses"
+ ],
+ "error": null
+}

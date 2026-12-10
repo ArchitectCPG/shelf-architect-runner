@@ -1,0 +1,70 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-wichita",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T07:17:34.480Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "67037",
+ "store_set": "DILLONS Dillons Marketplace - Derby Marketplace (61500083) 1624 N Rock Rd Derby 67037",
+ "houses": [
+  {
+   "name": "Garage Beer™ Classic Light Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400860",
+   "product_id": "0085183400860",
+   "size": "12 cans / 12 fl oz",
+   "price": "$14.99",
+   "regular_price": 17.49,
+   "promo_price": 14.99,
+   "availability": "curbside,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400860",
+   "link": "https://www.kroger.com/p/garage-beer-classic-light-beer/0085183400860?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer Variety Pack",
+   "brand": "Garage Beer",
+   "upc": "0085006699405",
+   "product_id": "0085006699405",
+   "size": "24 cans / 12 fl oz",
+   "price": "$25.99",
+   "regular_price": 25.99,
+   "promo_price": null,
+   "availability": "curbside,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699405",
+   "link": "https://www.kroger.com/p/garage-beer-variety-pack/0085006699405?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer™ Classic Lime Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400861",
+   "product_id": "0085183400861",
+   "size": "12 cans / 12 fl oz",
+   "price": "$14.99",
+   "regular_price": 17.49,
+   "promo_price": 14.99,
+   "availability": "curbside,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400861",
+   "link": "https://www.kroger.com/p/garage-beer-classic-lime-beer/0085183400861?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "07:17:35 locations near 67037: 27 chains=DILLONS",
+  "07:17:35 store DILLONS Dillons Marketplace - Derby Marketplace (61500083) 1624 N Rock Rd Derby 67037",
+  "07:17:35 products start=0: 3",
+  "07:17:35 extracted 3 houses"
+ ],
+ "error": null
+}

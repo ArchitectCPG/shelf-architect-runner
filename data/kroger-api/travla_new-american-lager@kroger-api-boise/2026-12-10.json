@@ -1,0 +1,53 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-boise",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T07:21:06.926Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "83642",
+ "store_set": "FRED Fred Meyer - Meridian (70100198) 1850 E Fairview Ave Meridian 83642",
+ "houses": [
+  {
+   "name": "Garage Beer Lime",
+   "brand": "Garage Beer",
+   "upc": "0085006699409",
+   "product_id": "0085006699409",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$8.99",
+   "regular_price": 9.99,
+   "promo_price": 8.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699409",
+   "link": "https://www.kroger.com/p/garage-beer-lime/0085006699409?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer Light",
+   "brand": "Garage Beer",
+   "upc": "0085006699408",
+   "product_id": "0085006699408",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$8.99",
+   "regular_price": 9.99,
+   "promo_price": 8.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699408",
+   "link": "https://www.kroger.com/p/garage-beer-light/0085006699408?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "07:21:07 locations near 83642: 7 chains=FRED",
+  "07:21:07 store FRED Fred Meyer - Meridian (70100198) 1850 E Fairview Ave Meridian 83642",
+  "07:21:07 products start=0: 2",
+  "07:21:07 extracted 2 houses"
+ ],
+ "error": null
+}

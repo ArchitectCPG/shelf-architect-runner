@@ -1,0 +1,36 @@
+{
+ "block_id": "travla/australian-flag@kroger-api-wichita",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "australian-flag",
+ "pulled_at": "2026-12-10T07:16:57.638Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "67037",
+ "store_set": "DILLONS Dillons Marketplace - Derby Marketplace (61500083) 1624 N Rock Rd Derby 67037",
+ "houses": [
+  {
+   "name": "Foster's Beer Single Can",
+   "brand": "Foster's",
+   "upc": "0007089701331",
+   "product_id": "0007089701331",
+   "size": "25.4 fl oz",
+   "price": "$3.5",
+   "regular_price": 3.99,
+   "promo_price": 3.5,
+   "availability": "curbside,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007089701331",
+   "link": "https://www.kroger.com/p/foster-s-beer-single-can/0007089701331?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "07:16:57 locations near 67037: 27 chains=DILLONS",
+  "07:16:57 store DILLONS Dillons Marketplace - Derby Marketplace (61500083) 1624 N Rock Rd Derby 67037",
+  "07:16:58 products start=0: 1",
+  "07:16:58 extracted 1 houses"
+ ],
+ "error": null
+}

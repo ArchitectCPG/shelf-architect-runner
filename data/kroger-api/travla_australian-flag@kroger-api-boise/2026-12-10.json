@@ -1,0 +1,36 @@
+{
+ "block_id": "travla/australian-flag@kroger-api-boise",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "australian-flag",
+ "pulled_at": "2026-12-10T07:20:22.459Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "83642",
+ "store_set": "FRED Fred Meyer - Meridian (70100198) 1850 E Fairview Ave Meridian 83642",
+ "houses": [
+  {
+   "name": "Foster's Beer Single Can",
+   "brand": "Foster's",
+   "upc": "0007089701331",
+   "product_id": "0007089701331",
+   "size": "25.4 fl oz",
+   "price": "$2.99",
+   "regular_price": 3.99,
+   "promo_price": 2.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007089701331",
+   "link": "https://www.kroger.com/p/foster-s-beer-single-can/0007089701331?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "07:20:22 locations near 83642: 7 chains=FRED",
+  "07:20:22 store FRED Fred Meyer - Meridian (70100198) 1850 E Fairview Ave Meridian 83642",
+  "07:20:23 products start=0: 1",
+  "07:20:23 extracted 1 houses"
+ ],
+ "error": null
+}

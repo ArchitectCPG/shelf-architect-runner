@@ -1,0 +1,87 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-detroit",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T07:22:11.656Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "48044",
+ "store_set": "KROGER Kroger - 21 Card (01800684) 21555 21 Mile Rd Macomb 48044",
+ "houses": [
+  {
+   "name": "Braxton Garage Beer Lime",
+   "brand": "Braxton",
+   "upc": "0085183400854",
+   "product_id": "0085183400854",
+   "size": "15 pk / 12 oz cans",
+   "price": "$16.99",
+   "regular_price": 18.99,
+   "promo_price": 16.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400854",
+   "link": "https://www.kroger.com/p/braxton-garage-beer-lime/0085183400854?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer Classic Light Beer",
+   "brand": "Braxton",
+   "upc": "0085183400807",
+   "product_id": "0085183400807",
+   "size": "15 pk / 12 oz cans",
+   "price": "$16.99",
+   "regular_price": 18.99,
+   "promo_price": 16.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400807",
+   "link": "https://www.kroger.com/p/garage-beer-classic-light-beer/0085183400807?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer®-B-Q Classic BBQ Sauce",
+   "brand": "Garage Beer-B-Q",
+   "upc": "0081915301197",
+   "product_id": "0081915301197",
+   "size": "15 oz",
+   "price": "$5.99",
+   "regular_price": 5.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Baking Goods"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081915301197",
+   "link": "https://www.kroger.com/p/garage-beer-b-q-classic-bbq-sauce/0081915301197?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer®-B-Q Amped Up BBQ Sauce",
+   "brand": "Garage Beer-B-Q",
+   "upc": "0081915301198",
+   "product_id": "0081915301198",
+   "size": "15 oz",
+   "price": "$5.99",
+   "regular_price": 5.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Baking Goods"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081915301198",
+   "link": "https://www.kroger.com/p/garage-beer-b-q-amped-up-bbq-sauce/0081915301198?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "07:22:12 locations near 48044: 50 chains=KROGER",
+  "07:22:12 store KROGER Kroger - 21 Card (01800684) 21555 21 Mile Rd Macomb 48044",
+  "07:22:12 products start=0: 4",
+  "07:22:12 extracted 4 houses"
+ ],
+ "error": null
+}
