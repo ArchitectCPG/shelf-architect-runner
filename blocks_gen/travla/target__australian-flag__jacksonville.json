@@ -1,0 +1,19 @@
+{
+ "block_id": "travla/australian-flag@target-jacksonville",
+ "retailer": "target",
+ "zip": "beer",
+ "neighborhood": "australian-flag",
+ "term": "fosters beer",
+ "store_zip": "32256",
+ "client_id": "travla",
+ "api": {
+  "dataset_id": "gd_ltppk5mx2lp0v1k0vo",
+  "discover_by": "keywords",
+  "input": {
+   "keywords": "{{term}}",
+   "zipcode": "{{store_zip}}"
+  },
+  "limit": 48
+ },
+ "gate_store_expect": "Jacksonville|Orange Park|Ponte Vedra|St\\.? Johns|\\b32[0-2]\\d{2}\\b"
+}

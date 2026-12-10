@@ -70,7 +70,7 @@
   }
  ],
  "store_js": "document.querySelector('#fulFillMentAddressNav')?.innerText.replace(/\\s+/g,' ').trim()",
- "gate_store_expect": "Fort Worth|Dallas|Arlington|Burleson|Mansfield|Hudson Oaks|Benbrook|\\b7[56]\\d{3}\\b",
- "store_expect": "Fort Worth|Dallas|Arlington|Burleson|Mansfield|Hudson Oaks|Benbrook|\\b7[56]\\d{3}\\b",
+ "gate_store_expect": "Fort Worth|Alliance|Dallas|Arlington|Burleson|Mansfield|Hudson Oaks|Benbrook|\\b7[56]\\d{3}\\b",
+ "store_expect": "Fort Worth|Alliance|Dallas|Arlington|Burleson|Mansfield|Hudson Oaks|Benbrook|\\b7[56]\\d{3}\\b",
  "attempts": 2
 }

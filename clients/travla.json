@@ -70,10 +70,17 @@
  "markets": {
   "fort-worth": {
    "zip": "76107",
-   "store_expect": "Fort Worth|Dallas|Arlington|Burleson|Mansfield|Hudson Oaks|Benbrook|\\b7[56]\\d{3}\\b",
+   "store_expect": "Fort Worth|Alliance|Dallas|Arlington|Burleson|Mansfield|Hudson Oaks|Benbrook|\\b7[56]\\d{3}\\b",
    "lat": 32.7499,
    "lng": -97.357,
    "note": "Texas lead market named on the kick-off call (Fort Worth feel, not Austin)"
+  },
+  "jacksonville": {
+   "zip": "32256",
+   "store_expect": "Jacksonville|Orange Park|Ponte Vedra|St\\.? Johns|\\b32[0-2]\\d{2}\\b",
+   "lat": 30.219,
+   "lng": -81.559,
+   "note": "North Florida lead market named on the kick-off call (Outback tie, Publix)"
   }
  },
  "department": "beer",
@@ -263,6 +270,78 @@
    "slug": "7-eleven",
    "market": "fort-worth",
    "note": "probe: Instacart slug unproven",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "publix",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "publix",
+   "market": "jacksonville",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "winn-dixie",
+   "channel": "Grocery",
+   "lane": "instacart",
+   "slug": "winn-dixie",
+   "market": "jacksonville",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "costco-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "costco",
+   "market": "jacksonville",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "bjs-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "bjs-wholesale-club",
+   "market": "jacksonville",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "totalwine-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "total-wine-more",
+   "market": "jacksonville",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "abc-ic",
+   "channel": "Liquor store",
+   "lane": "instacart",
+   "slug": "abc-fine-wine-spirits",
+   "market": "jacksonville",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "samsclub-ic",
+   "channel": "Club",
+   "lane": "instacart",
+   "slug": "sams-club",
+   "market": "jacksonville",
+   "brand_check": false,
+   "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
+  },
+  {
+   "banner": "target",
+   "channel": "Mass",
+   "lane": "api",
+   "template": "target",
+   "market": "jacksonville",
    "brand_check": false,
    "brand_skip_reason": "Travla is not on any US shelf (Steve, 2026-12-09); Foster's is walked as its own shelf instead"
   }
