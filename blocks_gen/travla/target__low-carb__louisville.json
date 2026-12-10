@@ -1,0 +1,19 @@
+{
+ "block_id": "travla/low-carb@target-louisville",
+ "retailer": "target",
+ "zip": "beer",
+ "neighborhood": "low-carb",
+ "term": "michelob ultra",
+ "store_zip": "40207",
+ "client_id": "travla",
+ "api": {
+  "dataset_id": "gd_ltppk5mx2lp0v1k0vo",
+  "discover_by": "keywords",
+  "input": {
+   "keywords": "{{term}}",
+   "zipcode": "{{store_zip}}"
+  },
+  "limit": 48
+ },
+ "gate_store_expect": "Louisville|St\\.? Matthews|Jeffersontown|\\b40[0-2]\\d{2}\\b"
+}

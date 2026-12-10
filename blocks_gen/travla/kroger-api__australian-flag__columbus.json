@@ -1,0 +1,14 @@
+{
+ "block_id": "travla/australian-flag@kroger-api-columbus",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "australian-flag",
+ "term": "fosters beer",
+ "store_zip": "43215",
+ "client_id": "travla",
+ "kroger_api": {
+  "chain": "Kroger",
+  "max": 150
+ },
+ "gate_store_expect": "Columbus|Dublin|Grandview|Upper Arlington|Westerville|\\b43[0-2]\\d{2}\\b"
+}

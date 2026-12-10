@@ -1,0 +1,19 @@
+{
+ "block_id": "travla/new-american-lager@target-austin",
+ "retailer": "target",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "term": "garage beer",
+ "store_zip": "78704",
+ "client_id": "travla",
+ "api": {
+  "dataset_id": "gd_ltppk5mx2lp0v1k0vo",
+  "discover_by": "keywords",
+  "input": {
+   "keywords": "{{term}}",
+   "zipcode": "{{store_zip}}"
+  },
+  "limit": 48
+ },
+ "gate_store_expect": "Austin|Round Rock|Cedar Park|Pflugerville|\\b78[67]\\d{2}\\b"
+}

@@ -1,0 +1,19 @@
+{
+ "block_id": "travla/leading-domestic@target-atlanta",
+ "retailer": "target",
+ "zip": "beer",
+ "neighborhood": "leading-domestic",
+ "term": "light beer",
+ "store_zip": "30309",
+ "client_id": "travla",
+ "api": {
+  "dataset_id": "gd_ltppk5mx2lp0v1k0vo",
+  "discover_by": "keywords",
+  "input": {
+   "keywords": "{{term}}",
+   "zipcode": "{{store_zip}}"
+  },
+  "limit": 48
+ },
+ "gate_store_expect": "Atlanta|Decatur|Marietta|Sandy Springs|Smyrna|\\b30[0-3]\\d{2}\\b"
+}

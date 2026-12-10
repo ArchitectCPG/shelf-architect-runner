@@ -1,0 +1,14 @@
+{
+ "block_id": "travla/leading-domestic@kroger-api-atlanta",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "leading-domestic",
+ "term": "light beer",
+ "store_zip": "30309",
+ "client_id": "travla",
+ "kroger_api": {
+  "chain": "Kroger",
+  "max": 150
+ },
+ "gate_store_expect": "Atlanta|Decatur|Marietta|Sandy Springs|Smyrna|\\b30[0-3]\\d{2}\\b"
+}

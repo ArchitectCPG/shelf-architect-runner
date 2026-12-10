@@ -1,0 +1,14 @@
+{
+ "block_id": "travla/low-carb@kroger-api-louisville",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "low-carb",
+ "term": "michelob ultra",
+ "store_zip": "40207",
+ "client_id": "travla",
+ "kroger_api": {
+  "chain": "Kroger",
+  "max": 150
+ },
+ "gate_store_expect": "Louisville|St\\.? Matthews|Jeffersontown|\\b40[0-2]\\d{2}\\b"
+}

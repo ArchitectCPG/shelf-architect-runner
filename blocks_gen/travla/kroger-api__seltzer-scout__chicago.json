@@ -1,0 +1,14 @@
+{
+ "block_id": "travla/seltzer-scout@kroger-api-chicago",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "seltzer-scout",
+ "term": "hard seltzer",
+ "store_zip": "60614",
+ "client_id": "travla",
+ "kroger_api": {
+  "chain": "Mariano",
+  "max": 150
+ },
+ "gate_store_expect": "Chicago|Evanston|Oak Park|\\b60[0-6]\\d{2}\\b"
+}
