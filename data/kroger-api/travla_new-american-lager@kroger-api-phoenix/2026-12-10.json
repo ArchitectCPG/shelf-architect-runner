@@ -1,0 +1,53 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-phoenix",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T04:45:06.308Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "85296",
+ "store_set": "FRYS Fry's Food And Drug - Warner Val Vista (66000064) 714 S Val Vista Dr Gilbert 85296",
+ "houses": [
+  {
+   "name": "Garage Beer™ Classic Light Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400860",
+   "product_id": "0085183400860",
+   "size": "12 cans / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 18.99,
+   "promo_price": 15.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400860",
+   "link": "https://www.kroger.com/p/garage-beer-classic-light-beer/0085183400860?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer™ Classic Lime Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400861",
+   "product_id": "0085183400861",
+   "size": "12 cans / 12 fl oz",
+   "price": "$15.99",
+   "regular_price": 18.99,
+   "promo_price": 15.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400861",
+   "link": "https://www.kroger.com/p/garage-beer-classic-lime-beer/0085183400861?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "04:45:06 locations near 85296: 50 chains=FRYS",
+  "04:45:06 store FRYS Fry's Food And Drug - Warner Val Vista (66000064) 714 S Val Vista Dr Gilbert 85296",
+  "04:45:07 products start=0: 2",
+  "04:45:07 extracted 2 houses"
+ ],
+ "error": null
+}

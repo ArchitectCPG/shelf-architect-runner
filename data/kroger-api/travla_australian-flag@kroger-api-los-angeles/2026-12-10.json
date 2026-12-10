@@ -1,0 +1,53 @@
+{
+ "block_id": "travla/australian-flag@kroger-api-los-angeles",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "australian-flag",
+ "pulled_at": "2026-12-10T06:10:56.465Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "92503",
+ "store_set": "RALPHS Ralphs - La Sierra (70300098) 3350 La Sierra Ave Riverside 92503",
+ "houses": [
+  {
+   "name": "Foster's Premium Ale Beer Single Can",
+   "brand": "Foster's",
+   "upc": "0007089718331",
+   "product_id": "0007089718331",
+   "size": "25.4 fl oz",
+   "price": "$2.79",
+   "regular_price": 2.99,
+   "promo_price": 2.79,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007089718331",
+   "link": "https://www.kroger.com/p/foster-s-premium-ale-beer-single-can/0007089718331?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Foster's Beer Single Can",
+   "brand": "Foster's",
+   "upc": "0007089701331",
+   "product_id": "0007089701331",
+   "size": "25.4 fl oz",
+   "price": "$2.79",
+   "regular_price": 2.99,
+   "promo_price": 2.79,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007089701331",
+   "link": "https://www.kroger.com/p/foster-s-beer-single-can/0007089701331?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "06:10:56 locations near 92503: 50 chains=FOOD4LESS|RALPHS",
+  "06:10:56 store RALPHS Ralphs - La Sierra (70300098) 3350 La Sierra Ave Riverside 92503",
+  "06:10:57 products start=0: 2",
+  "06:10:57 extracted 2 houses"
+ ],
+ "error": null
+}

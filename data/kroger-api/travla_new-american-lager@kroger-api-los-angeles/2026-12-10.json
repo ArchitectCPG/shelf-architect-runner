@@ -1,0 +1,53 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-los-angeles",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T06:11:29.378Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "92503",
+ "store_set": "RALPHS Ralphs - La Sierra (70300098) 3350 La Sierra Ave Riverside 92503",
+ "houses": [
+  {
+   "name": "Garage Beer™ Classic Lime Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400861",
+   "product_id": "0085183400861",
+   "size": "12 cans / 12 fl oz",
+   "price": "$16.99",
+   "regular_price": 18.99,
+   "promo_price": 16.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400861",
+   "link": "https://www.kroger.com/p/garage-beer-classic-lime-beer/0085183400861?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer™ Classic Light Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400860",
+   "product_id": "0085183400860",
+   "size": "12 cans / 12 fl oz",
+   "price": "$16.99",
+   "regular_price": 18.99,
+   "promo_price": 16.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400860",
+   "link": "https://www.kroger.com/p/garage-beer-classic-light-beer/0085183400860?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "06:11:29 locations near 92503: 50 chains=FOOD4LESS|RALPHS",
+  "06:11:29 store RALPHS Ralphs - La Sierra (70300098) 3350 La Sierra Ave Riverside 92503",
+  "06:11:30 products start=0: 2",
+  "06:11:30 extracted 2 houses"
+ ],
+ "error": null
+}

@@ -1,0 +1,87 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-denver",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T05:10:52.256Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "80134",
+ "store_set": "KINGSOOPERS King Soopers - Crossing at Stonegate (62000088) 17031 Lincoln Ave Parker 80134",
+ "houses": [
+  {
+   "name": "Garage Beer™ Classic Lime Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400861",
+   "product_id": "0085183400861",
+   "size": "12 cans / 12 fl oz",
+   "price": "$14.99",
+   "regular_price": 17.99,
+   "promo_price": 14.99,
+   "availability": "curbside,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400861",
+   "link": "https://www.kroger.com/p/garage-beer-classic-lime-beer/0085183400861?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer™ Classic Light Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400860",
+   "product_id": "0085183400860",
+   "size": "12 cans / 12 fl oz",
+   "price": "$14.99",
+   "regular_price": 17.99,
+   "promo_price": 14.99,
+   "availability": "curbside,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400860",
+   "link": "https://www.kroger.com/p/garage-beer-classic-light-beer/0085183400860?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer®-B-Q Classic BBQ Sauce",
+   "brand": "Garage Beer-B-Q",
+   "upc": "0081915301197",
+   "product_id": "0081915301197",
+   "size": "15 oz",
+   "price": "$7.29",
+   "regular_price": 7.29,
+   "promo_price": null,
+   "availability": "",
+   "stock": "HIGH",
+   "categories": [
+    "Baking Goods"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081915301197",
+   "link": "https://www.kroger.com/p/garage-beer-b-q-classic-bbq-sauce/0081915301197?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer®-B-Q Amped Up BBQ Sauce",
+   "brand": "Garage Beer-B-Q",
+   "upc": "0081915301198",
+   "product_id": "0081915301198",
+   "size": "15 oz",
+   "price": "$7.29",
+   "regular_price": 7.29,
+   "promo_price": null,
+   "availability": "",
+   "stock": "HIGH",
+   "categories": [
+    "Baking Goods"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081915301198",
+   "link": "https://www.kroger.com/p/garage-beer-b-q-amped-up-bbq-sauce/0081915301198?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "05:10:53 locations near 80134: 50 chains=KINGSOOPERS",
+  "05:10:53 store KINGSOOPERS King Soopers - Crossing at Stonegate (62000088) 17031 Lincoln Ave Parker 80134",
+  "05:10:53 products start=0: 4",
+  "05:10:53 extracted 4 houses"
+ ],
+ "error": null
+}
