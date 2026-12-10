@@ -1,0 +1,53 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-portland",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T08:12:45.149Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "97124",
+ "store_set": "FRED Fred Meyer - Sunset (70100661) 7355 NE Imbrie Dr Hillsboro 97124",
+ "houses": [
+  {
+   "name": "Garage Beer Lime",
+   "brand": "Garage Beer",
+   "upc": "0085006699409",
+   "product_id": "0085006699409",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 11.99,
+   "promo_price": 9.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699409",
+   "link": "https://www.kroger.com/p/garage-beer-lime/0085006699409?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer Light",
+   "brand": "Garage Beer",
+   "upc": "0085006699408",
+   "product_id": "0085006699408",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 11.99,
+   "promo_price": 9.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699408",
+   "link": "https://www.kroger.com/p/garage-beer-light/0085006699408?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "08:12:45 locations near 97124: 44 chains=FRED|QFC",
+  "08:12:45 store FRED Fred Meyer - Sunset (70100661) 7355 NE Imbrie Dr Hillsboro 97124",
+  "08:12:46 products start=0: 2",
+  "08:12:46 extracted 2 houses"
+ ],
+ "error": null
+}

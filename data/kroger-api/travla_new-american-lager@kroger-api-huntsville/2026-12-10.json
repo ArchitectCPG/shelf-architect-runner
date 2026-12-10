@@ -1,0 +1,104 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-huntsville",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T07:04:43.243Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "35758",
+ "store_set": "KROGER Kroger - Midtown Marketplace (02600605) 4579 Wall Triana Hwy Madison 35758",
+ "houses": [
+  {
+   "name": "Garage Beer™ Classic Lime Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400861",
+   "product_id": "0085183400861",
+   "size": "12 cans / 12 fl oz",
+   "price": "$13.99",
+   "regular_price": 15.99,
+   "promo_price": 13.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400861",
+   "link": "https://www.kroger.com/p/garage-beer-classic-lime-beer/0085183400861?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer™ Classic Light Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400860",
+   "product_id": "0085183400860",
+   "size": "12 cans / 12 fl oz",
+   "price": "$13.99",
+   "regular_price": 15.99,
+   "promo_price": 13.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400860",
+   "link": "https://www.kroger.com/p/garage-beer-classic-light-beer/0085183400860?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer Lime",
+   "brand": "Garage Beer",
+   "upc": "0085006699409",
+   "product_id": "0085006699409",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$8.99",
+   "regular_price": 9.99,
+   "promo_price": 8.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699409",
+   "link": "https://www.kroger.com/p/garage-beer-lime/0085006699409?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer®-B-Q Classic BBQ Sauce",
+   "brand": "Garage Beer-B-Q",
+   "upc": "0081915301197",
+   "product_id": "0081915301197",
+   "size": "15 oz",
+   "price": "$5.99",
+   "regular_price": 5.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Baking Goods"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081915301197",
+   "link": "https://www.kroger.com/p/garage-beer-b-q-classic-bbq-sauce/0081915301197?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer®-B-Q Amped Up BBQ Sauce",
+   "brand": "Garage Beer-B-Q",
+   "upc": "0081915301198",
+   "product_id": "0081915301198",
+   "size": "15 oz",
+   "price": "$5.99",
+   "regular_price": 5.99,
+   "promo_price": null,
+   "availability": "curbside,delivery,inStore",
+   "stock": "LOW",
+   "categories": [
+    "Baking Goods"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0081915301198",
+   "link": "https://www.kroger.com/p/garage-beer-b-q-amped-up-bbq-sauce/0081915301198?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "07:04:43 locations near 35758: 8 chains=KROGER",
+  "07:04:43 store KROGER Kroger - Midtown Marketplace (02600605) 4579 Wall Triana Hwy Madison 35758",
+  "07:04:44 products start=0: 5",
+  "07:04:44 extracted 5 houses"
+ ],
+ "error": null
+}

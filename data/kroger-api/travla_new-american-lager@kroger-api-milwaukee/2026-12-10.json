@@ -1,0 +1,104 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-milwaukee",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T07:54:20.412Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "53186",
+ "store_set": "PICK N SAVE Pick n Save - PNS Waukesha - Sunset E (53400308) 220 E Sunset Dr Waukesha 53189",
+ "houses": [
+  {
+   "name": "Garage Beer Variety Pack",
+   "brand": "Garage Beer",
+   "upc": "0085006699405",
+   "product_id": "0085006699405",
+   "size": "24 cans / 12 fl oz",
+   "price": "$23.99",
+   "regular_price": 29.99,
+   "promo_price": 23.99,
+   "availability": "curbside,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699405",
+   "link": "https://www.kroger.com/p/garage-beer-variety-pack/0085006699405?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer™ Classic Lime Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400861",
+   "product_id": "0085183400861",
+   "size": "12 cans / 12 fl oz",
+   "price": "$14.99",
+   "regular_price": 15.99,
+   "promo_price": 14.99,
+   "availability": "curbside,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400861",
+   "link": "https://www.kroger.com/p/garage-beer-classic-lime-beer/0085183400861?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer™ Classic Light Beer",
+   "brand": "Garage Beer",
+   "upc": "0085183400860",
+   "product_id": "0085183400860",
+   "size": "12 cans / 12 fl oz",
+   "price": "$14.99",
+   "regular_price": 15.99,
+   "promo_price": 14.99,
+   "availability": "curbside,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085183400860",
+   "link": "https://www.kroger.com/p/garage-beer-classic-light-beer/0085183400860?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer Light",
+   "brand": "Garage Beer",
+   "upc": "0085006699408",
+   "product_id": "0085006699408",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$7.99",
+   "regular_price": 8.99,
+   "promo_price": 7.99,
+   "availability": "curbside,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699408",
+   "link": "https://www.kroger.com/p/garage-beer-light/0085006699408?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer Lime",
+   "brand": "Garage Beer",
+   "upc": "0085006699409",
+   "product_id": "0085006699409",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$7.99",
+   "regular_price": 8.99,
+   "promo_price": 7.99,
+   "availability": "curbside,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699409",
+   "link": "https://www.kroger.com/p/garage-beer-lime/0085006699409?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "07:54:20 locations near 53186: 50 chains=PICK N SAVE|METRO MARKET",
+  "07:54:20 store PICK N SAVE Pick n Save - PNS Waukesha - Sunset E (53400308) 220 E Sunset Dr Waukesha 53189",
+  "07:54:21 products start=0: 5",
+  "07:54:21 extracted 5 houses"
+ ],
+ "error": null
+}

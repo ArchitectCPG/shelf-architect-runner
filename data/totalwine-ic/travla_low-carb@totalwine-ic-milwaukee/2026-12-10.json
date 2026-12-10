@@ -1,0 +1,29 @@
+{
+  "block_id": "travla/low-carb@totalwine-ic-milwaukee",
+  "retailer": "totalwine-ic",
+  "zip": "beer",
+  "neighborhood": "low-carb",
+  "pulled_at": "2026-12-10T07:56:31.414Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "53186",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/total-wine-more/s?k=michelob%20ultra",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "07:56:31 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "07:56:32 connected to Bright Data Scraping Browser",
+    "07:56:48 goto https://www.instacart.com/store/total-wine-more/s?k=michelob ultra",
+    "07:56:57 captcha check passed",
+    "07:57:10 dismissed \"Continue\"",
+    "07:57:13 js_houses 0 store API zip 53186 shop 100691 location 1689 retailer total-wine-more",
+    "07:57:14 store_set: null",
+    "07:57:14 attempt 2: store not pinned, fresh page",
+    "07:59:16 ERROR TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/total-wine-more/s?k=michelob%20ultra\", waiting until \"domcontentloaded\"\n"
+  ],
+  "error": "TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/total-wine-more/s?k=michelob%20ultra\", waiting until \"domcontentloaded\"\n",
+  "js_houses": [],
+  "js_store": "API zip 53186 shop 100691 location 1689 retailer total-wine-more",
+  "js_debug": "DefaultShop 200 1675 | ShopCollectionScoped 200 1943 | collection shops 1 | matched total-wine-more | SearchResultsPlacements 200 2215 | shop 100691 loc 1689 zone 1827 ids 0 | items0 {\"data\":{\"searchResultsPlacements\":{\"searchId\":\"45a16d41-2d62-4728-b2e8-1705dc0d08ff\",\"quSignal\":{\"id\":\"fa684826\",\"productCategoryIds\":[\"32\"],\"__typename\":\"SearchQuSignal\"},\"viewSection\":{\"id\":\"results_placements_response_backed:eb792cd9:results_placements:f60e3d17\",\"disableFacetsVariant\":\"true\",\"__typename\":\"ResultsPlacementsResponseBackedResultsPlacementsSection\"},\"placements\":[{\"hidden\":false,\"groupId\":null,\"addFooterDivider\":false,\"content\":{\"viewSection\":{\"actionVariant\":\"navigateToStorefront\",\"actionLabelString\":\"Back to storefront\",\"bodyString\":\"But if your beverage needs are flexible, "
+}

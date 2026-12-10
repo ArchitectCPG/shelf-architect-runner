@@ -1,0 +1,53 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-seattle",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T08:04:14.109Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "98374",
+ "store_set": "FRED Fred Meyer - South Hill (70100424) 17404 MERIDIAN E Puyallup 98375",
+ "houses": [
+  {
+   "name": "Garage Beer Lime",
+   "brand": "Garage Beer",
+   "upc": "0085006699409",
+   "product_id": "0085006699409",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 10.99,
+   "promo_price": 9.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "TEMPORARILY_OUT_OF_STOCK",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699409",
+   "link": "https://www.kroger.com/p/garage-beer-lime/0085006699409?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer Light",
+   "brand": "Garage Beer",
+   "upc": "0085006699408",
+   "product_id": "0085006699408",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$9.99",
+   "regular_price": 10.99,
+   "promo_price": 9.99,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699408",
+   "link": "https://www.kroger.com/p/garage-beer-light/0085006699408?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "08:04:22 locations near 98374: 50 chains=FRED|QFC",
+  "08:04:22 store FRED Fred Meyer - South Hill (70100424) 17404 MERIDIAN E Puyallup 98375",
+  "08:04:23 products start=0: 2",
+  "08:04:23 extracted 2 houses"
+ ],
+ "error": null
+}

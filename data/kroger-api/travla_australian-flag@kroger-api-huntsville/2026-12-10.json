@@ -1,0 +1,53 @@
+{
+ "block_id": "travla/australian-flag@kroger-api-huntsville",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "australian-flag",
+ "pulled_at": "2026-12-10T07:04:13.245Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "35758",
+ "store_set": "KROGER Kroger - Midtown Marketplace (02600605) 4579 Wall Triana Hwy Madison 35758",
+ "houses": [
+  {
+   "name": "Foster's Beer Single Can",
+   "brand": "Foster's",
+   "upc": "0007089701331",
+   "product_id": "0007089701331",
+   "size": "25.4 fl oz",
+   "price": "$2.5",
+   "regular_price": 2.99,
+   "promo_price": 2.5,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007089701331",
+   "link": "https://www.kroger.com/p/foster-s-beer-single-can/0007089701331?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Foster's Premium Ale Beer Single Can",
+   "brand": "Foster's",
+   "upc": "0007089718331",
+   "product_id": "0007089718331",
+   "size": "25.4 fl oz",
+   "price": "$2.5",
+   "regular_price": 2.99,
+   "promo_price": 2.5,
+   "availability": "curbside,delivery,inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0007089718331",
+   "link": "https://www.kroger.com/p/foster-s-premium-ale-beer-single-can/0007089718331?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "07:04:13 locations near 35758: 8 chains=KROGER",
+  "07:04:13 store KROGER Kroger - Midtown Marketplace (02600605) 4579 Wall Triana Hwy Madison 35758",
+  "07:04:14 products start=0: 2",
+  "07:04:14 extracted 2 houses"
+ ],
+ "error": null
+}
