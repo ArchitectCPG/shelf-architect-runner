@@ -1,0 +1,211 @@
+{
+  "block_id": "travla/new-american-lager@totalwine-ic-indianapolis",
+  "retailer": "totalwine-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T05:28:57.648Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "46143",
+  "store_set": "API zip 46143 shop 100691 location 1689 retailer total-wine-more",
+  "url_final": "https://www.instacart.com/store/total-wine-more/s?k=garage%20beer",
+  "houses": [
+    {
+      "name": "Busch NA Non Alcoholic Beer, 12 Pack Beer, 12 Fl Oz Cans",
+      "size": "12 fl oz",
+      "brand": "busch na",
+      "price": "$14.49",
+      "item_id": "items_1689-100329",
+      "product_id": "100329",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_524758cc-64de-462f-a557-9113e489acc5.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 Pack Beer, 12 Fl Oz Cans",
+        "12 x 12 fl oz ",
+        "12 x 12 fl oz",
+        "$0.10/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Athletic Lite",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$14.49",
+      "item_id": "items_1689-26826843",
+      "product_id": "26826843",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4c8a8129-f294-4e7d-9a3e-d1acb31266ad.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.20/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Beer, Lite, 12 Pack",
+      "size": "12 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$20.99",
+      "item_id": "items_1689-70488430",
+      "product_id": "70488430",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_750b9cf1-9c83-48b2-b62f-651a6918bb11.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 Pack",
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Run Wild Non-Alcoholic IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.49",
+      "item_id": "items_1689-19052357",
+      "product_id": "19052357",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40ef7168-a6c7-45a3-88b5-cef6ecb2343e.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 72 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Brew Lime & Salt Beer",
+      "size": "12 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$14.49",
+      "item_id": "items_1689-73538781",
+      "product_id": "73538781",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4bc95dc8-fcaf-45d7-b3e9-da70c75bcff0.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Run Wild IPA",
+      "size": "12 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$23.49",
+      "item_id": "items_1689-24785322",
+      "product_id": "24785322",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2f7d42d8-80bc-44c7-a472-5517ac69e208.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 each",
+        "12 x 12 fl oz",
+        "$0.16/fl oz"
+      ]
+    }
+  ],
+  "raw_text_chars": 8496,
+  "steps": [
+    "05:28:57 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "05:28:58 connected to Bright Data Scraping Browser",
+    "05:29:20 goto https://www.instacart.com/store/total-wine-more/s?k=garage beer",
+    "05:29:28 captcha check passed",
+    "05:29:40 dismissed \"Continue\"",
+    "05:29:43 js_houses 5 store API zip 46143 shop 100691 location 1689 retailer total-wine-more",
+    "05:29:44 store_set: null",
+    "05:29:44 attempt 2: store not pinned, fresh page",
+    "05:29:50 goto https://www.instacart.com/store/total-wine-more/s?k=garage beer",
+    "05:29:59 captcha check passed",
+    "05:30:15 dismissed \"Continue\"",
+    "05:30:21 js_houses 6 store API zip 46143 shop 100691 location 1689 retailer total-wine-more",
+    "05:30:22 store_set: null",
+    "05:30:23 js_houses override: 6",
+    "05:30:25 extracted 6 houses; raw text 8496 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Busch NA Non Alcoholic Beer, 12 Pack Beer, 12 Fl Oz Cans",
+      "size": "12 fl oz",
+      "brand": "busch na",
+      "price": "$14.49",
+      "item_id": "items_1689-100329",
+      "product_id": "100329",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_524758cc-64de-462f-a557-9113e489acc5.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 Pack Beer, 12 Fl Oz Cans",
+        "12 x 12 fl oz ",
+        "12 x 12 fl oz",
+        "$0.10/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Athletic Lite",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$14.49",
+      "item_id": "items_1689-26826843",
+      "product_id": "26826843",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4c8a8129-f294-4e7d-9a3e-d1acb31266ad.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.20/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Beer, Lite, 12 Pack",
+      "size": "12 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$20.99",
+      "item_id": "items_1689-70488430",
+      "product_id": "70488430",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_750b9cf1-9c83-48b2-b62f-651a6918bb11.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 Pack",
+        "12 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Run Wild Non-Alcoholic IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.49",
+      "item_id": "items_1689-19052357",
+      "product_id": "19052357",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40ef7168-a6c7-45a3-88b5-cef6ecb2343e.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 72 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Brew Lime & Salt Beer",
+      "size": "12 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$14.49",
+      "item_id": "items_1689-73538781",
+      "product_id": "73538781",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4bc95dc8-fcaf-45d7-b3e9-da70c75bcff0.jpg",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Run Wild IPA",
+      "size": "12 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$23.49",
+      "item_id": "items_1689-24785322",
+      "product_id": "24785322",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_2f7d42d8-80bc-44c7-a472-5517ac69e208.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "12 x 12 each",
+        "12 x 12 fl oz",
+        "$0.16/fl oz"
+      ]
+    }
+  ],
+  "js_store": "API zip 46143 shop 100691 location 1689 retailer total-wine-more",
+  "js_debug": "DefaultShop 200 1637 | ShopCollectionScoped 200 1943 | collection shops 1 | matched total-wine-more | SearchResultsPlacements 200 86204 | shop 100691 loc 1689 zone 261 ids 6 | Items 200 58059",
+  "houses_text": 7,
+  "houses_page": 63
+}
