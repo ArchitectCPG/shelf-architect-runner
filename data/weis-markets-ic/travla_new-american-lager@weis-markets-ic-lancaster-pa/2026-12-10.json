@@ -1,0 +1,24 @@
+{
+  "block_id": "travla/new-american-lager@weis-markets-ic-lancaster-pa",
+  "retailer": "weis-markets-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T17:28:44.670Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "17601",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/weis-markets/s?k=garage%20beer",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "17:28:44 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "17:28:45 connected to Bright Data Scraping Browser",
+    "17:30:45 step failed (TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to ), will retry recipe",
+    "17:30:46 store_set: null",
+    "17:30:46 attempt 2: store not pinned, fresh page",
+    "17:30:59 rate limited, retry 1",
+    "17:33:07 ERROR TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/weis-markets/s?k=garage%20beer\", waiting until \"domcontentloaded\"\n"
+  ],
+  "error": "TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.instacart.com/store/weis-markets/s?k=garage%20beer\", waiting until \"domcontentloaded\"\n"
+}

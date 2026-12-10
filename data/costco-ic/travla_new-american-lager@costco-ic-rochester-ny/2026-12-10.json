@@ -1,0 +1,24 @@
+{
+  "block_id": "travla/new-american-lager@costco-ic-rochester-ny",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T16:10:02.167Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "14580",
+  "store_set": null,
+  "url_final": "about:blank",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "16:10:02 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:10:03 connected to Bright Data Scraping Browser",
+    "16:10:50 step failed (Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://www.instacart.com), will retry recipe",
+    "16:10:50 store_js failed Error: page.evaluate: Execution context was destroyed, most ",
+    "16:10:51 store_set: null",
+    "16:10:51 attempt 2: store not pinned, fresh page",
+    "16:11:22 ERROR Error: page.goto: Protocol error (Page.navigate): Connection to destination host www.instacart.com:443 timed out. The target server did not respond within the allocated time. This could indicate the server is down, overloaded, or blocking connections. Please verify the target URL and port are correct and try again. (proxy_error). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy_error-messages\nCall log:\n  - navigating to \"https://www.instacart.com/store/costco/s"
+  ],
+  "error": "Error: page.goto: Protocol error (Page.navigate): Connection to destination host www.instacart.com:443 timed out. The target server did not respond within the allocated time. This could indicate the server is down, overloaded, or blocking connections. Please verify the target URL and port are correct and try again. (proxy_error). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy_error-messages\nCall log:\n  - navigating to \"https://www.instacart.com/store/costco/s"
+}
