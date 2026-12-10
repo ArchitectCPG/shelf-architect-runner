@@ -1,0 +1,155 @@
+{
+  "block_id": "travla/new-american-lager@safeway-ic-cheyenne-wy",
+  "retailer": "safeway-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T16:17:31.121Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "82009",
+  "store_set": "API zip 82009 shop 30681 location 26869 retailer safeway",
+  "url_final": "https://www.instacart.com/store/safeway/s?k=garage%20beer",
+  "houses": [
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Free Wave Hazy IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_26869-24048459",
+      "product_id": "24048459",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_254cc6a8-e1f6-4ed0-a7ac-fe44bab21987.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Beer, Golden, Upside Dawn, 6 Pack",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_26869-19050582",
+      "product_id": "19050582",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f50466d0-793c-4f6e-82c2-b46869bb2a83.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 Pack",
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 12 Pack, 12 Fl Oz Cans",
+      "size": "144 fl oz",
+      "brand": "michelob ultra",
+      "price": "$20.99",
+      "item_id": "items_26869-62254274",
+      "product_id": "62254274",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f056e64-3c72-4c9e-910d-61bfea24593d.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack, 12 Fl Oz Cans",
+        "12 x 144 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Run Wild Non-Alcoholic IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_26869-19052357",
+      "product_id": "19052357",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40ef7168-a6c7-45a3-88b5-cef6ecb2343e.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 72 fl oz"
+      ]
+    }
+  ],
+  "raw_text_chars": 3505,
+  "steps": [
+    "16:17:31 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:17:31 connected to Bright Data Scraping Browser",
+    "16:17:36 goto https://www.instacart.com/store/safeway/s?k=garage beer",
+    "16:17:55 captcha check passed",
+    "16:18:06 dismissed \"Continue\"",
+    "16:18:09 js_houses 4 store API zip 82009 shop 30681 location 26869 retailer safeway",
+    "16:18:10 store_set: null",
+    "16:18:10 attempt 2: store not pinned, fresh page",
+    "16:18:15 goto https://www.instacart.com/store/safeway/s?k=garage beer",
+    "16:18:24 captcha check passed",
+    "16:18:35 dismissed \"Continue\"",
+    "16:18:38 js_houses 4 store API zip 82009 shop 30681 location 26869 retailer safeway",
+    "16:18:39 store_set: null",
+    "16:18:39 js_houses override: 4",
+    "16:18:39 extracted 4 houses; raw text 3505 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Free Wave Hazy IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_26869-24048459",
+      "product_id": "24048459",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_254cc6a8-e1f6-4ed0-a7ac-fe44bab21987.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Beer, Golden, Upside Dawn, 6 Pack",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_26869-19050582",
+      "product_id": "19050582",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f50466d0-793c-4f6e-82c2-b46869bb2a83.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 Pack",
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 12 Pack, 12 Fl Oz Cans",
+      "size": "144 fl oz",
+      "brand": "michelob ultra",
+      "price": "$20.99",
+      "item_id": "items_26869-62254274",
+      "product_id": "62254274",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f056e64-3c72-4c9e-910d-61bfea24593d.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack, 12 Fl Oz Cans",
+        "12 x 144 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Run Wild Non-Alcoholic IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_26869-19052357",
+      "product_id": "19052357",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40ef7168-a6c7-45a3-88b5-cef6ecb2343e.png",
+      "availability": "highlyInStock",
+      "hints": [
+        "6 x 72 fl oz"
+      ]
+    }
+  ],
+  "js_store": "API zip 82009 shop 30681 location 26869 retailer safeway",
+  "js_debug": "DefaultShop 200 1633 | matched safeway | SearchResultsPlacements 200 91461 | shop 30681 loc 26869 zone 116 ids 4 | Items 200 37928",
+  "houses_text": 10,
+  "houses_page": 13
+}

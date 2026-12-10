@@ -1,0 +1,27 @@
+{
+  "block_id": "travla/low-carb@costco-ic-sioux-falls-sd",
+  "retailer": "costco-ic",
+  "zip": "beer",
+  "neighborhood": "low-carb",
+  "pulled_at": "2026-12-10T17:40:46.396Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "57108",
+  "store_set": null,
+  "url_final": "https://www.instacart.com/store/costco/s?k=michelob%20ultra",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "17:40:46 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "17:40:47 connected to Bright Data Scraping Browser",
+    "17:41:54 goto https://www.instacart.com/store/costco/s?k=michelob ultra",
+    "17:42:02 captcha check passed",
+    "17:42:18 dismiss: nothing to close",
+    "17:42:54 js_houses miss Error: page.evaluate: TypeError: Failed to fetch\n    at Object.apply (https://d2",
+    "17:42:55 store_set: null",
+    "17:42:55 attempt 2: store not pinned, fresh page",
+    "17:44:19 ERROR Error: page.goto: net::ERR_CONNECTION_CLOSED at https://www.instacart.com/store/costco/s?k=michelob%20ultra\nCall log:\n  - navigating to \"https://www.instacart.com/store/costco/s?k=michelob%20ultra\", waiting until \"domcontentloaded\"\n"
+  ],
+  "error": "Error: page.goto: net::ERR_CONNECTION_CLOSED at https://www.instacart.com/store/costco/s?k=michelob%20ultra\nCall log:\n  - navigating to \"https://www.instacart.com/store/costco/s?k=michelob%20ultra\", waiting until \"domcontentloaded\"\n",
+  "js_debug": "Error: page.evaluate: TypeError: Failed to fetch\n    at Object.apply (https://d2guulkeunn7d8.cloudfront.net/assets/rspack/sentry-bundle.min-3a630b51c7341d5a-v3.js:4:9154)\n    at gq (eval at evaluate (:370:30), <anonymous>:5:234)\n    at eval (eval at evaluate (:370:30), <anonymous>:7:14)\n    at eval (eval at evaluate (:370:30), <anonymous>:27:4)\n    at eval (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:370:30)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+}

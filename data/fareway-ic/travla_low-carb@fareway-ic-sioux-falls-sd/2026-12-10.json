@@ -1,0 +1,26 @@
+{
+  "block_id": "travla/low-carb@fareway-ic-sioux-falls-sd",
+  "retailer": "fareway-ic",
+  "zip": "beer",
+  "neighborhood": "low-carb",
+  "pulled_at": "2026-12-10T17:24:13.415Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "57108",
+  "store_set": null,
+  "url_final": "about:blank",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "17:24:13 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "17:24:14 connected to Bright Data Scraping Browser",
+    "17:24:50 step failed (Error: page.goto: net::ERR_TIMED_OUT at https://www.instacart.com/store/fareway/), will retry recipe",
+    "17:24:51 store_set: null",
+    "17:24:51 attempt 2: store not pinned, fresh page",
+    "17:25:06 rate limited, retry 1",
+    "17:25:31 rate limited, retry 2",
+    "17:26:04 rate limited, retry 3",
+    "17:26:51 ERROR Error: page.goto: Protocol error (Page.navigate): Unexpected Status 502 (a2a_tun_open.a2a_exception.probe_timeout) (proxy_error). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy_error-messages\nCall log:\n  - navigating to \"https://www.instacart.com/store/fareway/s?k=michelob%20ultra\", waiting until \"domcontentloaded\"\n"
+  ],
+  "error": "Error: page.goto: Protocol error (Page.navigate): Unexpected Status 502 (a2a_tun_open.a2a_exception.probe_timeout) (proxy_error). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy_error-messages\nCall log:\n  - navigating to \"https://www.instacart.com/store/fareway/s?k=michelob%20ultra\", waiting until \"domcontentloaded\"\n"
+}

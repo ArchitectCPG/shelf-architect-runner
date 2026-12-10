@@ -1,0 +1,22 @@
+{
+  "block_id": "travla/low-carb@safeway-ic-wasilla-ak",
+  "retailer": "safeway-ic",
+  "zip": "beer",
+  "neighborhood": "low-carb",
+  "pulled_at": "2026-12-10T17:46:27.975Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "99654",
+  "store_set": null,
+  "url_final": "about:blank",
+  "houses": [],
+  "raw_text_chars": 0,
+  "steps": [
+    "17:46:27 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "17:46:28 connected to Bright Data Scraping Browser",
+    "17:46:36 step failed (Error: page.goto: Protocol error (Page.navigate): socket hang up (proxy_error). ), will retry recipe",
+    "17:51:28 store_js failed Error: page.evaluate: Target page, context or browser has be",
+    "17:51:28 ERROR Error: page.evaluate: Target page, context or browser has been closed"
+  ],
+  "error": "Error: page.evaluate: Target page, context or browser has been closed"
+}

@@ -1,0 +1,53 @@
+{
+ "block_id": "travla/new-american-lager@kroger-api-wasilla-ak",
+ "retailer": "kroger-api",
+ "zip": "beer",
+ "neighborhood": "new-american-lager",
+ "pulled_at": "2026-12-10T17:45:46.051Z",
+ "runner": "github-actions+kroger-api",
+ "store_requested_zip": "99654",
+ "store_set": "FRED Fred Meyer - Wasilla (70100653) 1501 E Parks Hwy Wasilla 99654",
+ "houses": [
+  {
+   "name": "Garage Beer Lime",
+   "brand": "Garage Beer",
+   "upc": "0085006699409",
+   "product_id": "0085006699409",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$10.99",
+   "regular_price": 12.99,
+   "promo_price": 10.99,
+   "availability": "inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699409",
+   "link": "https://www.kroger.com/p/garage-beer-lime/0085006699409?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  },
+  {
+   "name": "Garage Beer Light",
+   "brand": "Garage Beer",
+   "upc": "0085006699408",
+   "product_id": "0085006699408",
+   "size": "6 bottles / 12 fl oz",
+   "price": "$10.99",
+   "regular_price": 12.99,
+   "promo_price": 10.99,
+   "availability": "inStore",
+   "stock": "HIGH",
+   "categories": [
+    "Adult Beverage"
+   ],
+   "img": "https://www.kroger.com/product/images/medium/front/0085006699408",
+   "link": "https://www.kroger.com/p/garage-beer-light/0085006699408?cid=dis.api.tpi_products-api_20240521_b:all_c:p_t:shelfarchitect-bbchh"
+  }
+ ],
+ "steps": [
+  "17:45:46 locations near 99654: 7 chains=FRED",
+  "17:45:46 store FRED Fred Meyer - Wasilla (70100653) 1501 E Parks Hwy Wasilla 99654",
+  "17:45:47 products start=0: 2",
+  "17:45:47 extracted 2 houses"
+ ],
+ "error": null
+}

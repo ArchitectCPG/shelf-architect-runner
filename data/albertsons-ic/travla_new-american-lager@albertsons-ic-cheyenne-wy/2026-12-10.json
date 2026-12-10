@@ -1,0 +1,257 @@
+{
+  "block_id": "travla/new-american-lager@albertsons-ic-cheyenne-wy",
+  "retailer": "albertsons-ic",
+  "zip": "beer",
+  "neighborhood": "new-american-lager",
+  "pulled_at": "2026-12-10T16:21:13.376Z",
+  "runner": "github-actions+brightdata-scraping-browser",
+  "country": "us",
+  "store_requested_zip": "82009",
+  "store_set": "API zip 82009 shop 22764 location 26867 retailer albertsons",
+  "url_final": "https://www.instacart.com/store/albertsons/s?k=garage%20beer",
+  "houses": [
+    {
+      "name": "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 12 Pack, 12 Fl Oz Cans",
+      "size": "144 fl oz",
+      "brand": "michelob ultra",
+      "price": "$20.99",
+      "item_id": "items_26867-62254274",
+      "product_id": "62254274",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f056e64-3c72-4c9e-910d-61bfea24593d.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack, 12 Fl Oz Cans",
+        "12 x 144 fl oz"
+      ]
+    },
+    {
+      "name": "Kingsford Miller Lite Beercoal Charcoal Briquettes Made with Real Beer",
+      "size": "16 lb",
+      "brand": "kingsford",
+      "price": "$22.99",
+      "item_id": "items_26867-42007090",
+      "product_id": "42007090",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d1482a3e-ea63-429e-9275-79fd7f8177ed.jpg",
+      "availability": "lowStock",
+      "hints": []
+    },
+    {
+      "name": "Pringles BBQ Potato Crisps, Lunch Snacks",
+      "size": "5.5 oz",
+      "brand": "pringles",
+      "price": "$2.99",
+      "item_id": "items_26867-18025601",
+      "product_id": "18025601",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4ff8038c-fdc1-49d1-8dad-7cbb18e10393.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.54/oz"
+      ]
+    },
+    {
+      "name": "Pringles Super Stk Lghty Sltd",
+      "size": "5.26 oz",
+      "brand": null,
+      "price": "$2.99",
+      "item_id": "items_26867-30563557",
+      "product_id": "30563557",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bc0dd7ac-5455-41af-937f-05f771efa85d.jpeg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.57/oz"
+      ]
+    },
+    {
+      "name": "Pringles Smoky Mesquite BBQ Potato Crisps Chips, Lunch Snacks",
+      "size": "5.5 oz",
+      "brand": "pringles",
+      "price": "$2.99",
+      "item_id": "items_26867-80427101",
+      "product_id": "80427101",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f885684a-fa96-4777-b5f7-e4ca1fe0d5fe.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.54/oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Free Wave Hazy IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_26867-24048459",
+      "product_id": "24048459",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_254cc6a8-e1f6-4ed0-a7ac-fe44bab21987.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Run Wild Non-Alcoholic IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_26867-19052357",
+      "product_id": "19052357",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40ef7168-a6c7-45a3-88b5-cef6ecb2343e.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 72 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Beer, Golden, Upside Dawn, 6 Pack",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_26867-19050582",
+      "product_id": "19050582",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f50466d0-793c-4f6e-82c2-b46869bb2a83.png",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack",
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    }
+  ],
+  "raw_text_chars": 2991,
+  "steps": [
+    "16:21:13 auth user=brd-customer-hl_517ded2d-zone-mcp_browser-country-us password_len=12 endpoint=brd.superproxy.io:9222",
+    "16:21:14 connected to Bright Data Scraping Browser",
+    "16:21:25 goto https://www.instacart.com/store/albertsons/s?k=garage beer",
+    "16:21:33 captcha check passed",
+    "16:21:46 dismissed \"Continue\"",
+    "16:21:50 js_houses 8 store API zip 82009 shop 22764 location 26867 retailer albertsons",
+    "16:21:51 store_set: null",
+    "16:21:51 attempt 2: store not pinned, fresh page",
+    "16:21:58 goto https://www.instacart.com/store/albertsons/s?k=garage beer",
+    "16:22:07 captcha check passed",
+    "16:22:19 dismissed \"Continue\"",
+    "16:22:22 js_houses 8 store API zip 82009 shop 22764 location 26867 retailer albertsons",
+    "16:22:23 store_set: null",
+    "16:22:23 few houses, reloading once",
+    "16:22:39 js_houses override: 8",
+    "16:22:39 extracted 8 houses; raw text 2991 chars"
+  ],
+  "error": null,
+  "js_houses": [
+    {
+      "name": "Michelob ULTRA Zero Non-Alcoholic American Lager Beer, 12 Pack, 12 Fl Oz Cans",
+      "size": "144 fl oz",
+      "brand": "michelob ultra",
+      "price": "$20.99",
+      "item_id": "items_26867-62254274",
+      "product_id": "62254274",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_0f056e64-3c72-4c9e-910d-61bfea24593d.jpg",
+      "availability": "inStock",
+      "hints": [
+        "12 Pack, 12 Fl Oz Cans",
+        "12 x 144 fl oz"
+      ]
+    },
+    {
+      "name": "Kingsford Miller Lite Beercoal Charcoal Briquettes Made with Real Beer",
+      "size": "16 lb",
+      "brand": "kingsford",
+      "price": "$22.99",
+      "item_id": "items_26867-42007090",
+      "product_id": "42007090",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_d1482a3e-ea63-429e-9275-79fd7f8177ed.jpg",
+      "availability": "lowStock",
+      "hints": []
+    },
+    {
+      "name": "Pringles BBQ Potato Crisps, Lunch Snacks",
+      "size": "5.5 oz",
+      "brand": "pringles",
+      "price": "$2.99",
+      "item_id": "items_26867-18025601",
+      "product_id": "18025601",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_4ff8038c-fdc1-49d1-8dad-7cbb18e10393.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.54/oz"
+      ]
+    },
+    {
+      "name": "Pringles Super Stk Lghty Sltd",
+      "size": "5.26 oz",
+      "brand": null,
+      "price": "$2.99",
+      "item_id": "items_26867-30563557",
+      "product_id": "30563557",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_bc0dd7ac-5455-41af-937f-05f771efa85d.jpeg",
+      "availability": "highlyInStock",
+      "hints": [
+        "$0.57/oz"
+      ]
+    },
+    {
+      "name": "Pringles Smoky Mesquite BBQ Potato Crisps Chips, Lunch Snacks",
+      "size": "5.5 oz",
+      "brand": "pringles",
+      "price": "$2.99",
+      "item_id": "items_26867-80427101",
+      "product_id": "80427101",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f885684a-fa96-4777-b5f7-e4ca1fe0d5fe.jpg",
+      "availability": "inStock",
+      "hints": [
+        "$0.54/oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Non-Alcoholic Free Wave Hazy IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_26867-24048459",
+      "product_id": "24048459",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_254cc6a8-e1f6-4ed0-a7ac-fe44bab21987.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Run Wild Non-Alcoholic IPA",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_26867-19052357",
+      "product_id": "19052357",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_40ef7168-a6c7-45a3-88b5-cef6ecb2343e.png",
+      "availability": "inStock",
+      "hints": [
+        "6 x 72 fl oz"
+      ]
+    },
+    {
+      "name": "Athletic Brewing Co. Beer, Golden, Upside Dawn, 6 Pack",
+      "size": "72 fl oz",
+      "brand": "athletic brewing co.",
+      "price": "$13.99",
+      "item_id": "items_26867-19050582",
+      "product_id": "19050582",
+      "img": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_f50466d0-793c-4f6e-82c2-b46869bb2a83.png",
+      "availability": "inStock",
+      "hints": [
+        "6 Pack",
+        "6 x 12 fl oz",
+        "6 x 72 fl oz",
+        "$0.19/fl oz"
+      ]
+    }
+  ],
+  "js_store": "API zip 82009 shop 22764 location 26867 retailer albertsons",
+  "js_debug": "DefaultShop 200 1669 | matched albertsons | SearchResultsPlacements 200 114397 | shop 22764 loc 26867 zone 974 ids 8 | Items 200 82778",
+  "reloaded": true,
+  "houses_text": 7,
+  "houses_page": 9
+}
